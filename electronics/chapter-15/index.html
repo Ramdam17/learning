@@ -24,7 +24,7 @@
     <div class="brand"><span class="tagpill">ELEC · 15</span><span class="caps">CHAPTER 15</span></div>
     <h1 class="h1-chapter">Reading a schematic</h1>
     <div class="pills">
-<span class="pill soon">VIDEOS COMING SOON</span>    </div>
+<span class="pill y">3 VIDEOS · 10 MIN</span>    </div>
   </div>
   <div class="card soon banner">
     <span class="pill soon">JUPYTER BOOK</span>
@@ -53,65 +53,69 @@
     <a href="../chapter-14/">14 · Between two worlds</a>
     <a href="../chapter-15/" class="on" aria-current="page">15 · Reading a schematic</a>
     <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
   </nav>
   <div class="list">
-    <article class="card ep soon" id="ep-15.1">
+    <article class="card ep" id="ep-15.1">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_15.1_Symbols-and-conventions_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 15.1</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 15.1</span><span>3:20</span></span>
         <h3>Symbols and conventions</h3>
+<p class="summary">A schematic is like a metro map: it promises connections, not positions. A resistor is a rectangle in IEC 60617 and a zigzag in IEEE 315; a dot joins crossing wires, a bare crossing does not, and wires with the same label are connected. Parts carry tags like R1 or U1, and the RKM code writes 4.7 kilohms as 4K7.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In this living room, a remote control talks to the television. Inside the remote sits a small circuit, and its drawing is called a schematic. Today we learn the alphabet of that drawing.</p><p>First, what kind of drawing is it? Think of two maps of the same city. The street map shows where every building stands. The metro map bends the lines, moves the stations, straightens the river. Yet it keeps one thing exact: which station connects to which. A schematic is a metro map.</p><p>Now the letters. A resistor has two common spellings. The international standard, IEC 60617, draws a plain rectangle. The American standard, IEEE 315 from 1975, draws a zigzag, a memory of the coiled wire that early resistors were made of. Same part, two spellings. Learn to read both.</p><p>Next, the punctuation. When two wires meet and a dot sits on the crossing, they are joined. When two wires cross with no dot, they pass over each other and do not touch. But a dot is small, and it can vanish after a few photocopies. So careful designers avoid a four-way meeting with a dot. They shift one wire and draw two T-junctions, which cannot be misread.</p><p>Some wires are never drawn at all. A label, like VCC or IR_OUT, gives a wire a name. Two wires with the same name are connected, even across the page. On the metro map, it is a transfer station: one name, two lines, one place.</p><p>Every part also wears a name tag: a letter for its family, then a number. R for resistors, C for capacitors, L for coils, D for diodes, Q for transistors, and U for integrated circuits. So R1, C3, Q2, U1. The same tag is printed on the board, next to the part, so the drawing and the object can find each other.</p><p>Values have their own spelling too. A resistor of 4.7 kilohms is written 4K7. The letter K sits where the decimal point was. Why? A decimal point is a speck. Copy the page a few times, and 4.7 can turn into 47, ten times too much. A letter does not fade. This is the RKM code, from the standard IEC 60062. Resistors take capital letters: 1R2 is 1.2 ohms. Capacitors take small ones: 4n7 is 4.7 nanofarads.</p><p>Here is the key idea. This is a small circuit: a chip, a resistor, a transistor, an infrared LED. Now watch it redrawn. The parts move, the wires bend, the transistor turns sideways. Follow every wire: each part still touches the same neighbours. It is the same circuit. And here is a real board. The parts sit in completely different places. The schematic did not lie. It never promised places. It promised connections.</p><p>Back in the living room. To read a schematic, read connections, not positions. Two spellings for one symbol. A dot joins, a bare crossing does not. Same name, same wire. A letter and a number for every part. And a letter in place of the decimal point.</p><p>Next: reading a schematic in blocks, and the whole remote control.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-15.2">
+    <article class="card ep" id="ep-15.2">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_15.2_Reading-in-blocks-and-a-TV-remote_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 15.2</span><span>SOON</span></span>
-        <h3>Cutting a schematic into blocks</h3>
+        <span class="cart"><span>PLATE 15.2</span><span>3:09</span></span>
+        <h3>Reading in blocks, and a TV remote</h3>
+<p class="summary">A schematic reads in words, not letters: find power and ground, then input and output, and follow the signal left to right, grouping symbols into blocks you know. A TV remote is five such words. Its infrared LED blinks 38 thousand times per second, and the television&#39;s receiver keeps only that rhythm, so daylight and lamps flickering at 100 or 120 Hz pass unnoticed.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In this living room, a remote control talks to the television. Today we read its whole circuit, from the battery to the light. But first, a way to read any schematic.</p><p>Look at this line of letters. Read it one letter at a time, and the meaning never comes. Read it in words, and it makes sense at a glance. A schematic is read the same way.</p><p>Here is a small thermometer circuit. Step one: find the power and the ground. The top rail carries nine volts, the bottom rail is zero. Step two: find the input and the output. The input is a thermistor, on the left. The output is a wire on the right, going to a converter. Step three: follow the signal from left to right, and look for shapes you know.</p><p>A three-pin box between the rails is a regulator. It turns nine volts into a steady five. Two parts stacked between five volts and ground form a divider. The thermistor is one half, so the middle voltage follows the temperature. A resistor in the line, then a capacitor to ground, is a low-pass filter. It smooths out anything faster than about ten hertz. A triangle whose output returns to its minus input is a follower. It copies the voltage without loading the divider. Four words, one sentence: a temperature becomes a clean, steady voltage.</p><p>Now the remote. Power: two cells, three volts. Input: a grid of buttons. The chip in the middle sees which button is pressed, and writes a code on one pin. That pin is too weak to drive the light, so it drives a transistor, used as a switch. The transistor pulls current through a resistor and an infrared LED. The LED shines at 940 nanometres, just beyond red, invisible to us.</p><p>What does the code look like? In the common NEC format, a press starts with a 9 millisecond flash and a pause. Then come 32 bits. Each bit is a short flash, then a short gap for a zero, or a long gap for a one. Look closer at one flash. It is not steady light. It is about 21 blinks, 38 thousand per second. In this simulation, each blink carries about 134 milliamps.</p><p>Why blink so fast? On the television, a receiver waits. Inside it: a photodiode, an amplifier, an automatic gain control, a band-pass filter tuned to 38 kilohertz, and a demodulator. Daylight is far brighter than the remote, but daylight does not blink. Room lamps flicker at 100 or 120 hertz, far too slowly. The band-pass filter keeps only the blinking at 38 kilohertz. The demodulator turns each burst back into one clean pulse for the television&#39;s chip. Hide a signal in a chosen rhythm, then listen only to that rhythm: this idea comes back when we sense light.</p><p>Back in the living room. To read a schematic, find power and ground, then input and output. Follow the signal from left to right. Group the symbols into words you know. And a remote is five words: cells, buttons, chip, switch, and a blinking light.</p><p>Next: datasheets, and how to find a fault.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-15.3">
+    <article class="card ep" id="ep-15.3">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_15.3_Datasheets-and-troubleshooting_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 15.3</span><span>SOON</span></span>
-        <h3>Reading a datasheet</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-15.4">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 15.4</span><span>SOON</span></span>
-        <h3>From schematic to board</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-15.5">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 15.5</span><span>SOON</span></span>
-        <h3>Troubleshooting</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-15.6">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 15.6</span><span>SOON</span></span>
-        <h3>Whole circuit: a TV remote control</h3>
+        <span class="cart"><span>PLATE 15.3</span><span>3:35</span></span>
+        <h3>Datasheets and troubleshooting</h3>
+<p class="summary">A datasheet has a cliff, a trail and a guaranteed column: the LM358B&#39;s absolute maximum supply is 40 V, while recommended operation runs from 3 to 36 V. Only a minimum or maximum is a promise, and typical and maximum input offset differ tenfold. A fault is found by predicting, measuring and comparing; here, a collector at 3.2 V reveals swapped transistor pinouts.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In this living room, a lamp will not light. The circuit inside was built from a datasheet. Today we learn to read one, and then to find a fault.</p><p>Think of a datasheet as the signboard at the start of a hiking trail. We will read a real one, for the LM358B, a common dual op-amp. The front page lists its features and a typical application. The pages that matter come next.</p><p>First, the absolute maximum ratings: the cliff edge. For the supply, the table says forty volts. That is not a value where the part works. It is the point beyond which it may be permanently damaged. The footnote adds that long exposure, even at the limit, may affect reliability.</p><p>Next, the recommended operating conditions: the marked trail. The supply should stay between three and thirty-six volts. The fence at thirty-six sits only four volts from the cliff. A design that lives at the fence has no room for a spike.</p><p>Then the electrical characteristics, in three columns: minimum, typical, maximum. Look at the input offset voltage. Typical: three tenths of a millivolt. Maximum: three millivolts. A typical value is how the trail usually looks. It is not guaranteed. Only a minimum or a maximum is a promise. The open-loop gain promises at least seventy thousand, and typically twice that. The gain-bandwidth product has only a typical value, one point two megahertz, and no promise at all.</p><p>Try it in a simulated amplifier, with a gain of one hundred and its input grounded. The typical offset adds about thirty millivolts at the output. The guaranteed maximum adds about three hundred. Same part, tenfold difference. Design for the column that is guaranteed.</p><p>The last page to read is the application circuit, with its layout advice: a point one microfarad capacitor close to the supply pins. On a breadboard as on a printed board, placement changes the behaviour, even when the schematic does not.</p><p>Now a circuit that fails, an illustrative one. A nine volt battery, a regulator, a button, a base resistor, a transistor used as a switch, and an LED lamp. Hold the button, and the lamp stays dark. Do not guess. Troubleshooting is comparing a prediction with a measurement. First, measure the supply on the pins of the parts themselves: five volts, as predicted. Then follow the signal, block by block, and write down the expected voltage before you touch the probe.</p><p>The base should sit about 0.7 volts above ground. Measured: 0.67. Good. A transistor switched fully on should leave its collector near zero, about a tenth of a volt. Measured: 3.2 volts. This is the block that disagrees. The board was drawn for a BC547, with the collector on leg one. The part fitted is a 2N3904, with its emitter there. Their pinouts are opposite, the legs are swapped, and the lamp gets less than one milliampere instead of nearly ten.</p><p>The other classic faults hide the same way. An electrolytic capacitor fitted backwards, which can fail. A ground that was never connected, which leaves a block with no zero to measure from. Each one is a voltage that disagrees with its prediction.</p><p>Back in the living room. A datasheet has a cliff, a trail, and a guaranteed column. A fault is found by predicting, measuring, and comparing. The block that disagrees is the block to check.</p><p>Next: a phone charger.</p>          </div>
+        </details>
       </div>
       </div>
     </article>

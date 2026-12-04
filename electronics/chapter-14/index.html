@@ -24,7 +24,7 @@
     <div class="brand"><span class="tagpill">ELEC · 14</span><span class="caps">CHAPTER 14</span></div>
     <h1 class="h1-chapter">Between two worlds</h1>
     <div class="pills">
-<span class="pill soon">VIDEOS COMING SOON</span>    </div>
+<span class="pill y">4 VIDEOS · 14 MIN</span>    </div>
   </div>
   <div class="card soon banner">
     <span class="pill soon">JUPYTER BOOK</span>
@@ -53,85 +53,89 @@
     <a href="../chapter-14/" class="on" aria-current="page">14 · Between two worlds</a>
     <a href="../chapter-15/">15 · Reading a schematic</a>
     <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
   </nav>
   <div class="list">
-    <article class="card ep soon" id="ep-14.1">
+    <article class="card ep" id="ep-14.1">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_14.1_Sampling_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 14.1</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 14.1</span><span>3:29</span></span>
         <h3>Sampling</h3>
+<p class="summary">Sampling reads a smoothly varying voltage at regular ticks. Sampled at 10 kHz, a 9 kHz wave gives exactly the dots of a 1 kHz wave: this is aliasing, like a filmed wagon wheel creeping backwards. The rule is to sample at more than twice the highest frequency, and to filter before the converter, because afterwards a ghost looks just like a real tone.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Welcome to the bakery kitchen. The scale on the table shows two hundred and fifty grams, in digits. But its sensor gives a voltage that moves smoothly, like everything in the real world. To get numbers, a chip reads that voltage at regular ticks, and writes each value down.</p><p>This is called sampling. Here is a one kilohertz wave, sampled ten thousand times a second. That makes ten dots per cycle, and joining the dots gives the wave back. Now a nine kilohertz wave, sampled at the same rate. Its dots are exactly the dots of the slow wave. From the samples alone, nine kilohertz has become one kilohertz.</p><p>This is aliasing: a fast wave, sampled too rarely, passes for a slow one. The fake frequency is the distance to the nearest multiple of the sampling rate. Nine kilohertz sits one away from ten, so it shows up at one. So do eleven and nineteen.</p><p>You have seen this at the cinema. A film is a string of still photos, twenty-four every second. Film a wagon wheel with eight spokes. Between two photos, it turns seven eighths of the gap between spokes. But the eye matches each spoke with the nearest one in the next photo, and that one sits one eighth of a gap behind. So on screen the wheel creeps backwards, while the wagon races ahead.</p><p>Now sweep the true frequency from zero to twenty kilohertz, and plot what the samples show. Up to five kilohertz, the samples tell the truth. Beyond that, the line folds back down, then up, then down again. Five kilohertz is half the sampling rate. Hence the rule: sample at more than twice the highest frequency in the signal.</p><p>The idea has several fathers. In 1915, Edmund Whittaker gave a formula that rebuilds a smooth curve from evenly spaced values. In 1928, Harry Nyquist showed that a telegraph line carries at most twice its bandwidth in pulses per second. In 1933, Vladimir Kotelnikov stated the sampling theorem for engineers. And in January 1949, Claude Shannon set it out in Communication in the presence of noise.</p><p>Now the part that matters most. A real signal carries more than we want. Here is the wanted one kilohertz, plus half a volt at eight kilohertz. Sample at ten kilohertz, and the intruder lands at two kilohertz. After the converter, it is just more numbers in the list. It sits exactly where a real two kilohertz tone would be, so no program can tell it apart.</p><p>So the cure must come before the converter, while the signal is still analog. It is a low pass filter, here two resistors and two capacitors. In the simulation, the one kilohertz wave keeps seventy-nine percent of its size. The intruder keeps only twelve percent: its ghost shrinks from half a volt to fifty-nine millivolts. A real filter is a slope, not a wall, so converters sample with a margin. Audio CDs take forty-four thousand one hundred samples a second, for hearing that stops near twenty kilohertz.</p><p>Back in the bakery kitchen. The scale&#39;s chip samples its sensor at regular ticks. Sample at more than twice the highest frequency, or fast waves pose as slow ones. And filter before the converter, because afterwards a ghost looks just like the real thing.</p><p>Next time: how many digits each sample gets, and how converters work inside.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-14.2">
+    <article class="card ep" id="ep-14.2">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_14.2_Quantization-and-converters_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 14.2</span><span>SOON</span></span>
-        <h3>Quantization: how many bits</h3>
+        <span class="cart"><span>PLATE 14.2</span><span>3:25</span></span>
+        <h3>Quantization and converters</h3>
+<p class="summary">A converter with N bits has two to the N codes, turning a smooth wave into a staircase; ten bits over 5 V give steps of about 4.9 mV, and each extra bit buys six decibels. Inside, converters weigh by successive approximation, count ones in a sigma-delta stream, or time a capacitor. The limit: bits below the noise only count the noise.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>The bakery scale samples its sensor at regular ticks. But each sample is a smooth voltage, and the chip can only store a whole number. How many numbers can it choose from?</p><p>A converter with N bits has two to the N codes. Three bits give eight codes, so the range is cut into eight equal steps. The smooth wave becomes a staircase. The step is the range divided by two to the N. Ten bits over five volts give one thousand and twenty-four steps of about 4.9 millivolts.</p><p>Between the wave and the staircase there is always an error, never more than half a step. It wanders like a fine hiss, called quantization noise. For an ideal converter and a sine wave that fills the whole range, the signal to noise ratio is 6.02 times N, plus 1.76 decibels. Each extra bit halves the step and buys six decibels. We quantized simulated sine waves from four to sixteen bits, and every measurement fell within about half a decibel of that line.</p><p>Now, inside the converters. The first one weighs the voltage, like a pharmacist with a box of brass weights. On one pan sits the unknown voltage, on the other a weight worth half the range. Not too heavy? Keep it, and the bit is one. Next, a quarter of the range. Too heavy? Take it off, and the bit is zero. Then an eighth, and so on, down to the smallest weight, which is one step. This is the successive approximation converter: one question per bit, one bit per clock tick. Eight ticks, and 3.3 volts becomes the code one hundred and sixty-eight.</p><p>The second kind answers with a single bit, but very fast. Each bit says whether the output so far falls short of the input or overshoots it, and the next bit corrects it. So the density of ones follows the voltage. A digital filter then averages the stream into precise numbers. This sigma-delta design is the usual choice for audio, and for the chips that record signals from the body.</p><p>The third kind lives in handheld multimeters, like the classic ICL7106 chip. It charges a capacitor from the input for a fixed time, one thousand clock counts. Then it drains it with a known reference, and counts until it is empty. The count is the reading: 1.234 volts takes 1234 counts. The same capacitor fills and empties, so its exact value cancels out.</p><p>Signals from the body are tiny, so their converters use twenty-four bits. One such chip, the ADS1299, has a gain of 24 and a 4.5 volt reference. Its step is about 0.022 microvolts. But its own noise is about one microvolt, peak to peak: some forty-five steps. Back to the brass weights. When the pan trembles more than the smallest weights, they only weigh the trembling. In our simulation, throwing away the last three bits cost less than half a decibel. Bits below the noise only count the noise.</p><p>Back in the bakery. The scale&#39;s converter cuts its range into two to the N steps. Each bit buys six decibels, until the noise takes over. And inside, a converter weighs, counts ones, or times a capacitor.</p><p>Next: pulse-width modulation, and the way back to analog.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-14.3">
+    <article class="card ep" id="ep-14.3">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_14.3_Pulse-width-modulation-and-back-to-analog_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 14.3</span><span>SOON</span></span>
-        <h3>Inside the converter</h3>
+        <span class="cart"><span>PLATE 14.3</span><span>3:34</span></span>
+        <h3>Pulse-width modulation, and back to analog</h3>
+<p class="summary">A pin that knows only 0 and 5 V can still deliver an average: the duty cycle times five volts, a quarter on giving 1.25 V. A motor winding, an LED seen by the eye or an RC low-pass filter does the averaging, and the frequency must beat the load. The trap: a filter that hides the ripple is also slow to follow a change.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>The bakery scale has a display that is too bright at night, and a chip that cannot dim it. An output pin knows only two levels: zero volts, or five. So how does it ask for two volts?</p><p>Picture a white disc with a black wedge, spinning. Turn it slowly, and you see the wedge go round. Spin it fast, and the eye blends black and white into a flat grey. The shade is just the share of white.</p><p>A pin can play that trick in time. It flips between zero and five volts, over and over. The share of each period spent at five volts is the duty cycle of chapter 11. The average is the duty cycle times five volts. A quarter of the time on gives 1.25 volts. Three quarters gives 3.75. The period stays fixed and only the width of the pulse changes, which is why this is called pulse-width modulation, or PWM.</p><p>Who does the averaging? Anything slow. A motor winding holds its current, the coil rule of chapter 6. An LED flickers faster than the eye can follow. And a resistor with a capacitor, a low-pass filter, turns the pulses back into a steady voltage.</p><p>Which frequency? It must beat whatever does the averaging. A winding of ten ohms and ten millihenries has a time constant of one millisecond. At 100 hertz it averages nothing: the current is on, then off. At 20 kilohertz it settles to a steady 125 milliamps. Designers often drive motors above the audible band, about 20 kilohertz, because inside it the motor whines. For LED lighting, a 2015 recommended practice allows full on-and-off flicker only from 1,250 hertz. A popular hobby board gives 490 hertz on most pins. And higher is not free: every edge costs energy, as chapter 11 showed.</p><p>Now the filter. Take 10 kilohms and one microfarad, fed by a one kilohertz train at 25 percent. The corner is about 16 hertz. The output climbs to 1.25 volts in about five time constants, 50 milliseconds. A ripple of 94 millivolts, peak to peak, stays behind. Make the resistor ten times larger, and the ripple falls ten times, but the filter takes ten times longer to settle. That is the trap: a filter that hides the ripple is also slow to follow a change.</p><p>There is also a way back that does not wait: the R-2R ladder. It uses only two resistor values, R and two R. Each bit switch connects its leg to five volts or to zero, and each leg counts half as much as the one before. The output is the reference, times the code, divided by two to the N. With four bits, the code ten gives 3.125 volts. Only the ratio matters: scale every resistor by 20 percent, and the output does not move. But the big legs must match. At ten bits, one percent on the top leg moves the output by two and a half steps.</p><p>So the cheapest converter is a switch and a filter. A transistor fully on or fully off loses almost nothing, as chapter 9 showed. It is the idea behind the regulator of chapter 11, and it will dim a lamp in chapter 16.</p><p>Back in the bakery, the pin still says only zero or five. The duty cycle sets the average, and the frequency must beat the load.</p><p>Next: the microcontroller and its buses, and a kitchen scale.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-14.4">
+    <article class="card ep" id="ep-14.4">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_14.4_The-microcontroller-and-its-buses-and-a-kitchen-scale_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 14.4</span><span>SOON</span></span>
-        <h3>Digital to analog</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-14.5">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 14.5</span><span>SOON</span></span>
-        <h3>Pulse-width modulation</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-14.6">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 14.6</span><span>SOON</span></span>
-        <h3>The microcontroller</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-14.7">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 14.7</span><span>SOON</span></span>
-        <h3>Talking between chips: buses</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-14.8">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 14.8</span><span>SOON</span></span>
-        <h3>Whole circuit: a kitchen scale</h3>
+        <span class="cart"><span>PLATE 14.4</span><span>3:49</span></span>
+        <h3>The microcontroller and its buses, and a kitchen scale</h3>
+<p class="summary">A kitchen scale is a chain of blocks: a load-cell bridge gives one microvolt per gram, an HX711 amplifies it 128 times and digitizes it with 24 bits, and a microcontroller subtracts the tare, scales and averages. Chips talk over UART, I2C or SPI. The traps: two chips with the same I2C address answer together, and the lowest bits show noise, not weight.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>The bakery scale shows 250 grams. Nothing inside it is magic. It is a chain of blocks, and in this video we read every one of them.</p><p>Start with the brain. A microcontroller is a whole small computer on one chip: a processor, flash memory for the program, a little working memory, and pins that talk to the world. The classic ATmega328P has 32 kilobytes of flash and 2 kilobytes of working memory. Its converter reads a pin&#39;s voltage with 10 bits. And no pin may carry more than 40 milliamps.</p><p>But the chip is never alone. It must talk to other chips, and it does so over buses. Picture a class at roll call. The teacher is the microcontroller. The pupils are the other chips, and each one speaks only when named.</p><p>The first bus is UART. Two pupils whisper to each other, with no clock, only an agreed pace. At 9600 bits per second, a byte travels as 10 bits: one start, eight data, one stop. That is about one millisecond per byte.</p><p>The second is I2C, born at Philips in 1982. The whole class shares two wires, one for the clock and one for the data. The teacher calls a 7-bit number. Only the pupil with that number raises a hand, by pulling the data line low on the ninth clock pulse. Seven bits give 128 numbers, 16 are reserved, so 112 pupils can be named.</p><p>No chip ever pushes that line up. Each one only pulls it down, and a resistor pulls it back up. It is the open-drain output with its pull-up, and it is why two chips talking at once do not fight.</p><p>The third is SPI. Here the teacher taps one pupil&#39;s shoulder with a wire of its own, the select wire, while a clock beats time. It takes four wires, but it is fast. This chip can clock it at 8 megahertz.</p><p>Now the scale itself. Under the pan sits a load cell, a metal beam with strain gauges wired as a Wheatstone bridge. For a 5 kilogram cell, a typical rating is 1 millivolt per volt. With 5 volts across the bridge, full load gives 5 millivolts. So one gram gives one microvolt.</p><p>That is far too small for a pin. So a converter made for weigh scales, the HX711, reads the bridge. It amplifies the difference 128 times, and digitizes it with 24 bits. Its full scale is 20 millivolts, so one microvolt becomes about 419 counts. And 250 grams is about 105 thousand counts.</p><p>The HX711 speaks neither I2C nor SPI. It has its own two-wire protocol. The microcontroller pulses a clock pin and reads a data pin, with 25 pulses for one reading.</p><p>Then the microcontroller does the thinking. It subtracts the count of the empty pan, the tare. It multiplies by a scale factor, found once with a known weight. It averages a few readings. And it sends the grams to the display.</p><p>Now the traps. Two chips with the same I2C address answer together, and the teacher hears nonsense. SPI needs one select wire per chip. And the converter has noise of about 50 nanovolts, a twentieth of a gram. The lowest bits show that noise, not weight.</p><p>The whole measuring chain, bridge, amplifier, converter, controller and display, lives inside the scale. The body sensors of the third part of this series use the very same chain.</p><p>So, back in the bakery. The beam bends. The bridge makes microvolts. The converter makes counts. The chip makes grams.</p><p>Next: symbols and conventions.</p>          </div>
+        </details>
       </div>
       </div>
     </article>

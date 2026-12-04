@@ -24,7 +24,7 @@
     <div class="brand"><span class="tagpill">ELEC · 2</span><span class="caps">CHAPTER 2</span></div>
     <h1 class="h1-chapter">The great laws</h1>
     <div class="pills">
-<span class="pill soon">VIDEOS COMING SOON</span>    </div>
+<span class="pill y">5 VIDEOS · 18 MIN</span>    </div>
   </div>
   <div class="card soon banner">
     <span class="pill soon">JUPYTER BOOK</span>
@@ -53,85 +53,109 @@
     <a href="../chapter-14/">14 · Between two worlds</a>
     <a href="../chapter-15/">15 · Reading a schematic</a>
     <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
   </nav>
   <div class="list">
-    <article class="card ep soon" id="ep-2.1">
+    <article class="card ep" id="ep-2.1">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_2.1_Ohms-law_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 2.1</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 2.1</span><span>3:39</span></span>
         <h3>Ohm&#39;s law</h3>
+<p class="summary">Ohm&#39;s law, V = RI: through a 100 Ω resistor, current rises in a straight line through zero, 20 mA at 2 V, and the slope is the resistance. It is not a law of nature. An LED bends away from the line, and a 100 W bulb goes from about 10 Ω cold to 144 Ω hot, hence a switch-on surge above eleven amperes.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>A winter balcony. A string of little lights is wound along the railing. To understand that string, we need the great laws of circuits. Today, the first one: Ohm&#39;s law.</p><p>In eighteen twenty-seven, a German teacher, Georg Ohm, published a short book: The Galvanic Circuit, Investigated Mathematically.</p><p>To measure carefully, he needed a voltage that held still. The batteries of his time drifted. So he used a junction of copper and bismuth, one end in ice, the other in boiling water. A fixed difference in temperature gave a fixed voltage.</p><p>Let us redo his experiment. A source we can turn up, and a resistor of one hundred ohms. Set two volts. The current is twenty milliamperes. Put a dot on the screen: voltage goes up, current goes across.</p><p>Four volts: forty milliamperes. Six volts: sixty. Eight volts: eighty.</p><p>The dots sit like beads on a thread. Pull the thread tight. It is a straight line, and it starts at zero. No voltage, no current. Twice the voltage, twice the current.</p><p>How steep is the line? Up eight volts, across eighty milliamperes. Eight divided by eighty thousandths: one hundred. The slope of the line is the resistance.</p><p>Now put in two hundred ohms. Same voltage, half the current. The new line is twice as steep. A steeper line means a larger resistance.</p><p>That is Ohm&#39;s law. Voltage equals resistance times current. V equals R I.</p><p>It comes in three forms. Know the current, find the voltage: V equals R times I. Know the voltage, find the current: I equals V over R. Measure both, and find the resistance: R equals V over I.</p><p>For example, eight volts across two hundred ohms. I equals V over R: forty milliamperes. The same dot as on the screen.</p><p>Now the same experiment with a white LED. This curve comes from a simple model. Below about two and a half volts, almost nothing flows. Then the current shoots up. At twenty milliamperes, the LED holds about three volts.</p><p>The beads refuse to line up. There is no straight line, so no single resistance. Divide V by I, and you get a different number at every point.</p><p>Now a filament bulb, one hundred watts, for one hundred twenty volts. Its thread bends the other way.</p><p>At low voltage, the curve starts shallow. That is the cold filament: about ten ohms. As the tungsten heats up, its resistance rises, and the curve gets steeper. At full voltage, the hot filament has one hundred forty-four ohms. Fourteen times more.</p><p>Here is the consequence. At the moment you switch it on, the filament is still cold. One hundred twenty volts meet ten ohms: more than eleven amperes, for an instant. Then the filament glows, its resistance climbs, and the current settles below one ampere.</p><p>That surge is hard on the filament. An old bulb often fails just as you switch it on.</p><p>So, is Ohm&#39;s law a law of nature? No. It describes some components: resistors, and wires that stay at the same temperature. Not LEDs. Not a filament that heats up.</p><p>R equals V over I still gives a resistance at every instant. It just does not stay the same.</p><p>So, to remember. V equals R I. For a resistor, voltage and current fall on a straight line through zero, and its slope is the resistance. Many components are not resistors, and their curves bend.</p><p>Next, two laws that hold in every circuit: Kirchhoff&#39;s laws.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-2.2">
+    <article class="card ep" id="ep-2.2">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_2.2_Kirchhoffs-two-laws_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 2.2</span><span>SOON</span></span>
-        <h3>Kirchhoff&#39;s current law</h3>
+        <span class="cart"><span>PLATE 2.2</span><span>3:21</span></span>
+        <h3>Kirchhoff&#39;s two laws</h3>
+<p class="summary">Kirchhoff&#39;s two laws, from 1845: at a junction, currents in equal currents out, which conserves charge; around any loop, climbs equal drops, which conserves energy. In a 9 V network of 1, 3 and 6 kΩ, the junction sits at 6 V and the currents split into 3, 2 and 1 mA. The common mistake: a component uses energy, not current.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Last time, one resistor and one law. But the lights on this balcony are many parts, joined in many ways.</p><p>To follow the current through a whole network, we need two more laws. They were written down in 1845 by Gustav Kirchhoff, a student in Königsberg, twenty-one years old.</p><p>Here is a small network. A nine volt source, one kilohm, then a junction where the wire splits: three kilohms on one side, six kilohms on the other.</p><p>First law: the junction. A junction is a point where three or more wires meet.</p><p>Watch the charges. Three milliamps arrive. Two milliamps leave through one branch, one milliamp through the other. Two plus one is three.</p><p>Think of a junction as a ledger with two columns. In, and out. The columns always balance.</p><p>Charges cannot pile up on a point of wire, and they cannot vanish. So the first law is the conservation of charge, written for one junction: the currents in equal the currents out.</p><p>Second law: the loop. Tip the same circuit into the hill.</p><p>The source lifts each charge nine volts. Down the one kilohm resistor, the charge falls three volts. Down the three kilohm branch, six more. And it is back at the bottom, where it started.</p><p>A loop is any path that closes on itself. Walk once around it. Add the climbs, subtract the drops. The total is always zero. You come home at the altitude you left.</p><p>Take the other branch, through six kilohms. Nine up, three down, six down. Zero again.</p><p>There is even a small loop between the two branches. Down through three kilohms: six volts. Back up through six kilohms, against the current: six volts. Zero.</p><p>So the second law is the conservation of energy. A charge cannot come home richer or poorer than it left.</p><p>Now a common mistake. People say a lamp uses up current. Count the charges on both sides of the one kilohm resistor. Three milliamps go in. Three milliamps come out. Not one is lost.</p><p>What the resistor takes is energy. Each coulomb leaves it three volts lower, so three joules poorer. A component uses energy, not current.</p><p>These two laws are enough to solve any circuit of resistors. Watch.</p><p>Call the voltage of the junction V. The current through the first resistor is nine minus V, over one kilohm. At the junction, it splits into V over three kilohms, and V over six kilohms.</p><p>Write that the junction balances. Solve. V is six volts. Every current follows: three, two and one milliamp. The simulator finds the same numbers.</p><p>In a bigger circuit, you write one such equation for each junction. Put their numbers in a table, and you get what graph theory calls the Laplacian of the network. Graph theory uses it on every kind of network.</p><p>So, two laws. At a junction, the currents in equal the currents out: charge is conserved. Around a loop, the climbs equal the drops: energy is conserved. Together, they solve any resistor circuit.</p><p>Next, the two simplest ways to join parts: in series, and in parallel. And the fairy lights on this balcony, at last.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-2.3">
+    <article class="card ep" id="ep-2.3">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_2.3_Series-and-parallel-and-fairy-lights_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 2.3</span><span>SOON</span></span>
-        <h3>Kirchhoff&#39;s voltage law</h3>
+        <span class="cart"><span>PLATE 2.3</span><span>3:36</span></span>
+        <h3>Series and parallel, and fairy lights</h3>
+<p class="summary">In series, one current flows and resistances add; in parallel, every part sees the same voltage, conductances add, and the group is smaller than its smallest member. An old string of fifty mini-lights on 120 V is one series loop. A hidden shunt keeps it lit when a filament breaks, but the survivors then share more voltage, run hotter and burn out sooner.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Fifty tiny bulbs hang along the balcony rail, and a single plug feeds them all. How do fifty bulbs share one outlet? There are only two ways to join parts in a circuit. Today we meet both.</p><p>The first way is series. The parts sit one after another, on one path. Every charge that leaves the source passes through every part, so the current is the same everywhere. And the loop law says the drops add up to the source.</p><p>Tip the loop onto the hill. Parts in series are the steps of one staircase. The step heights add up, and one stream of charges walks down all of them.</p><p>Take one hundred, two hundred and three hundred ohms in a row. In series, resistances simply add: six hundred ohms. On twelve volts, that makes twenty milliamps, through each one. The drops are two, four and six volts. The biggest resistor takes the biggest step, and the steps sum to twelve.</p><p>The second way is parallel. The parts sit side by side, across the same two wires. So every part feels the same voltage. On the hill, these are staircases side by side, starting from the same landing and ending on the same floor.</p><p>Put one hundred and two hundred ohms in parallel, on twelve volts. Each one gets the full twelve volts. The first passes one hundred and twenty milliamps, the second sixty. The junction law adds them: one hundred and eighty milliamps leave the source. That is about sixty-seven ohms.</p><p>In parallel, resistances do not add. Conductances do. Ten millisiemens plus five makes fifteen. And here is a one-second check: a parallel group is always smaller than its smallest member. Each branch is one more way through, so the whole gets easier to cross.</p><p>Two equal resistors? In series, twice the value. In parallel, half.</p><p>Now, back to the balcony. An old North American string of mini-lights is one series loop: fifty bulbs on one hundred and twenty volts. Fifty steps on one staircase, about two point four volts each. The replacement bulbs are rated two and a half volts, about one hundred and seventy milliamps.</p><p>Series has a famous weakness. Pull one bulb out of its socket, and the only path is broken. No current, anywhere. The whole string goes dark.</p><p>So each bulb hides a rescue. A fine wire, the shunt, is wound across the two posts that hold the filament, under an insulating coating. Normally, it does nothing. When the filament breaks, that gap is the only open point in the loop. So the whole mains voltage appears across that one bulb. The coating gives way, the shunt closes, and the string stays lit.</p><p>But watch the staircase. Now forty-nine bulbs share the one hundred and twenty volts. When ten have failed, forty bulbs share it: three volts each, a fifth above their rating.</p><p>More voltage means more current, and more heat. The filaments glow hotter and brighter, and they burn out sooner. Each failure brings the next one closer. That is the loop law, at work on the balcony.</p><p>This is why longer sets are built from several series strings, wired in parallel to each other. Inside each string, one current. Between strings, one voltage. A dead string leaves its neighbours lit.</p><p>So. Series: one path, one current, and resistances add. Parallel: one voltage, currents add, conductances add, and the result is smaller than the smallest.</p><p>Next time, we use a series pair on purpose, to pick off any fraction of a voltage. The voltage divider.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-2.4">
+    <article class="card ep" id="ep-2.4">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 2.4</span><span>SOON</span></span>
-        <h3>Series and parallel</h3>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_2.4_The-voltage-divider_KAWAII.mp4"></video>
+</figure>
+
       </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-2.5">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 2.5</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 2.4</span><span>3:18</span></span>
         <h3>The voltage divider</h3>
+<p class="summary">Two resistors in series, with the output taken between them, divide a voltage: output equals input times the bottom resistor over the sum. Ten and ten kilohms on 12 V give 6 V, and a potentiometer lets the mark slide. The rule: a divider divides only if no current is drawn, and a 10 kΩ load drags the output down to 4 V.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>You have twelve volts. But the part you want to feed needs six, or four, or a level you can turn with a knob. You do not need a new source. Two resistors are enough. Today, the voltage divider.</p><p>Here it is. Two resistors in series across the source, and an output wire taken from the point between them. Ten kilohms on top, ten kilohms below.</p><p>Series means one current. Twelve volts over twenty kilohms gives zero point six milliamps. The loop law shares the twelve volts between the two drops, in proportion to their resistances. Equal resistors, equal drops. So the middle sits at six volts.</p><p>Picture the drop as a measuring tape, stretched from twelve volts down to zero. Each resistor takes a length of tape that matches its resistance. The output is the mark where the two lengths meet.</p><p>Make the top resistor twenty kilohms. The tape is now thirty kilohms long, and the bottom piece is one third of it. The output falls to four volts.</p><p>That is the whole law. The output equals the input, times the bottom resistor, divided by the sum of both.</p><p>Now let the mark slide. A potentiometer is one resistive track with a third contact, the wiper, that rides along it. The track is the tape, and the wiper is a clip you move. Turn the knob, and the output glides from zero all the way to twelve volts. Many volume knobs work this way.</p><p>In episode four point three, a sensor takes the place of one resistor, and the mark moves by itself, with temperature or with light.</p><p>So far, nothing was connected to the output. Now hang something on it: a load of ten kilohms.</p><p>The load sits in parallel with the bottom resistor. Together they make only five kilohms. The bottom piece of tape shrinks, and the mark slides down. Four volts, not six.</p><p>Watch the charges. Part of the current now leaves through the output. So the top resistor carries more, zero point eight milliamps, and takes a bigger drop.</p><p>Let us sweep the load, from ten megohms down to one hundred ohms. A light load barely matters. One megohm costs half a percent. A heavy load drags the output toward zero. One kilohm leaves a single volt.</p><p>Here is the rule to keep. A divider divides only if you take no current from it. Every bit of current you draw pulls the mark down.</p><p>That is why a divider sets a level, but powers nothing. A hungry part needs a real supply, and that is chapter eleven.</p><p>You will meet this circuit more than any other in the series. Resistive sensors are read through a divider. And in chapter seventeen, the electrode on the skin and the amplifier behind it form one too. The amplifier must take almost no current, or the signal shrinks before it is even measured.</p><p>So. Two resistors in series, the output between them. The output is the input, times the bottom, over the sum. A potentiometer lets the mark slide. And a divider only divides when nothing pulls on it.</p><p>How big must a load be to count as light? Next time, we look at the divider from its output, and it turns into one source and one resistor. Equivalent circuits.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-2.6">
+    <article class="card ep" id="ep-2.5">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_2.5_Equivalent-circuits_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 2.6</span><span>SOON</span></span>
-        <h3>Equivalent circuits: Thévenin and Norton</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-2.7">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 2.7</span><span>SOON</span></span>
-        <h3>Joule heating</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-2.8">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 2.8</span><span>SOON</span></span>
-        <h3>Whole circuit: a string of fairy lights</h3>
+        <span class="cart"><span>PLATE 2.5</span><span>3:45</span></span>
+        <h3>Equivalent circuits</h3>
+<p class="summary">Seen from two terminals, any linear circuit is one source and one resistance: open-circuit voltage over short-circuit current. A 12 V divider of two 10 kΩ resistors becomes 6 V in series with 5 kΩ, the Thévenin equivalent, or 1.2 mA in parallel with 5 kΩ, the Norton one. A load ten times the output impedance loses nine percent; a hundred times, one.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Last time, a divider took twelve volts and gave six. But the moment we hung a load on it, the six volts sagged. How much, and why?</p><p>One idea answers both. It works on any circuit seen from two terminals. Equivalent circuits.</p><p>Picture a sealed box with two sockets. Inside is a circuit you cannot see: sources and resistors, as long as they are linear. You may only touch the two sockets.</p><p>Today the box holds the divider from last time. Twelve volts, ten kilohms, ten kilohms. Two tests are enough to know it.</p><p>Test one: leave the sockets open, and read the voltage. Six volts. That is the open-circuit voltage.</p><p>Test two: join the sockets with a wire, and read the current. One point two milliamps. That is the short-circuit current.</p><p>On a graph of voltage against current, the two tests are the two ends of a straight line. Its slope is the resistance of the box. Six volts over one point two milliamps is five kilohms.</p><p>So, from outside, the box is one source of six volts in series with five kilohms. That is the Thévenin equivalent. Or it is one current source of one point two milliamps in parallel with five kilohms. That is the Norton equivalent.</p><p>Hang a load of ten kilohms on the box, on the Thévenin circuit, and on the Norton circuit. All three read four volts, the number from last time. Try one kilohm, a hundred kilohms, a megohm. The three still agree.</p><p>The idea is older than it looks. Hermann von Helmholtz derived it in eighteen fifty-three, with a two-resistor example. Léon Thévenin, a French telegraph engineer, found it again in eighteen eighty-three, apparently unaware of Helmholtz. In nineteen twenty-six, Hans Mayer at Siemens published the current-source form, and Edward Norton wrote it in an internal Bell Labs report.</p><p>Now the sag. Connect a load, and the circuit is a plain loop: the source, its internal resistance, the load. The load keeps a share of the six volts: its own resistance, over the sum of both.</p><p>Engineers call the internal resistance the output impedance of the source, and the load&#39;s resistance the input impedance of whatever it feeds.</p><p>A load equal to the output impedance gets half. A load ten times larger loses nine percent. A hundred times larger, one percent.</p><p>Ten times is a habit of engineers, not a law. If one percent matters, ask for a hundred. If a tenth of a percent matters, ask for a thousand.</p><p>Take the electrode on the skin. From its two terminals, skin and electrode are one source with a large internal resistance. The amplifier is its load.</p><p>With gel, say five kilohms. On dry skin, a hundred eighty. An amplifier input of ten megohms loses about one point eight percent on dry skin, and five hundredths of a percent with gel.</p><p>One more step. With alternating signals, resistance becomes impedance, a complex number. The recipe stays the same: open-circuit voltage over short-circuit current, each one complex. A few lines of Python give the impedance at every frequency. Dry skin: about one hundred seventy-nine kilohms at ten hertz, sixteen at one kilohertz.</p><p>So. Seen from two sockets, any linear circuit is a source and a resistance. Open-circuit voltage over short-circuit current gives that resistance. The load keeps its share: ten times larger loses nine percent, a hundred times, one.</p><p>Next time, we measure for real, and find that the instrument is a load too. The multimeter.</p>          </div>
+        </details>
       </div>
       </div>
     </article>

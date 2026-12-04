@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Other sensors · Electronics · Animated science series</title>
+<meta name="description" content="Electronics, chapter 19: Other sensors.">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="page">
+<header class="top">
+  <a class="brand" href="../../"><span class="caps">Animated science series</span></a>
+  <nav class="nav">
+    <a href="../../" class="on">SERIES</a>
+    <a href="../../books/">BOOKS</a>
+  </nav>
+</header>
+<main>
+<nav class="crumb"><a href="../../">SERIES</a> / <a href="../">ELECTRONICS</a> / <b>CHAPTER 19</b></nav>
+<section class="hero">
+  <div class="herotext">
+    <div class="brand"><span class="tagpill">ELEC · 19</span><span class="caps">CHAPTER 19</span></div>
+    <h1 class="h1-chapter">Other sensors</h1>
+    <div class="pills">
+<span class="pill y">4 VIDEOS · 15 MIN</span>    </div>
+  </div>
+  <div class="card soon banner">
+    <span class="pill soon">JUPYTER BOOK</span>
+    <h3 class="muted">Book chapter · coming soon</h3>
+    <p class="small muted">This chapter of the book will appear here.</p>
+  </div>
+</section>
+
+<div class="layout">
+  <nav class="card side" aria-label="Chapters">
+    <span class="caps">CHAPTERS</span>
+    <a href="../chapter-0/">0 · Teaser (3 min)</a>
+    <a href="../chapter-1/">1 · Quantities and units</a>
+    <a href="../chapter-2/">2 · The great laws</a>
+    <a href="../chapter-3/">3 · Measuring</a>
+    <a href="../chapter-4/">4 · Resistors</a>
+    <a href="../chapter-5/">5 · Capacitors</a>
+    <a href="../chapter-6/">6 · Coils and magnetism</a>
+    <a href="../chapter-7/">7 · Alternating current and filters</a>
+    <a href="../chapter-8/">8 · Diodes</a>
+    <a href="../chapter-9/">9 · Transistors</a>
+    <a href="../chapter-10/">10 · The op-amp</a>
+    <a href="../chapter-11/">11 · Powering a circuit</a>
+    <a href="../chapter-12/">12 · Noise, grounds and separation</a>
+    <a href="../chapter-13/">13 · Logic</a>
+    <a href="../chapter-14/">14 · Between two worlds</a>
+    <a href="../chapter-15/">15 · Reading a schematic</a>
+    <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/" class="on" aria-current="page">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
+  </nav>
+  <div class="list">
+    <article class="card ep" id="ep-19.1">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_19.1_Slow-resistances-skin-conductance-and-temperature_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>PLATE 19.1</span><span>3:55</span></span>
+        <h3>Slow resistances: skin conductance and temperature</h3>
+<p class="summary">Skin conductance is read by applying a constant half volt across two finger electrodes and measuring the current; a thermistor loses 4.5 percent of its resistance per degree at 25 degrees, along a curve Steinhart and Hart straightened in 1968. Both signals are slow, so offset, drift and self-heating matter more than fast noise. The trap: placement, as wrist conductance mostly follows temperature regulation.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Two sensors in this room are nothing more than resistances that change slowly. One sits on the skin of your fingers. The other is a tiny bead that feels temperature.</p><p>First, the skin. Sweat is salty water, so when the glands in your fingertips fill, the skin conducts a little better. Two electrodes go on the last bone of two fingers, where the glands are most active. Between metal and skin sits a gel of sodium chloride, at 0.050 to 0.075 molar, close to the salt of sweat itself.</p><p>Now the circuit. We apply a constant half volt across the electrodes, and we measure the current. The Society for Psychophysiological Research recommended constant voltage in 1981, and its 2012 report gives half a volt. The current is proportional to the conductance of the skin, counted in microsiemens: one over a megohm. Take a skin of 200 kilohms, an illustrative value. That is 5 microsiemens, and 2.5 microamps.</p><p>Now a sound makes you jump. One to four seconds later, the conductance climbs by a fraction of a microsiemens, then slowly falls back. In our simulation it begins two seconds later, and peaks 0.4 microsiemens above the level.</p><p>Second, temperature. A thermistor loses about four to five percent of its resistance for each degree of warming: 4.5 percent at 25 degrees, for our ten-kilohm example. In a divider, as in chapter four, the middle voltage tells the temperature: 3.86 volts at zero degrees, 2.50 at 25, and 1.73 at 40. That curve is not a straight line. Against a straight line from zero to 60 degrees, it misses by 0.22 volts, about 4.6 degrees. Plot the logarithm of the resistance against one over the temperature, and it straightens. In 1968, Steinhart and Hart wrote that idea as an equation, with a cubic term and three coefficients for each thermistor.</p><p>But the current that reads the thermistor also heats it. A common ten-kilohm model dissipates 7 milliwatts per degree. Here it takes 0.625 milliwatts, so it warms by 0.089 degrees, over about a minute. So use the smallest current that still leaves a readable signal.</p><p>Both sensors are slow, and a slow measurement lives at DC. Think of a bathroom scale. The wobble when you step on is fast noise, and it averages away: our 0.019 microsiemens shrinks tenfold in one second. But a scale that is not set to zero is wrong by the same amount every time, and a scale whose battery sags drifts more each week. Here the offset is 0.093 microsiemens, and drift makes it 0.207 after twenty seconds. Nothing averages that away. Imagine a scale that only reports changes: it jumps when you step on, then returns to zero. That is a high-pass filter, from chapter seven, and it erases the weight itself. At half a hertz, our skin level vanishes, and the response keeps only a third of its height.</p><p>One trap: the place. At the wrist, conductance mostly follows the body&#39;s temperature regulation, and the 2012 recommendations advise against it. Even on the fingers, the baseline shifts about 3 percent per degree of skin temperature, and with the pressure of the sensor.</p><p>Back in the room: salty skin read at half a volt, and a bead that warms with its own current. Watch offset, drift, and self-heating before fast noise. Next: the body&#39;s rhythms, a breathing belt and a pulse of light.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <article class="card ep" id="ep-19.2">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_19.2_The-bodys-rhythms-a-breathing-belt-and-a-pulse-of-light_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>PLATE 19.2</span><span>3:33</span></span>
+        <h3>The body&#39;s rhythms: a breathing belt and a pulse of light</h3>
+<p class="summary">A breathing belt holds a strain gauge whose 350 ohms gain only 0.7 ohms per breath; a Wheatstone bridge removes the steady part, and an instrumentation amplifier lifts the difference to one volt. A pulse sensor sees blood dim the returning light at each beat. It blinks its LED to subtract room light, filters the beat, and keeps the steady level to detect slipping.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>This is the experiment room: a screen, a chair, and an amplifier waiting for its sensors. Today, two sensors that follow the body&#39;s rhythms. A belt for breathing, and a light for the pulse.</p><p>An adult at rest breathes about twelve to twenty times a minute. Each breath widens the chest, and a belt around it stretches. Inside the belt sits a strain gauge: a thin metal track that gets longer and thinner. Its resistance rises by about twice its stretch, in percent. That factor of two is the gauge factor.</p><p>Say one breath stretches our gauge by a tenth of a percent. Its 350 ohms gain only 0.7 ohms. Picture a tall tower with a small flag on top. The 350 ohms are the tower, and the breath is the flag. We want the flag, not the tower.</p><p>So the gauge goes into a Wheatstone bridge: two voltage dividers side by side, one of them holding the gauge. With five volts on top, both midpoints sit at two and a half volts. At rest they are equal, and their difference is zero: the tower is gone. At the top of a breath, a difference of two and a half millivolts appears. An instrumentation amplifier multiplies that difference, here by four hundred, and ignores the two and a half volts both sides share. One breath becomes one volt.</p><p>Other belts use a piezoelectric film, or a coil of wire whose inductance follows the size of the chest.</p><p>Now the pulse, with light. An LED and a photodiode sit side by side on the skin. Light enters, scatters through the tissue, and part of it comes back. At each heartbeat, a little more blood arrives, and blood absorbs light. So the light that comes back dips at every beat.</p><p>That dip is a flag on a very tall tower. Pulse monitors display it from 0.02 to 20 percent of the steady light, depending on circulation. In our simulation, it is one percent: ten millivolts on one volt.</p><p>Room light piles onto the tower, and a passing shadow shakes it. So, as in the smoke detector, the LED blinks, and what the photodiode sees in the dark is subtracted. Then a band-pass filter keeps only what moves at the pace of a heart, and amplifies it. The flag stands alone. The tower is not thrown away: a low-pass filter keeps it. If the sensor slips, the tower falls, and the device knows the contact is bad.</p><p>Hertzman introduced this measurement in 1937 and 1938. In 1974, Takuo Aoyagi compared red and infrared light: the idea behind the pulse oximeter, which estimates the oxygen carried by the blood.</p><p>This is the previous chapter, made simpler: one source and one detector. Yet the same problem returns: a small signal on a large one, and room light to remove. Watches use green light, near 530 nanometres. In a 2013 study, green followed the heart best during motion. But on darker skin, the evidence is mixed: in a 2022 review of ten studies, four found it less accurate, four found no difference.</p><p>Back in the experiment room. Breathing stretches a gauge: a bridge removes the tower, and an amplifier lifts the flag. The pulse dims the light: subtract the room, then filter the beat. And keep the steady level: it tells you the sensor is in place.</p><p>Next: a capacitor that moves, in an accelerometer and a microphone.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <article class="card ep" id="ep-19.3">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_19.3_A-capacitor-that-moves-accelerometer-and-microphone_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>PLATE 19.3</span><span>3:55</span></span>
+        <h3>A capacitor that moves: accelerometer and microphone</h3>
+<p class="summary">A capacitor with a moving plate turns position into capacitance. In an accelerometer, a proof mass between fixed fingers forms two capacitors, one rising as the other falls, so the reading is differential. An electret microphone&#39;s charged membrane gives about 6.3 mV per pascal, only about 0.13 mV for normal conversation, riding on more than a volt that a coupling capacitor blocks.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Welcome back to the experiment room. Two more sensors join the participant today, and they share one trick: a capacitor whose plate can move. One feels motion. The other hears a voice.</p><p>Remember the capacitor: two plates facing each other across a gap. Halve the gap, and the capacitance doubles. So if one plate is free to move, the capacitance tells you where it is.</p><p>Picture a strap hanging in a tram, between two poles. When the tram brakes, the strap swings forward, toward one pole and away from the other. That is an accelerometer. Inside the chip, a tiny proof mass hangs on silicon springs, and its fingers sit between fixed fingers. Each moving finger forms two capacitors, one on each side.</p><p>When the mass moves, one gap shrinks and the other grows. One capacitance rises while the other falls. Drive the two fixed plates with opposite square waves, and the middle plate settles on the difference, exactly in proportion to the displacement. It is a differential measurement again: whatever changes both capacitors the same way cancels out. A demodulator then turns it into a slow, steady reading.</p><p>In this simulation, with illustrative values, each capacitor holds one hundred femtofarads at rest. Braking at zero point two g moves the mass by five percent of the gap. One side climbs to one hundred and five, the other drops to ninety-five. The output follows the ride, and matches the formula to a tenth of a millivolt.</p><p>The first commercial accelerometer built this way on a single chip was the ADXL50, from Analog Devices, introduced in 1991 to fire car airbags. It measured up to fifty g.</p><p>A recent part like the ADXL345 measures up to sixteen g. You no longer read a voltage. You read a number in a register, over I2C or SPI, two common ways for a chip to send numbers down a few wires. One g reads about two hundred and fifty-six counts. You choose it from its datasheet: the range, the rate, up to thirty-two hundred readings a second, and the filtering.</p><p>Now the microphone. In 1962, Gerhard Sessler and James West, at Bell Labs, made the electret microphone. Its membrane carries a permanent charge, facing a fixed plate. Sound pushes the membrane, the gap changes, and the voltage follows. No tram here: the air pushes the strap itself.</p><p>That plate can barely drive anything, so a transistor sits inside the capsule. You feed it through a resistor: two point two kilohms from two volts, in a typical datasheet. It gives minus forty-four decibels per pascal, about six point three millivolts for one pascal.</p><p>One pascal is ninety-four decibels of sound pressure, a loud sound. Normal conversation is about sixty decibels: fifty times less pressure, and about zero point one three millivolts.</p><p>That tiny wiggle rides on more than a volt of steady level. So a coupling capacitor blocks the steady part, the high-pass of chapter seven, and a preamplifier multiplies the rest by one hundred. The simulation gives six hundred and thirty millivolts for one pascal, and about thirteen for conversation.</p><p>Same phenomenon, two opposite sensors. The accelerometer is slow, and already digital. The microphone gives a weak, fast, analog signal. Many recent microphones go digital too: a MEMS microphone with a PDM output sends a stream of single bits, with more ones when the pressure rises.</p><p>So: a moving plate changes a gap, the gap changes a capacitance, and two capacitances read against each other give a clean, differential signal. Next: trigger lines, and a screen-flash detector.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <article class="card ep" id="ep-19.4">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_19.4_Trigger-lines-and-a-screen-flash-detector_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>PLATE 19.4</span><span>3:52</span></span>
+        <h3>Trigger lines, and a screen-flash detector</h3>
+<p class="summary">A trigger line dates the order to show a picture, not the picture itself: the screen redraws from top to bottom, and its pixels take milliseconds to change. A photodiode under a corner square, a transimpedance amplifier, a comparator with hysteresis and an optocoupler date the light instead. In simulation, light arrives 13.2 ms after the trigger at the top, 28.3 ms at the bottom.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Back in the experiment room, with one last question for chapter nineteen.</p><p>The computer shows a picture on the screen, and the amplifier has to record the exact instant it appeared. How does the amplifier find out?</p><p>The oldest answer is a wire. A trigger line carries a logic signal, the kind chapter thirteen explained, from the computer to the amplifier.</p><p>The classic version is the parallel port: eight data lines, D0 to D7, on pins 2 to 9 of its DB-25 connector. Eight lines make 256 codes, so every kind of picture can have its own number. Today it is often a USB box instead.</p><p>The wire itself is not the problem. The time is lost elsewhere.</p><p>USB talks only once per frame: every millisecond at full speed, every 125 microseconds at high speed. A 60 hertz screen redraws every 16.7 milliseconds, from top to bottom, and its pixels need a few more milliseconds to change.</p><p>Here is an illustration. The program asks for the picture, and the trigger leaves within a millisecond. But the screen starts the redraw that carries the picture only 11.7 milliseconds later, and the top row comes first. Then the pixels climb. Only the light on the screen says when the picture is really there.</p><p>Think of a restaurant. The order ticket prints the instant you order. The kitchen works in batches, a waiter carries the plate, and the dish lands on your table later. The ticket dates the order, not the meal. The only reliable date is the one at your table.</p><p>That is the whole point. A trigger does not date the event. It dates the order to show it.</p><p>So we put a sensor where the participant looks. A photodiode is stuck in a corner of the screen, under a small square that goes from black to white with each picture.</p><p>In our simulation, the white square gives the photodiode 2 microamps. A transimpedance amplifier turns that into a voltage: 2 microamps through 100 kilohms is 0.2 volt.</p><p>The pixels rise slowly, and the signal carries noise. A plain comparator chatters around its threshold: 75 edges instead of one.</p><p>A comparator with hysteresis, like the thermostat of chapter ten, has two thresholds, set by a ratio of resistors: 0.101 volt going up, and 0.059 volt going down. Now there is one clean edge, a logic output.</p><p>Last, an optocoupler. The LED lights, the phototransistor answers, and no wire crosses the gap. Each device keeps its own ground. Tying the grounds together through trigger cables would build the ground loop of chapter twelve.</p><p>The whole chain, from the comparator to the coupler, adds about 10 microseconds.</p><p>Now compare the two dates. With the square in the top corner, the light arrives 13.2 milliseconds after the trigger. In the bottom corner, 28.3, because the screen is drawn from top to bottom. A 2020 timing study measured about 4 milliseconds at the top of the screen, and more lower down. Some monitors add 20 to 30 milliseconds of processing that no software can see. The photodiode reveals tens of milliseconds.</p><p>With several devices, the lab streaming layer, by Kothe and colleagues in 2025, puts every stream on one common clock.</p><p>Back in the room: the trigger dates the order, the light dates the picture, and the optocoupler keeps the grounds apart. Measure where the participant looks.</p><p>Next, the first bonus episode: the laws of this series, in a few lines of Python.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <div class="prevnext">
+<a class="btn" href="../chapter-18/">← 18 · SENSING LIGHT</a><a class="btn main" href="../bonus/">B · CODE →</a>    </div>
+  </div>
+</div>
+</main>
+<footer class="foot">
+  <span>Animated science series</span>
+  <span class="muted">Videos hosted in Canada</span>
+</footer>
+</div>
+</body>
+</html>

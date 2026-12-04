@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sensing a potential on the skin · Electronics · Animated science series</title>
+<meta name="description" content="Electronics, chapter 17: Sensing a potential on the skin.">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="page">
+<header class="top">
+  <a class="brand" href="../../"><span class="caps">Animated science series</span></a>
+  <nav class="nav">
+    <a href="../../" class="on">SERIES</a>
+    <a href="../../books/">BOOKS</a>
+  </nav>
+</header>
+<main>
+<nav class="crumb"><a href="../../">SERIES</a> / <a href="../">ELECTRONICS</a> / <b>CHAPTER 17</b></nav>
+<section class="hero">
+  <div class="herotext">
+    <div class="brand"><span class="tagpill">ELEC · 17</span><span class="caps">CHAPTER 17</span></div>
+    <h1 class="h1-chapter">Sensing a potential on the skin</h1>
+    <div class="pills">
+<span class="pill y">4 VIDEOS · 15 MIN</span>    </div>
+  </div>
+  <div class="card soon banner">
+    <span class="pill soon">JUPYTER BOOK</span>
+    <h3 class="muted">Book chapter · coming soon</h3>
+    <p class="small muted">This chapter of the book will appear here.</p>
+  </div>
+</section>
+
+<div class="layout">
+  <nav class="card side" aria-label="Chapters">
+    <span class="caps">CHAPTERS</span>
+    <a href="../chapter-0/">0 · Teaser (3 min)</a>
+    <a href="../chapter-1/">1 · Quantities and units</a>
+    <a href="../chapter-2/">2 · The great laws</a>
+    <a href="../chapter-3/">3 · Measuring</a>
+    <a href="../chapter-4/">4 · Resistors</a>
+    <a href="../chapter-5/">5 · Capacitors</a>
+    <a href="../chapter-6/">6 · Coils and magnetism</a>
+    <a href="../chapter-7/">7 · Alternating current and filters</a>
+    <a href="../chapter-8/">8 · Diodes</a>
+    <a href="../chapter-9/">9 · Transistors</a>
+    <a href="../chapter-10/">10 · The op-amp</a>
+    <a href="../chapter-11/">11 · Powering a circuit</a>
+    <a href="../chapter-12/">12 · Noise, grounds and separation</a>
+    <a href="../chapter-13/">13 · Logic</a>
+    <a href="../chapter-14/">14 · Between two worlds</a>
+    <a href="../chapter-15/">15 · Reading a schematic</a>
+    <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/" class="on" aria-current="page">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
+  </nav>
+  <div class="list">
+    <article class="card ep" id="ep-17.1">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_17.1_The-electrode-is-a-circuit_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>PLATE 17.1</span><span>3:35</span></span>
+        <h3>The electrode is a circuit</h3>
+<p class="summary">An electrode is a circuit: at a silver chloride surface, a chemical reaction hands current from ions to electrons, acting like a small battery with a resistor and capacitor, and dry skin carries most of the impedance. No two electrode batteries match, so the heart&#39;s 1.8 mV signal rides on an offset up to 300 mV, which a high-pass filter can remove.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>At the gym, the treadmill shows your heart rate. Two metal plates under your hands pick up the heart&#39;s signal, right through the skin. That signal is about a millivolt. But between the skin and the wire, there is a whole circuit. Today, we draw it.</p><p>Let&#39;s zoom in on one electrode on the chest. On a schematic, it is just the end of a wire. In real life, it is a metal snap, a disc coated with silver chloride, and a sponge of salty gel. Closer still, there is a problem. In the wire, the current is carried by electrons. In the body, there are no free electrons. The current is carried by ions: sodium, potassium and chloride, swimming in salty water.</p><p>So who carries the current across the border? Picture a relay race. Electrons run in the wire, ions run in the body. At the surface of the electrode, the baton changes hands through a chemical reaction. A silver atom meets a chloride ion from the gel. They become silver chloride, and one electron is left over, free to run up the wire. Push the current the other way, and the reaction runs backwards.</p><p>Every reaction like this has a voltage. For silver chloride, it is about 0.22 volts, measured against the chemists&#39; reference electrode. So the interface behaves like a small battery. After the battery comes a resistor, for how hard the reaction is to drive. And a capacitor in parallel, because charges gather on both sides of the surface, like two thin plates.</p><p>Then comes the skin. Its outer layer is a sheet of dead, dry cells, ten to forty micrometres thick. Dry cells conduct badly, so this layer carries most of the impedance. It is also a resistor in parallel with a capacitor. Typical values are 150 to 200 kilohms before the gel, and 5 to 10 kilohms once the gel has soaked in. Our simulated model, at ten hertz, gives 180 kilohms dry, and 6.4 with gel. And because of the capacitor, the impedance falls at high frequencies.</p><p>Now the surprise. Every electrode has its own small battery, and two identical electrodes never quite match. The metal, the gel and the sweat all differ a little. The amplifier only sees the difference between two electrodes. So the heart&#39;s signal, typically 1.8 millivolts across the chest, rides on an offset that can reach 300 millivolts. In our simulation, it is about 45 millivolts, and it drifts slowly. For the brain it is harder still: the signals of an EEG are about a hundred times smaller than the heart&#39;s.</p><p>Why does this matter? Amplify by one hundred, and 300 millivolts become 30 volts. That is far beyond the supply, so the amplifier saturates and the heartbeat is lost. There are two ways out. Either the first stage keeps a small gain and accepts the offset. Or a high-pass filter removes it. A high-pass lets changes through, and blocks what stays still. Here, a capacitor and a resistor, with a corner near half a hertz. Before the filter, the heartbeat is a small ripple on top of the offset. After it, the heartbeat stands alone, centered on zero.</p><p>Back at the gym. An electrode is a circuit: a small battery, a resistor and a capacitor at the metal, then the skin, then the body. Silver chloride hands the current from ions to electrons. And no two batteries match, so the amplifier must accept the offset, or filter it away.</p><p>Next: impedance, and what it does to a measurement.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <article class="card ep" id="ep-17.2">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_17.2_Impedance-and-what-it-does-to-a-measurement_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>PLATE 17.2</span><span>3:57</span></span>
+        <h3>Impedance, and what it does to a measurement</h3>
+<p class="summary">With a huge amplifier input, loading barely matters; the real problem is mains hum, common to every electrode. When electrode impedances differ, their dividers keep different fractions, and part of the hum becomes a difference the amplifier keeps: dry electrodes of 100 and 300 kΩ leak 38 µV, while an EEG signal can be 10. Impedance also moves, so each electrode is checked.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>At the gym, the plates under your hands are wired to an amplifier. Every electrode on a brain cap is wired to one too. Between skin and amplifier sits an impedance. Today we ask what it does to a measurement, and the answer is not the obvious one.</p><p>First, the obvious part. As in chapter two, an electrode is a source with an internal resistance, and the amplifier loads it like a voltage divider. A dry electrode typically reaches about three hundred kilohms. The data sheet of one EEG amplifier chip gives one gigaohm in parallel with twenty picofarads. At fifty hertz, that is about one hundred fifty-seven megohms. The divider loses only 0.03 percent, because that input is mostly a capacitor, which does not add straight onto a resistor. With a plain one megohm resistor, it would lose twenty-three. Loading is not the problem.</p><p>The problem is the mains. Through the stray capacitances of chapter twelve, it reaches the body, and the whole body hums at fifty hertz. The hum is the same on every electrode. Engineers call that common mode.</p><p>Each electrode forms its own divider with the amplifier input. If the two dividers are identical, the same hum enters both inputs, and the instrumentation amplifier of chapter ten subtracts it to nothing.</p><p>But if the impedances differ, the two dividers keep different fractions. Dry electrodes of one hundred and three hundred kilohms keep 99.99 and 99.97 percent of the hum. The inputs are no longer equal. Part of the hum has become a difference, and a difference is exactly what the amplifier is built to keep.</p><p>Picture a voice recorded in mono and played in two earphones. Both ears get the same sound, so the voice sits in the middle. Now loosen one cushion. That ear hears a little less, and the voice drifts to one side. Here the cushions are the electrodes, and the drift between the ears is the difference the amplifier keeps.</p><p>The size of the leak is simple. It is the hum, times the impedance difference, divided by the amplifier&#39;s input impedance.</p><p>Take thirty millivolts of hum, an illustrative value. With two matched gel electrodes, nothing leaks. Let one dry out, from five to ten kilohms, and that difference of five kilohms leaks about one microvolt. Now two dry electrodes, one hundred and three hundred kilohms. Their difference of two hundred kilohms leaks thirty-eight microvolts, while an EEG signal can be ten. On its own, that mismatch limits the rejection to about minus fifty-eight decibels. The data sheet of the chip promises at least one hundred ten. The electrodes set the limit, not the chip.</p><p>And impedance moves. It falls with frequency, because of the capacitor in the model. Our wet skin reads 6.4 kilohms at ten hertz, and only 0.53 at ten kilohertz. It also drifts. In one study, wet electrodes went from five to fifteen kilohms in five hours, as the gel dried. In our illustrative model, one electrode dries faster than its neighbour, and the leak grows from 0.09 to 1.2 microvolts.</p><p>So an electrode&#39;s impedance matters less in itself than through its difference from its neighbour. A channel is a difference, and imbalance turns common noise into difference. That is why impedance is checked electrode by electrode, when the cap is put on. A gel system aims for about five to ten kilohms on each one, and the odd electrode is redone.</p><p>Back at the gym. A huge input makes loading disappear. A mismatch turns the hum into signal. And impedance moves, with frequency and with hours, so we check every electrode.</p><p>Next: passive or active electrodes.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <article class="card ep" id="ep-17.3">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_17.3_Passive-or-active-electrodes_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>PLATE 17.3</span><span>3:49</span></span>
+        <h3>Passive or active electrodes</h3>
+<p class="summary">A passive electrode sends its high impedance down the whole cable, where mains hum and cable friction find it. An active electrode puts a voltage follower against the skin, so the cable carries about one ohm instead; in the model, hum falls from 1.0 mV to 2.7 µV. It amplifies nothing. The price: supply wires for every electrode, a little added noise, weight and cost.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>At the gym, the plates under your hands are wired to a monitor. Today we follow the wire. Passive or active electrodes: the same electrode on the skin, and a very different cable.</p><p>A passive electrode is only the electrode: a disc, a little gel, and a long cable to the amplifier. Whatever the skin gives, five to ten kilohms with gel, travels the whole length of that cable.</p><p>A high impedance wire is an antenna, as chapter twelve showed. Take a lead two metres long, with no shield, coupled to the mains through one picofarad. Both values are illustrative. At the amplifier, the hum reaches 1.0 millivolts, a hundred times an EEG signal of ten microvolts. A shield would help, but shielded wires are costly and delicate.</p><p>Then the cable moves. Its layers rub against each other and separate charge, the triboelectric effect, like a balloon on a sweater. That charge has nowhere to go but through the electrode, and a current through an impedance is a voltage. In our model, a one nanoamp burst makes ten microvolts on a ten kilohm electrode, as big as the signal itself.</p><p>Now the active electrode. Inside its shell sits a voltage follower, from chapter ten. Its input is the high impedance, and that wire is now five millimetres long. Its output is about one ohm, and that is what the cable carries.</p><p>Same lead, same mains, same electrode. The hum falls from 1.0 millivolts to 2.7 microvolts, three hundred eighty-five times less. The same burst of friction now makes twenty-six nanovolts. Nearly all the hum that remains is picked up by those five millimetres. A review of active electrodes says the same thing: a low output impedance tames cable motion, and the shielded cable can go.</p><p>Picture a seedling. Carried bare across a bumpy yard, it gets bent and bruised. Potted right in the bed, the same seedling, the same height, travels anywhere. The pot grew nothing. It only moved the place where the plant is fragile, to the spot where it grows.</p><p>That is the active electrode. It amplifies nothing. Its gain is one: 1.000 in our model, the same as the bare lead. It only moves, right against the skin, the border between high and low impedance. And because it copies faithfully, a movement of the skin itself still passes through.</p><p>One maker of active gel electrodes says they work well at twenty-five to fifty kilohms, where passive systems aim at five to ten. That is the maker&#39;s experience, not a law. In our model, the pickup still grows with the impedance, from a far lower start, and reaches the size of an EEG signal near thirty-nine kilohms.</p><p>Now the price. A passive electrode needs one wire. A follower needs power, so every electrode gets supply wires: a typical buffer uses three, a positive supply, a negative supply and the output. The follower adds its own noise. With an illustrative ten nanovolts per root hertz, that is 0.10 microvolts in the EEG band, next to 0.13 for the electrode itself. Together, 0.16. A low noise buffer is also power hungry, and with electronics in every shell, each electrode weighs and costs more.</p><p>Back at the gym. A passive electrode sends its high impedance down the cable, where hum and friction find it. An active one keeps it to a few millimetres, and sends a low impedance down the wire. In exchange: supply wires, a little noise, weight and cost.</p><p>Next: differential, reference and ground, and a heart monitor.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <article class="card ep" id="ep-17.4">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_17.4_Differential-reference-and-ground-and-a-heart-monitor_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>PLATE 17.4</span><span>3:24</span></span>
+        <h3>Differential, reference and ground, and a heart monitor</h3>
+<p class="summary">Every channel is a difference: an amplifier subtracting two electrodes cancels the mains hum common to the body and keeps the 1.8 mV heartbeat. The third electrode, ground or right leg, carries no signal but keeps the body within the amplifier&#39;s range. The driven right leg feeds the inverted common voltage back into the body, and the AD8232 chip holds the whole chain.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>At the gym, the treadmill reads your heart rate through two metal plates on its handrail. A chest strap does the same. Under the plastic sits one small chip, and inside it sits this whole chapter.</p><p>Each heartbeat leaves about a millivolt or two on the skin. Our simulation uses 1.8 millivolts. But the body also sits close to the mains wiring. Through tiny capacitances, the whole body hums at fifty hertz.</p><p>So we use two electrodes and an amplifier that subtracts them. The hum is almost the same everywhere on the body, so the subtraction cancels it. The heartbeat differs between the two sites, so it survives. Every channel is a difference.</p><p>Picture a boat at a quay. Waves lift the whole hull. A measuring arm on the quay reads only the height difference between two marks on the hull. A wave lifts both marks together. The heartbeat tilts one of them.</p><p>In the simulation, each input carries about thirty millivolts of hum, and the heartbeat is lost inside it. The difference, multiplied by one hundred, shows it clearly.</p><p>Now remove the third electrode. Nothing holds the boat, and it bobs. The body swings by about one volt. The two electrodes touch the skin through slightly different resistances, so part of that swing leaks into the difference. At the output, the hum is now bigger than the heartbeat.</p><p>The third electrode carries no signal. In E-E-G it is called ground. In cardiology it sits on the right leg. Its job is to keep the body inside the range where the amplifier can subtract. It is the mooring rope. In the simulation, the body hum drops from one volt to thirty-one millivolts.</p><p>In 1983, Winter and Webster published the active version, the driven right leg. Measure the common voltage of the two inputs. Invert it. Send it back into the body through the third electrode. This is feedback, the same loop we met with the op-amp, except this loop runs through a person. On the quay, a sailor now pushes against every wave with a pole. The simulated hum falls to five millivolts, sixteen decibels below the rope.</p><p>A loop through a person needs a cushion. If the amplifier sticks at its three-volt supply, a resistor must keep the current under ten microamps. The datasheet asks for more than three hundred thirty kilohms, and its own example uses three hundred sixty. That gives eight point three microamps. The cushion costs part of the loop&#39;s strength.</p><p>Here is the chip, the AD8232, four millimetres by four. Inside: an instrumentation amplifier, built to subtract its two inputs, with a gain of one hundred. It accepts up to three hundred millivolts of electrode offset, the small batteries we found at the skin, and a high-pass stage removes it. Then a low-pass filter, the right-leg drive, and a flag that rises when an electrode falls off.</p><p>The chest strap is simpler still: two dry electrodes. Its manual starts with one step: moisten the electrode area. Wet skin conducts far better, as we saw with the electrode.</p><p>Back at the gym. Every channel is a difference. The ground electrode measures nothing; it makes the measurement possible. And the whole chapter fits in a chip a few millimetres wide.</p><p>Next: light sources, driven by current.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <div class="prevnext">
+<a class="btn" href="../chapter-16/">← 16 · WHOLE CIRCUITS, READ END TO END</a><a class="btn main" href="../chapter-18/">18 · SENSING LIGHT →</a>    </div>
+  </div>
+</div>
+</main>
+<footer class="foot">
+  <span>Animated science series</span>
+  <span class="muted">Videos hosted in Canada</span>
+</footer>
+</div>
+</body>
+</html>

@@ -24,7 +24,7 @@
     <div class="brand"><span class="tagpill">ELEC · 10</span><span class="caps">CHAPTER 10</span></div>
     <h1 class="h1-chapter">The op-amp</h1>
     <div class="pills">
-<span class="pill soon">VIDEOS COMING SOON</span>    </div>
+<span class="pill y">5 VIDEOS · 17 MIN</span>    </div>
   </div>
   <div class="card soon banner">
     <span class="pill soon">JUPYTER BOOK</span>
@@ -53,85 +53,109 @@
     <a href="../chapter-14/">14 · Between two worlds</a>
     <a href="../chapter-15/">15 · Reading a schematic</a>
     <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
   </nav>
   <div class="list">
-    <article class="card ep soon" id="ep-10.1">
+    <article class="card ep" id="ep-10.1">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_10.1_A-huge-gain-tamed-by-feedback_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 10.1</span><span>SOON</span></span>
-        <h3>A huge gain between two inputs</h3>
+        <span class="cart"><span>PLATE 10.1</span><span>3:19</span></span>
+        <h3>A huge gain, tamed by feedback</h3>
+<p class="summary">An op-amp multiplies the difference of its two inputs by a huge, uncertain gain: typically 200,000 for the 741, guaranteed only 50,000. Harold Black&#39;s 1927 cure, negative feedback, makes the output settle where both inputs are equal, so two resistors set the gain: 9.9995 with 200,000 inside, 9.996 with 25,000. The trap: without negative feedback, the output slams against a supply.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In the greenhouse, a thermostat keeps the seedlings warm through the night. At its heart sits a small chip with eight legs. Today: the operational amplifier, a huge gain tamed by feedback.</p><p>Its symbol is a triangle, with two inputs, plus and minus, and one output. The output is the difference between the two inputs, multiplied by a huge gain. For the classic 741, the datasheet gives a typical gain of 200,000. One millivolt of difference would ask for 200 volts. But the output cannot go past its supplies: about 14 volts either way, on a 15 volt supply. On this simulated screen, the whole useful range fits inside about 140 microvolts. One step further, and the output is pinned to a supply. Worse, the same datasheet only promises 50,000 at least, and 25,000 across its temperature range. Alone, the gain is huge, and nobody knows its exact value.</p><p>In 1927, on a ferry to Manhattan, Harold Black, a Bell Labs engineer, wrote the cure on his newspaper. Long-distance telephone lines needed many amplifiers, and each one added distortion. His idea: send part of the output back, to the minus input.</p><p>Picture a water tank with a huge tap and a huge drain, worked by the gap between a mark and the water level. If the valve cannot see the water, the smallest gap throws it wide open: the tank overflows, or runs dry. Give it a float, and the level rises to the mark, then holds there. That float is the feedback: the output watches itself.</p><p>With feedback in place, two golden rules describe the circuit. First, almost no current enters the inputs: about 80 nanoamps on the 741. Second, the output does whatever it takes to make the two inputs equal. Now put a divider in the loop, 9 kilohms over 1 kilohm, so the minus input sees one tenth of the output. To match the input, the output must be ten times bigger. Simulated: half a volt in, 5 volts out, and the two inputs differ by just 25 microvolts. With a gain of 200,000, the circuit&#39;s gain is 9.9995. With 25,000, it is 9.996. On the screen, the two outputs lie on top of each other. We traded a huge, unreliable gain for a modest, exact one, set by two resistors. A single transistor can make the same trade; the op-amp turns it into a method.</p><p>To choose one, read its supply range, the current its inputs draw, and its speed. The last episode of this chapter reads those lines.</p><p>The trap: the golden rules need negative feedback. Leave the loop open, or send the output to the plus input, and it slams against a supply. That has its uses: the thermostat of this chapter needs it.</p><p>Back in the greenhouse. An op-amp multiplies the difference of its inputs by a huge gain that nobody knows exactly. Feedback to the minus input makes the output settle where the two inputs are equal, and two resistors set the gain. Next: follower, non-inverting and inverting, three circuits built from the two golden rules.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-10.2">
+    <article class="card ep" id="ep-10.2">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 10.2</span><span>SOON</span></span>
-        <h3>Negative feedback</h3>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_10.2_Follower-non-inverting-inverting_KAWAII.mp4"></video>
+</figure>
+
       </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-10.3">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 10.3</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 10.2</span><span>3:33</span></span>
         <h3>Follower, non-inverting, inverting</h3>
+<p class="summary">Two golden rules give three circuits. The follower copies its input while drawing only 80 nA, so a divider keeps 6 V under a 1 kΩ load instead of dropping to 1 V. The non-inverting amplifier multiplies by one plus Rf over Rg; the inverting one by minus Rf over Rin, around a virtual ground. The trap: the inverting amplifier loads its source.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In the greenhouse, the thermostat reads the temperature as a voltage, from a divider. Ask that divider for current, and the reading sags. Today: three circuits built from the two golden rules, and the one that fixes that.</p><p>The rules, with negative feedback. First, almost no current enters the inputs. Second, the output does whatever it takes to make the two inputs equal.</p><p>First circuit: wire the output straight back to the minus input. Now the minus input is the output. To make the inputs equal, the output must copy the plus input. This is the follower, and its gain is one. Simulated, with a gain of 200,000 inside, the copy is 0.999995 of the input.</p><p>Why build a circuit that amplifies nothing? Because of what it takes, and what it gives. Take a divider: two 10 kilohm resistors on 12 volts, so 6 volts in the middle. Hang a 1 kilohm load on it, and the middle drops to 1 volt. Now put a follower between them. Its input draws only 80 nanoamps, so the middle stays at 6 volts. Its output hands the load 6 volts, and the 6 milliamps that come with them. That current comes from the op-amp&#39;s supply, not from the divider. A 741 can deliver about 25 milliamps before it limits. The same cure fixes a meter that disturbs what it measures: put a follower in front, and the circuit hardly notices.</p><p>Picture a slide projector. Looking at the slide takes nothing from it. The lamp pays for all the light on the wall. The follower projects at the same size. The next two circuits change the lens.</p><p>Second circuit: feed back only part of the output, through a divider, Rf over Rg. The minus input now sees a fraction of the output, so the output must grow until that fraction matches the input. The gain is one plus Rf over Rg. With 20 kilohms over 10 kilohms, that is 3. Simulated: one volt in, 3 volts out, in step with the input. This is the non-inverting amplifier: a bigger picture, the right way up.</p><p>Third circuit: ground the plus input, and bring the signal to the minus input through Rin. The output must hold the minus input at zero volts too. Nothing wires it to ground; the output keeps it there. This is a virtual ground. Simulated, it moves by only 10 microvolts. The input current flows through Rin. It cannot enter the op-amp, so it leaves through Rf, and the output swings the other way. The gain is minus Rf over Rin. Same two resistors: minus 2. One volt in, minus 2 volts out. A bigger picture, upside down.</p><p>To choose: the follower protects a weak source. The non-inverting amplifier lifts a small signal and still takes almost nothing. The inverting amplifier flips the sign, and its virtual ground can add several signals.</p><p>The trap: the inverting amplifier is not a follower. Its source sees Rin, here 10 kilohms, and must feed it 0.1 milliamps for each volt. Hang it on the same divider, and the middle sags from 6 volts to 4.</p><p>Back in the greenhouse. One rule, three circuits. The follower copies, the non-inverting amplifier multiplies by one plus Rf over Rg, and the inverting one by minus Rf over Rin, around a virtual ground. Next: two followers and a difference amplifier make the instrumentation amplifier.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-10.4">
+    <article class="card ep" id="ep-10.3">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_10.3_The-instrumentation-amplifier_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 10.4</span><span>SOON</span></span>
-        <h3>The difference and instrumentation amplifier</h3>
+        <span class="cart"><span>PLATE 10.3</span><span>3:37</span></span>
+        <h3>The instrumentation amplifier</h3>
+<p class="summary">An instrumentation amplifier keeps only what differs between two wires and rejects the hum both share. A plain difference amplifier loads unequal contacts and lets hum leak; a follower on each wire stops that. One resistor, Rg, sets the gain on the difference: 101 with 500 Ω. The trap: the last four resistors must match; at gain 1, one percent resistors reject only 34 dB.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In the greenhouse, the heating cable hums at 50 hertz, and every wire nearby picks it up. Picture a sensor that gives one millivolt, with 100 millivolts of hum riding on its two wires. Today: the instrumentation amplifier, which keeps only what differs between two wires.</p><p>Think of two photographs of the same view. The detail you want is in only one of them. Lay one over the other and subtract. Everything the pictures share disappears, and the detail stays. That is the job. The hum arrives on both wires at once. The signal is the difference between them.</p><p>Why not one op-amp and four resistors? Because a difference amplifier loads its source. Each input draws current through a resistor, here 10 kilohms. The two wires come from contacts that are never identical, say 10 and 11 kilohms. So each wire loses a slightly different share of the hum before the amplifier even sees it. That unequal loss is a difference, and the amplifier faithfully passes it on. Simulated: the hum leaks out at one point six millivolts, more than three times what is left of the signal.</p><p>The fix is a follower on each wire. Its input draws almost nothing, so the contacts no longer matter. Simulated, the signal arrives whole, and the leak vanishes.</p><p>Now the gain. Join the minus inputs of the two followers with one resistor, Rg, and give each follower a 25 kilohm feedback resistor. The current through Rg depends only on the difference between the two inputs. So the difference is multiplied by 1 plus 50 kilohms over Rg, while the hum, shared by both, passes with a gain of one. In picture terms, the first stage enlarges only what differs.</p><p>With Rg of 500 ohms, the gain is 101. Simulated: after this first stage, each output still carries 100 millivolts of hum, but the signal between them has grown to about 101 millivolts. Only now does the difference amplifier subtract. With the output resistors matched to a hundredth of a percent, what comes out is a clean wave of about 101 millivolts, with 20 microvolts of hum left.</p><p>To choose, read the common-mode rejection at your gain. The INA128 guarantees at least 80 decibels at gain 1, 100 at gain 10, and 120 at gain 100. The more you amplify first, the better it rejects. Then check the input current, about 2 nanoamps, which must find a path to ground, and the common-mode range: the inputs must stay 2 volts inside each supply.</p><p>The trap is in the last four resistors. They must match. Back to the photographs: print one of them one percent too large, and a ghost of the shared view stays on the overlay. For a plain difference amplifier, the rejection is about the gain plus one, over four times the tolerance. Simulated at gain 1, one percent resistors reject only 34 decibels. A tenth of a percent gives 54, and a hundredth gives 74. A first stage of gain 101 adds 40 more. In a chip, the resistors are made together and laser trimmed. Built from loose parts, the matching is yours to pay for.</p><p>Back in the greenhouse. Two followers keep the contacts from mattering. One resistor sets the gain on the difference, and not on the hum. One subtraction removes what both wires share. Next: the comparator, and a thermostat that makes a decision.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-10.5">
+    <article class="card ep" id="ep-10.4">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_10.4_The-comparator-and-a-thermostat_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 10.5</span><span>SOON</span></span>
-        <h3>The comparator and hysteresis</h3>
+        <span class="cart"><span>PLATE 10.4</span><span>3:27</span></span>
+        <h3>The comparator, and a thermostat</h3>
+<p class="summary">A comparator answers one question: which voltage is higher? With a wobbling input, a bare op-amp&#39;s output flips 33 times in 20 seconds. Positive feedback adds hysteresis, two thresholds, making a Schmitt trigger that flips once. A greenhouse thermostat with an NTC thermistor switches its heater on at 18 degrees and off at 19.8. The pitfall: without hysteresis, the relay would last about 33 hours.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>A greenhouse has to stay warm. Not exactly warm, just warm enough. Something must decide, again and again, when to switch the heater on and when to switch it off.</p><p>That decision is the job of a comparator. It takes two voltages and answers one yes or no question: which one is higher?</p><p>Take an op-amp with no feedback at all. Its gain is two hundred thousand, so the output sweeps from one rail to the other across a window of only about sixty microvolts. Simulated: a twelve volt supply, and the output is either at zero or at twelve. Think of a lever balanced on its pivot. A tiny push to one side, and it falls all the way down.</p><p>That is the physical idea: huge gain, and a hard limit. Anything beyond the window just sits at a rail.</p><p>Now the problem. Let a slowly changing voltage cross the threshold, with a little wobble on it. Simulated, with illustrative values: ten millivolts of wobble. In twenty seconds the output flips thirty-three times. A heater driven by that would chatter on and off, uselessly.</p><p>The fix is a spring. Feed a small part of the output back to the plus input. This is positive feedback. When the output is high, it pulls the threshold up. When the output is low, it pulls the threshold down. The lever now snaps over centre, and it stays where it fell.</p><p>The circuit now has two thresholds, not one. Otto Schmitt described it in nineteen thirty-eight, in the Journal of Scientific Instruments, and it carries his name: the Schmitt trigger. The gap between the two thresholds is called hysteresis. Simulated: in the same twenty seconds, the output now flips once.</p><p>The law is a divider. With a resistor R one from the set point to the plus input, and R two from the output to the plus input, the thresholds sit apart by the supply, times R one over R one plus R two. With R one at ten kilohms and R two at four hundred seventy kilohms, the gap is a quarter of a volt.</p><p>How to choose it? Use a real comparator, such as the L M three ninety-three. Its output is an open collector, so it needs a pull-up resistor, and it answers in about one point three microseconds. Then size the gap. It must be wider than the wobble, and narrower than the swing you can tolerate.</p><p>Now read the thermostat. A ten kilohm thermistor, an NTC, sits in a divider. When the greenhouse cools, its resistance rises, and the divider voltage falls. The Schmitt comparator watches that voltage. A transistor drives a relay, with a diode across the coil, and the relay switches the heater.</p><p>Simulated, with illustrative values: the heater switches on at eighteen degrees and off at nineteen point eight. The temperature climbs and falls in a steady sawtooth, one cycle about every six minutes. That gap of nearly two degrees is a quarter of a volt on the divider.</p><p>Here is the pitfall. Without hysteresis, the relay would chatter. A small relay is rated for about one hundred thousand operations at full load. At the simulated rate of seventeen closings in twenty seconds, that life lasts about thirty-three hours.</p><p>So remember this. Positive feedback lets a circuit make a decision, and remember it.</p><p>Next: the real limits of an op-amp, and active filters.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-10.6">
+    <article class="card ep" id="ep-10.5">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_10.5_Real-limits-and-active-filters_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 10.6</span><span>SOON</span></span>
-        <h3>Active filters</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-10.7">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 10.7</span><span>SOON</span></span>
-        <h3>Real-world limits</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-10.8">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 10.8</span><span>SOON</span></span>
-        <h3>Whole circuit: an electronic thermostat</h3>
+        <span class="cart"><span>PLATE 10.5</span><span>3:33</span></span>
+        <h3>Real limits and active filters</h3>
+<p class="summary">A real op-amp has datasheet limits. Gain times bandwidth is fixed, about 1 MHz for the 741, so a gain of 100 gives out near 10 kHz. The slew rate turns a 10 V sine at 20 kHz into a triangle, and offset gets multiplied by the gain. A Sallen-Key Butterworth filter falls 40 dB per decade from one amplifier and four parts.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In the greenhouse, the thermostat reads a temperature. A temperature changes over minutes, so almost any op-amp is fast enough.</p><p>The two golden rules were a promise from an ideal triangle. A real op-amp comes with small print, and today we read it.</p><p>The first line is about speed. The gain falls as the signal gets faster. Picture the amplifier as a lump of clay. The width is the bandwidth, and the height is the gain.</p><p>Pat it tall, and it gets narrow. Spread it wide, and it gets low. The amount of clay never changes. For the seven forty-one, the maker lists it at about one megahertz: gain times bandwidth.</p><p>Simulated, with an illustrative model of that clay. A gain of one holds up to one megahertz. A gain of ten, to a hundred kilohertz. A gain of a hundred gives out near ten kilohertz.</p><p>So ask for a gain of a hundred on a ten kilohertz signal, and you are already at the edge, with the output about thirty percent too low.</p><p>The second line is the slew rate. The output cannot climb faster than half a volt per microsecond.</p><p>A ten volt sine at twenty kilohertz asks for more than one volt per microsecond. Simulated: the output cannot keep up, and the wave comes out as a triangle, barely six volts tall.</p><p>The highest clean frequency at ten volts is the slew rate, divided by two pi times ten. About eight kilohertz.</p><p>The third line is the offset. With nothing at the input, a few millivolts act as if they were there. The datasheet says one millivolt typically, and five at most.</p><p>Simulated, with a gain of one hundred: one millivolt becomes a tenth of a volt at the output, and five millivolts become half a volt.</p><p>And the output never goes beyond the supply rails, about fourteen volts here.</p><p>So choosing an amplifier means reading these lines. The gain-bandwidth product, divided by the gain you need, must exceed your frequency. The slew rate must exceed two pi, times frequency, times peak voltage. And the offset, times the gain, must be small enough. Noise has a chapter of its own, later.</p><p>The seven forty-one was designed in nineteen sixty-eight. Its maker still lists it as active, and already points to a newer part.</p><p>Now put the amplifier to work as a filter. One resistor and one capacitor make a low-pass filter, but a gentle one: it falls only twenty decibels per decade.</p><p>In nineteen fifty-five, Sallen and Key, at MIT, published a trick. Two resistors, two capacitors, and an op-amp used as a follower. One capacitor returns to the output, and that sharpens the corner.</p><p>Make the capacitor that returns to the output twice the other, and the passband is as flat as it can be. This is the Butterworth response, which Stephen Butterworth described in nineteen thirty.</p><p>Simulated, with the corner near one kilohertz. At ten times the corner, the simple filter is down twenty decibels. This one is down forty.</p><p>Forty decibels per decade, from one amplifier and four parts. And the amplifier must be far faster than the corner, which is why we read its line first.</p><p>Back in the greenhouse. A real op-amp has limits: bandwidth, speed, offset, and the rails.</p><p>Read them in the datasheet before you trust the golden rules.</p><p>Next, batteries: the source every circuit leans on, and one that is not ideal either.</p>          </div>
+        </details>
       </div>
       </div>
     </article>

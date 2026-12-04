@@ -24,7 +24,7 @@
     <div class="brand"><span class="tagpill">ELEC · 4</span><span class="caps">CHAPTER 4</span></div>
     <h1 class="h1-chapter">Resistors</h1>
     <div class="pills">
-<span class="pill soon">VIDEOS COMING SOON</span>    </div>
+<span class="pill y">4 VIDEOS · 14 MIN</span>    </div>
   </div>
   <div class="card soon banner">
     <span class="pill soon">JUPYTER BOOK</span>
@@ -53,75 +53,89 @@
     <a href="../chapter-14/">14 · Between two worlds</a>
     <a href="../chapter-15/">15 · Reading a schematic</a>
     <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
   </nav>
   <div class="list">
-    <article class="card ep soon" id="ep-4.1">
+    <article class="card ep" id="ep-4.1">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_4.1_The-resistor_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 4.1</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 4.1</span><span>3:51</span></span>
         <h3>The resistor</h3>
+<p class="summary">A resistor fixes a current or a ratio between voltages, turning the energy of colliding electrons into heat. Since power is resistance times current squared, doubling the current quadruples the heat. Values come from standard series such as E12, which is why 4.7 kΩ exists and 5 kΩ does not. The trap is forgotten power: 12 V across 470 Ω overloads a quarter-watt part.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Today, the first component. The resistor.</p><p>From now on, every component gets the same card, with five boxes. What it does. The phenomenon behind it. The law. How to choose it. And its trap.</p><p>Box one. What does a resistor do?</p><p>It fixes a current, or it fixes a ratio between two voltages. Almost every circuit you will meet uses it for one of those two jobs.</p><p>Box two. The phenomenon. Let us zoom in, three times.</p><p>On a schematic, a resistor is a zigzag. Zoom in, and it is a small object: a ceramic rod, coated with carbon or a thin metal film, with colored bands painted on it. Zoom in again, down to the atoms. Here are the electrons. They drift through the material, and they keep bumping into its atoms. At each collision, they give up some of the energy the battery lifted into them.</p><p>That energy does not vanish. It becomes heat.</p><p>Box three. The law.</p><p>Georg Ohm gave us the first part. Voltage equals resistance times current. Push twice the current through the same resistor, and you need twice the voltage.</p><p>The heat has its own law, found by James Joule around eighteen forty. Power equals resistance times current squared. The word that matters is squared.</p><p>Take one kilohm, with ten milliamps through it. That is a tenth of a watt. Double the current, to twenty milliamps. The heat is not doubled. It is four times larger, four tenths of a watt.</p><p>Box four. How do you choose one? Three things: a value, a tolerance, and a power rating.</p><p>You cannot buy any value you like. Values come in standard series, set by the standard IEC sixty-o-sixty-three. The coarse series, E twelve, has twelve values per decade. Ten, twelve, fifteen, eighteen, twenty-two, twenty-seven, thirty-three, thirty-nine, forty-seven, fifty-six, sixty-eight, eighty-two. Then ten times larger, and again.</p><p>So why four point seven kilohms, and not five? Each value is about twenty-one percent above the one before. And E twelve parts usually come with a tolerance of ten percent. A four point seven can really be anywhere from four point two to five point two kilohms. A five point six, from five point zero to six point two. The bands touch. A five kilohm part would add nothing you could measure. When you need more precision, finer series exist: twenty-four values per decade for five percent, ninety-six for one percent.</p><p>Then the power. A small resistor is often rated a quarter of a watt, up to seventy degrees of ambient temperature. Above that, the power it may take goes down. This is called derating, and the datasheet draws it as a curve.</p><p>Box five. The trap: the forgotten power.</p><p>Put twelve volts across four hundred seventy ohms. Twelve squared, divided by four hundred seventy: three tenths of a watt. On a quarter-watt part, that is too much. It runs hotter than it was built for. Its value drifts, its paint darkens, and it fails early.</p><p>So, a habit. Compute the power before you choose. Then pick a rating with margin, often about twice what you computed. And remember the square. If the current doubles, the heat quadruples.</p><p>The card is full. A resistor fixes a current or a ratio. It turns the energy of moving charges into heat. Voltage is resistance times current, and power is resistance times current squared. Pick a value from a series, a tolerance, and a power rating with margin.</p><p>Next, we use this card on a real problem: a light-emitting diode, and the resistor that keeps it alive.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-4.2">
+    <article class="card ep" id="ep-4.2">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 4.2</span><span>SOON</span></span>
-        <h3>Power rating and heat</h3>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_4.2_Limiting-a-current_KAWAII.mp4"></video>
+</figure>
+
       </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-4.3">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 4.3</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 4.2</span><span>3:17</span></span>
         <h3>Limiting a current</h3>
+<p class="summary">An LED&#39;s current shoots up near 2 V, so a bare voltage cannot control it: straight across 5 V, a small red LED flashes and dies. A series resistor sets the current: supply minus LED voltage, divided by the current wanted. Five minus two volts at 10 mA gives 300 Ω, rounded up to 330 Ω in the E12 series; the meter reads 9.5 mA.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Back at the old filling station, a question from chapter one is still open. The flashlight had a resistor right next to its LED. Why does an LED need a resistor?</p><p>Let&#39;s try without one. Take a small red LED and put it straight across a stiff five-volt supply. It flashes very bright. Soon, it goes dark for good.</p><p>To see why, look at its characteristic. Voltage goes up, current goes across, as for Ohm&#39;s law. A resistor gave a straight line through zero. The LED gives something else. Below about one and a half volts, almost nothing flows. Then the curve bends over and lies almost flat, near two volts.</p><p>That flat part is the whole story. At 1.7 volts, our model passes about 2 milliamps. At 2.0 volts, 20 milliamps. Three tenths of a volt more, ten times the current. At 2.1 volts it already reaches 30 milliamps, the maximum on a typical datasheet. Five volts is far beyond the top of this curve. Nothing inside the LED holds the current back.</p><p>Picture a weir across a river. Below its crest, the water stays put. Raise the level a little above the crest, and a flood pours over. The LED is a weir whose crest sits near two volts. Chapter eight will say why. Here, we only need its shape.</p><p>So a bare voltage is the wrong handle. And you do not even know the crest exactly. One red LED&#39;s datasheet says two volts typically, and up to three.</p><p>Now put a resistor in series. The LED takes its two volts, roughly. The resistor takes the rest. And the resistor obeys Ohm&#39;s law, so the rest sets the current.</p><p>That gives the recipe. Supply voltage minus LED voltage, divided by the current you want. Five volts minus two leaves three. For ten milliamps, three volts over ten milliamps is three hundred ohms. In the E12 series, the next value up is 330 ohms. Round up, never down. More resistance means less current, on the safe side.</p><p>Let&#39;s measure. The meter reads 9.5 milliamps. The LED holds 1.86 volts, and the resistor 3.14. The resistor&#39;s power is 3.14 volts times 9.5 milliamps, about 30 milliwatts. An ordinary quarter-watt resistor has plenty of margin.</p><p>Now raise the supply, and compare. Without the resistor, the current shoots up near two volts and leaves the screen. With 330 ohms, it climbs a gentle slope. At six volts, it is still only 12.4 milliamps.</p><p>And the worst LED on that datasheet, the three-volt one? With the same resistor, it gets 6.6 milliamps. A little dimmer, and perfectly safe.</p><p>Blue and white LEDs sit higher, around three volts. The recipe does not change. Only the share left for the resistor shrinks.</p><p>So a resistor is not there to lower the voltage. It is there to set the current. The LED takes its voltage, the resistor takes the rest, and the rest divided by the resistance is the current. That is the answer for the flashlight.</p><p>Next, resistors that change with the world, and a fuel gauge.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-4.4">
+    <article class="card ep" id="ep-4.3">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_4.3_Resistive-sensors-and-a-fuel-gauge_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 4.4</span><span>SOON</span></span>
-        <h3>Pull-up and pull-down</h3>
+        <span class="cart"><span>PLATE 4.3</span><span>3:42</span></span>
+        <h3>Resistive sensors, and a fuel gauge</h3>
+<p class="summary">A resistive sensor is a resistor the world adjusts: a thermistor, a light-dependent resistor, a strain gauge or a potentiometer. A divider turns it into a voltage, and the fixed resistor sets the sensitivity. In a fuel tank, a float drives a potentiometer; with 240 Ω fixed on 5 V, empty reads 2.5 V, full 0.60 V. The trap: a cut wire.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>An old filling station. On the dashboard of every car that stops here, a needle tells how much fuel is left. But nothing in the tank speaks in volts. So how does the needle know?</p><p>The answer is a resistor whose value the world sets. Picture a knob, and something out in the world turning it.</p><p>A potentiometer: a hand turns the knob, and the resistance follows a position.</p><p>A thermistor: heat turns it. A common ten kilohm part loses about four and a half percent of its resistance for each degree warmer.</p><p>A light-dependent resistor: light turns it. One common part reads eight to twenty kilohms in dim light, and at least a megohm in the dark.</p><p>A strain gauge: a stretch turns it, but only a little. Its resistance changes by about twice the stretch. Stretch it by a tenth of a percent, and it changes by a fifth of a percent.</p><p>But a circuit does not read a resistance. It reads a voltage. So the sensor goes into a divider: a fixed resistor on top, the sensor below, and we read the middle.</p><p>Take the thermistor under a fixed ten kilohms, on five volts. At twenty-five degrees, both are equal, and the middle sits at two and a half volts. Warm it to forty degrees, and the middle drops to 1.73 volts. Cool it to zero, and it rises to 3.86.</p><p>The strain gauge is harder. In the same kind of divider, a tenth of a percent of stretch moves the middle by only two and a half millivolts. That tiny change needs a bridge and an amplifier, later.</p><p>Back at the filling station. Now we can open the tank.</p><p>Inside, a float rides on the fuel. It sits on an arm, and the arm drags a wiper along a resistive track. That is a potentiometer, and the fuel turns its knob.</p><p>Each maker chose its own range. General Motors cars since 1965 go from zero ohms empty to ninety full. Older Fords run the other way: seventy-three empty, ten full. VDO uses ten to one hundred eighty. Many aftermarket gauges use two hundred forty empty, thirty-three full. So the sender and the gauge must match.</p><p>Our illustrative car uses the last range. The dashboard sends five volts through a fixed two hundred forty ohms, the sender closes the divider to ground, and the dashboard reads the middle. Empty, 2.5 volts. Half a tank, 1.81. Full, 0.60.</p><p>The fixed resistor is a choice, and it sets the sensitivity. With two hundred forty ohms, empty to full spans about 1.9 volts. Swap in one kilohm, and the same tank spans only 0.81 volts. One dashboard maker recommends two hundred forty ohms for senders between zero and three hundred.</p><p>Older cars read the same sender another way: its current warmed a bimetal strip that bent and pushed the needle. Same sender, same idea.</p><p>Now the trap. Cut the wire to the tank. The sender vanishes: an infinite resistance. The middle rises to the full five volts, beyond empty, and the needle falls to empty.</p><p>On a car where zero ohms means empty, the same cut wire sends the needle past full. So when a needle sticks at one end, check the wire before you blame the tank.</p><p>So a resistive sensor is a resistor that the world adjusts. A divider turns it into a voltage, and the fixed resistor sets how far that voltage moves. At the end of the series, the same idea comes back on the body.</p><p>Next, chapter five opens with a new component: the capacitor.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-4.5">
+    <article class="card ep" id="ep-4.4">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 4.5</span><span>SOON</span></span>
-        <h3>Resistive sensors</h3>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_4.4_The-Wheatstone-bridge_KAWAII.mp4"></video>
+</figure>
+
       </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-4.6">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 4.6</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 4.4</span><span>3:31</span></span>
         <h3>The Wheatstone bridge</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-4.7">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 4.7</span><span>SOON</span></span>
-        <h3>Whole circuit: a car fuel gauge</h3>
+<p class="summary">A Wheatstone bridge reads a tiny signal by comparing two identical dividers on one supply, so the voltage between their middles is zero at balance. A strain gauge stretched by a tenth of a percent gives about 2.5 mV. Supply drift and a warmed gauge cancel, because what both branches share disappears. Big changes bend the output: at twenty percent, 227 mV, not 250.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>At the old filling station, a strain gauge gives a tiny signal: two and a half millivolts, riding on two and a half volts. And that supply is never quite steady. How do we read a whisper on top of a wobbling floor?</p><p>The trick is to stop measuring the signal against zero. Measure it against a twin.</p><p>Take a divider. Two equal resistors on five volts put the middle at two and a half volts. Now build a second divider, identical, on the same supply. Its middle also sits at two and a half.</p><p>Read the voltage between the two middles, and you get zero. This is a bridge. The resistors are the four arms, and the voltmeter sits across the middle.</p><p>It balances whenever the top-to-bottom ratio of one divider equals that of the other. Then the two middles are at the same voltage, and nothing flows between them.</p><p>Now let one arm be a strain gauge. Our illustrative values: one hundred twenty ohms everywhere, five volts. Stretch the gauge by a tenth of a percent, and its resistance rises by two tenths of a percent. One middle moves, the other does not, and the bridge speaks: about 2.5 millivolts.</p><p>For a small change x, the output is the supply times x over four. At balance it is zero, and it grows from there, in a line. For a big change, the line bends. At twenty percent, the shortcut says 250 millivolts, and the exact answer is 227. So the shortcut is for small changes, which is what sensors give.</p><p>Zero at rest is the gift. Zero is easy to amplify, because all the gain can go to the little part that matters.</p><p>Here is why that zero matters. Let the supply drift from five to five point five volts.</p><p>A single divider follows it. Its middle moves by a quarter of a volt, a hundred times the signal.</p><p>The bridge does not. Both dividers rise by the same fraction, so both middles move together, and the difference stays zero. What is common to both branches cancels. The signal itself still follows the supply a little, but ten percent of a few millivolts is a quarter of a millivolt.</p><p>The same trick fights temperature. A warm gauge changes its resistance even when nothing stretches it. Here we warm it by half a percent, and a lone gauge fakes more than six millivolts, bigger than the real signal. Put a second, identical gauge in the neighbouring arm, warmed the same, not stretched. Both arms grow by the same fraction, the ratio holds, and the fake signal vanishes. The real stretch still shows.</p><p>Notice what we did. We did not clean the supply. We did not shield the gauge from heat. We measured a difference, so that what both branches share disappears.</p><p>The idea is older than the electronics. Samuel Hunter Christie described the four-arm arrangement in 1833. Charles Wheatstone, in 1843, gave it to the world, and he credited Christie. We still call it the Wheatstone bridge.</p><p>It is the first differential measurement of this series, and it will come back. Electrodes on skin, a breathing belt: wherever a small signal hides in a big shared one, two branches and a difference do the work. An amplifier built for differences finishes the job.</p><p>The needle in the filling station can be steady now. Next, we meet the families of components, and the voltage each one can take.</p>          </div>
+        </details>
       </div>
       </div>
     </article>

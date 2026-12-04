@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sensing light · Electronics · Animated science series</title>
+<meta name="description" content="Electronics, chapter 18: Sensing light.">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="page">
+<header class="top">
+  <a class="brand" href="../../"><span class="caps">Animated science series</span></a>
+  <nav class="nav">
+    <a href="../../" class="on">SERIES</a>
+    <a href="../../books/">BOOKS</a>
+  </nav>
+</header>
+<main>
+<nav class="crumb"><a href="../../">SERIES</a> / <a href="../">ELECTRONICS</a> / <b>CHAPTER 18</b></nav>
+<section class="hero">
+  <div class="herotext">
+    <div class="brand"><span class="tagpill">ELEC · 18</span><span class="caps">CHAPTER 18</span></div>
+    <h1 class="h1-chapter">Sensing light</h1>
+    <div class="pills">
+<span class="pill y">4 VIDEOS · 15 MIN</span>    </div>
+  </div>
+  <div class="card soon banner">
+    <span class="pill soon">JUPYTER BOOK</span>
+    <h3 class="muted">Book chapter · coming soon</h3>
+    <p class="small muted">This chapter of the book will appear here.</p>
+  </div>
+</section>
+
+<div class="layout">
+  <nav class="card side" aria-label="Chapters">
+    <span class="caps">CHAPTERS</span>
+    <a href="../chapter-0/">0 · Teaser (3 min)</a>
+    <a href="../chapter-1/">1 · Quantities and units</a>
+    <a href="../chapter-2/">2 · The great laws</a>
+    <a href="../chapter-3/">3 · Measuring</a>
+    <a href="../chapter-4/">4 · Resistors</a>
+    <a href="../chapter-5/">5 · Capacitors</a>
+    <a href="../chapter-6/">6 · Coils and magnetism</a>
+    <a href="../chapter-7/">7 · Alternating current and filters</a>
+    <a href="../chapter-8/">8 · Diodes</a>
+    <a href="../chapter-9/">9 · Transistors</a>
+    <a href="../chapter-10/">10 · The op-amp</a>
+    <a href="../chapter-11/">11 · Powering a circuit</a>
+    <a href="../chapter-12/">12 · Noise, grounds and separation</a>
+    <a href="../chapter-13/">13 · Logic</a>
+    <a href="../chapter-14/">14 · Between two worlds</a>
+    <a href="../chapter-15/">15 · Reading a schematic</a>
+    <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/" class="on" aria-current="page">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
+  </nav>
+  <div class="list">
+    <article class="card ep" id="ep-18.1">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_18.1_Light-sources-driven-by-current_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>PLATE 18.1</span><span>3:57</span></span>
+        <h3>Light sources, driven by current</h3>
+<p class="summary">Light follows current, so LEDs and laser diodes are driven by a current source: an op-amp adjusts a transistor until 0.2 V sits across a 10-ohm sense resistor, giving 19.8 mA in simulation for a red or blue LED alike. The trap: a laser diode&#39;s threshold rises with temperature and age, so after ten degrees a fixed 33 mA loses 69 percent of its light.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Chapter eighteen is about light. This fire station has its own light sources: lamps, and a small one inside the smoke detector.</p><p>You know the LED from chapter eight. More current through it, more light.</p><p>Its cousin is the laser diode. Four teams built the first ones in the autumn of 1962: two at General Electric, one at IBM, and one at Lincoln Laboratory.</p><p>Below a threshold current, a laser diode shines like a mediocre LED. Above it, stimulated emission takes over, and the light shoots up.</p><p>In this illustrative model, the threshold is 30 milliamps. At the threshold the light is 0.6 milliwatts. At 60 milliamps, it is 16.</p><p>Its light is also purer. An LED&#39;s spectrum is tens of nanometres wide. A laser diode&#39;s is under two. Here, 30 nanometres against 1.</p><p>That purity is useful. Near-infrared spectroscopy of the brain, fNIRS, uses two wavelengths, about 760 and 850 nanometres. They sit either side of 800, where the two forms of hemoglobin absorb equally. Below it, deoxygenated blood absorbs more. Above it, oxygenated blood does. Two lights give two equations, for two unknowns.</p><p>Either way, light follows current. So drive it with a current.</p><p>The plain way is a resistor. But move the supply from 6 volts to 12, and this red LED&#39;s current goes from 11.7 milliamps to 28.3. Keep the 9 volts but swap in a blue LED, and the same resistor gives 16.4 instead of 20.</p><p>Think of cruise control on a hilly road. A fixed pedal gives a speed that changes with every hill. Cruise control watches the speedometer, not the hill, and moves the pedal for you.</p><p>A current source does the same. It needs an op-amp, a transistor, and a small sense resistor, here 10 ohms. The op-amp compares the voltage across the resistor with a set voltage, 0.2 volts, and adjusts the transistor until they match.</p><p>0.2 volts across 10 ohms is 20 milliamps. The simulation gives 19.8, because a hundredth of the emitter current goes into the base. And it gives 19.8 for the red LED and for the blue one, once the supply covers the LED: from about 2.4 volts up for the red, and about 3.7 for the blue.</p><p>A current source is a regulator, like the one in chapter eleven. But it watches current, instead of voltage.</p><p>It is also the circuit inside a tDCS stimulator, which forces a constant current through the skin. At 2 milliamps through 20 kilohms of skin and electrodes, the source raises its own voltage to about 40 volts.</p><p>Now the trap. A laser diode&#39;s threshold moves with temperature, and with age. In this model it rises half a milliamp per degree, so after ten degrees, 30 milliamps becomes 35.</p><p>A fixed 33 milliamps, just above the threshold, falls from 2.2 milliwatts to 0.7. That is 69 percent of the light, gone. At 45 milliamps, the loss is 30 percent.</p><p>So lasers are driven well above threshold, often with a photodiode in the package that watches the light and corrects the current.</p><p>And lasers are sorted into safety classes by IEC 60825-1, from class 1, safe, to class 4, where even a diffuse reflection is dangerous.</p><p>Back at the fire station: light follows current. A laser has a threshold, and it moves. A current source holds the current, whatever the voltage.</p><p>Next: the photodiode, and the transimpedance amplifier.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <article class="card ep" id="ep-18.2">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_18.2_The-photodiode-and-the-transimpedance-amplifier_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>PLATE 18.2</span><span>3:42</span></span>
+        <h3>The photodiode and the transimpedance amplifier</h3>
+<p class="summary">A photodiode is a current source: each microwatt of light gives about half a microamp. On a plain 1 MΩ resistor, its output stops following the light. A transimpedance amplifier holds the diode at zero volts and sends its current through a feedback resistor. A larger resistor raises signal-to-noise, from 78 at 100 kΩ to 777 at 10 MΩ, at the cost of speed.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>At the fire station, the smoke detector on the ceiling watches for light. Its eye is a photodiode. Today, we turn its tiny current into a clean voltage.</p><p>Here is its component card. What it does: light in, current out. The phenomenon: a junction, where P meets N, with an electric field in between. A photon with enough energy frees an electron and leaves a hole behind. The field pulls them apart, electrons to the N side, holes to the P side. That flow is the current.</p><p>The law: the current is proportional to the light. For silicon near 960 nanometres, 0.5 to 0.62 amps per watt. So one microwatt of light gives about half a microamp.</p><p>How to choose: a bigger diode catches more light, but it also has more capacitance. In one data sheet, 65 picofarads for a small one, and 1100 for a square of ten millimetres.</p><p>And the trap. A photodiode is a current source, not a voltage source. It pushes a current, and that current needs somewhere to go.</p><p>Picture a mailbox. Letters drop in at a steady rate, like the photocurrent. With just a resistor, the box has one narrow slot at the bottom. Letters pile up until as many leave as arrive, and the height of the pile is the voltage. A wide box fills slowly: that is the capacitance. And when the pile gets high, letters spill back out of the top: the junction starts to conduct, and part of the count is lost.</p><p>In the simulation, with one megohm, the output follows the light only up to about 0.15 volts. At one microamp, it gives 0.27 volts instead of one. And a step of light takes about 150 microseconds to show.</p><p>The cure is the inverting amplifier. Its minus input is a virtual ground: the op-amp holds it at zero volts. Put the photodiode there, and it sits at zero volts, always. Its current has one way out, through the feedback resistor, so the output is minus the current times the resistance. This is the transimpedance amplifier.</p><p>In the mailbox, a postman now empties the box as fast as letters arrive, and writes the count on a board. The box never fills: no pile, no spill, nothing to charge. Same diode, same megohm: the output is a straight line, all the way to one volt. And the response stays flat up to about 200 kilohertz, eighty times wider.</p><p>One more piece. Without it, the diode&#39;s capacitance delays the feedback, and the circuit rings like a bell. A capacitor of about one picofarad across the resistor calms it, leaving only a small overshoot.</p><p>Now the key trade-off. Every resistor hisses. Its electrons jiggle with heat, and that makes a tiny random voltage, called thermal noise. Johnson measured it, and Nyquist explained it, in 1928. Make the resistor ten times larger. The signal grows ten times, but the noise only about three times, the square root of ten. With one nanoamp of light current, a hundred kilohms gives a signal-to-noise ratio of 78. One megohm gives 246, and ten megohms, 777. The price is speed: each step cuts the bandwidth by about three.</p><p>Back at the fire station. A photodiode gives a current, not a voltage. Hold it at zero volts with a transimpedance amplifier, add a small capacitor, and choose the resistor: more signal, less speed.</p><p>Next: detectors with gain built in.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <article class="card ep" id="ep-18.3">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_18.3_Detectors-with-built-in-gain_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>PLATE 18.3</span><span>3:44</span></span>
+        <h3>Detectors with built-in gain</h3>
+<p class="summary">Avalanche photodiodes, silicon photomultipliers and photomultiplier tubes multiply the signal before the electronics sees it, paying with high voltage, temperature drift and overload. Gain helps only against noise added afterwards: with a weak 100 pA light, a gain of fifty lifts the signal-to-noise ratio from 25 to 315. With a bright light, whose own noise dominates, the same gain makes it worse.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>At the fire station, a camera watches the dark corner of the engine bay. The light there is so faint that its photodiode current drowns in the hiss of the amplifier. Today: detectors that multiply the signal before the electronics ever sees it.</p><p>Think of a photocopier set to enlarge. Put a faint page on the glass and enlarge it fifty times. The words grow, and so do the specks of dust on the glass, so the page is no cleaner than before. But if the printer adds its own grain, a bigger picture rises above that grain. Gain works like this: it helps against noise added after the enlarging, never against the dust that was already there.</p><p>The avalanche photodiode, or APD, does it in silicon. A high reverse voltage, from 100 to 500 volts, gives each electron enough energy to knock loose new ones, and those knock loose more. One photon becomes about fifty electrons. But the avalanche is random, so it adds a little noise of its own.</p><p>The silicon photomultiplier, or SiPM, packs thousands of tiny cells on one chip. In our simulation, 3600 cells on a square three millimetres wide, biased 3 volts above breakdown, which is 53 volts. Each cell either fires or stays quiet, and a firing releases the same charge: about 1.7 million electrons. The chip counts photons one by one. Data sheets quote gains from 10 to the 5 up to 10 to the 7.</p><p>The photomultiplier tube does it in vacuum. A photon frees one electron from a coated window. A high voltage pulls it onto a metal plate called a dynode, where it knocks out several more, and again at the next plate. In our illustration, four electrons per hit over ten stages give about one million. Real tubes reach 10 million, with one to two kilovolts across the chain.</p><p>Each of them charges a price. High voltage, kilovolts for the tube. A gain that drifts with temperature: in our chip, ten degrees warmer at the same bias costs 18 percent of the gain. And a bright light overloads them.</p><p>Now the question chapter twelve prepared: when does gain actually help? A weak light gives our photodiode 100 picoamps. The amplifier adds about 4 picoamps of noise. The light&#39;s own shot noise is only 0.2 picoamps. The signal to noise ratio is 25.</p><p>Multiply by fifty. The signal becomes 5 nanoamps. The light&#39;s own noise grows too, to 15 picoamps, because it is multiplied with the signal, and the random avalanche adds to it. But the amplifier&#39;s 4 picoamps are not multiplied at all. The ratio rises to 315, thirteen times better. The gain helped, because the amplifier was the problem.</p><p>Push further and the curve peaks near a gain of 37, then bends down. Once the light&#39;s own noise dominates, there is nothing left to win. Even a perfect multiplier could never pass 23 times.</p><p>Now a bright light, 100 nanoamps. Here the light&#39;s own noise already beats the amplifier. Multiply by fifty, and the ratio falls to 72 percent of its old value. Gain cannot cure the noise of the light itself.</p><p>Back at the fire station. A camera in the dark: an APD, an SiPM or a tube lifts a faint light above the amplifier. Pay with voltage, temperature drift and overload. And remember the enlarger: gain beats the noise that comes after it, and never the noise that came before.</p><p>Next: ambient light and many sources, and a smoke detector.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <article class="card ep" id="ep-18.4">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_18.4_Ambient-light-and-many-sources-and-a-smoke-detector_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>PLATE 18.4</span><span>3:57</span></span>
+        <h3>Ambient light and many sources, and a smoke detector</h3>
+<p class="summary">To see a weak LED inside bright, flickering room light, multiply the photodiode signal by plus or minus one in time with the LED, then average: this synchronous detection cancels the room and the lamps. An LED blinking at 1250 Hz reads 0.099 µA for a true 0.1. An optical smoke detector flashes its LED briefly in a dark chamber, sparing its battery.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>This fire station is full of light: sun through the windows, lamps on the ceiling. Up there, a smoke detector looks for a faint glow. Today: how to see a weak light inside a strong one.</p><p>Point a photodiode at the room. In this simulation, the room gives 10 microamps. The lamps add a ripple of 3 microamps, because they flicker at twice the mains frequency: 100 hertz in Europe, 120 in North America. Our own LED adds only 0.1 microamps, one hundredth of the room. On the trace, it disappears.</p><p>First idea: switch the LED on, measure. Switch it off, measure again. Subtract. The steady room light cancels. But the lamp moves between the two looks. With 0.4 milliseconds between them, each answer lands anywhere from minus 0.7 to plus 0.9 microamps. The true value is 0.1.</p><p>Better: picture a stencil. A long strip with windows, pink where the LED is on, blue where it is off. Lay it on the trace. Add what shows through the pink windows, subtract what shows through the blue ones. The room light falls equally in both, so it cancels. The LED blinks at 1250 hertz, between two multiples of 100, so the flicker never falls in step: it cancels too. Only the LED, which follows the stencil, adds up.</p><p>In circuit terms: multiply the signal by plus one or minus one, in time with the LED, then average. This is synchronous detection, the heart of the lock-in amplifier. Michels and Curtis built one in 1941; Dicke used the same switching in 1946 for faint microwaves. After a fifth of a second, the simulation reads 0.099 microamps. It is the remote control&#39;s trick again: hide your light in a rhythm, then listen only to that rhythm.</p><p>Several sources can share one detector. Either they take turns, and the detector knows whose turn it is. Or each gets its own frequency, and its own stencil. A second LED blinks at 1750 hertz, with 0.06 microamps. Two stencils on the same trace read 0.102 and 0.060. Each sees only its own source; the lamp gives zero.</p><p>Now this chapter&#39;s circuit: the optical smoke detector. Power: a three volt battery. Inside, a dark chamber, a labyrinth of vanes. It lets smoke in and keeps room light out. An infrared LED and a photodiode sit inside, but a wall stops them from seeing each other. In clean air, the photodiode sees almost nothing. When smoke drifts in, its particles scatter the light, and some reaches the photodiode.</p><p>In one data sheet, the chip wakes up every 10 seconds. It flashes the LED for 100 to 400 microseconds, at up to 200 milliamps. It adds up the photodiode current only during that flash, and compares the result with a threshold set at calibration. Three detections in a row, and a boost converter drives the horn.</p><p>And the battery&#39;s secret. 100 microseconds every 10 seconds: the LED is on for one hundred thousandth of the time. At 100 milliamps, that averages one microamp, about what the sleeping chip draws. A rhythm makes a source recognizable, and a brief flash saves the battery.</p><p>Back at the fire station. Ambient light is huge, and it flickers. Blink your light in a chosen rhythm, multiply by that rhythm, and average: the rest cancels. Give each source its own rhythm, or its own turn. And flash briefly: listen only while your own light speaks.</p><p>Next: slow resistances, skin conductance and temperature.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <div class="prevnext">
+<a class="btn" href="../chapter-17/">← 17 · SENSING A POTENTIAL ON THE SKIN</a><a class="btn main" href="../chapter-19/">19 · OTHER SENSORS →</a>    </div>
+  </div>
+</div>
+</main>
+<footer class="foot">
+  <span>Animated science series</span>
+  <span class="muted">Videos hosted in Canada</span>
+</footer>
+</div>
+</body>
+</html>

@@ -24,7 +24,7 @@
     <div class="brand"><span class="tagpill">ELEC · 3</span><span class="caps">CHAPTER 3</span></div>
     <h1 class="h1-chapter">Measuring</h1>
     <div class="pills">
-<span class="pill soon">VIDEOS COMING SOON</span>    </div>
+<span class="pill y">2 VIDEOS · 7 MIN</span>    </div>
   </div>
   <div class="card soon banner">
     <span class="pill soon">JUPYTER BOOK</span>
@@ -53,45 +53,49 @@
     <a href="../chapter-14/">14 · Between two worlds</a>
     <a href="../chapter-15/">15 · Reading a schematic</a>
     <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
   </nav>
   <div class="list">
-    <article class="card ep soon" id="ep-3.1">
+    <article class="card ep" id="ep-3.1">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_3.1_The-multimeter-and-what-measuring-disturbs_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 3.1</span><span>SOON</span></span>
-        <h3>The multimeter</h3>
+        <span class="cart"><span>PLATE 3.1</span><span>3:21</span></span>
+        <h3>The multimeter, and what measuring disturbs</h3>
+<p class="summary">A voltmeter sits in parallel, an ammeter in series, and an ohmmeter needs the power off. The meter becomes part of the circuit: a 10 MΩ voltmeter across a divider of two 10 MΩ resistors on 10 V reads 3.3 V, not five. The classic mistake: with the probes in the current socket, touching a battery shorts it, and the fuse blows.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Saturday morning at the repair café. A toaster will not heat, a lamp will not light. Before anyone fixes anything, someone measures. Today, the multimeter, and what measuring changes.</p><p>A multimeter does three jobs, and each one connects in its own way. To read a voltage, touch the two ends of a part. The voltmeter sits in parallel. To read a current, the current must flow through the meter. Open the circuit, and put the meter in the gap. The ammeter sits in series. To read a resistance, switch the power off first. The ohmmeter sends its own small current, and reads the voltage it makes. A live circuit would add its own current, and fool it.</p><p>Now, let us look inside the meter. Between its probes, a voltmeter hides a resistance, typically ten megohms. Ten million ohms is a lot, so very little current leaks through. But the moment the probes touch, that resistance becomes part of the circuit.</p><p>Here is a divider made of two ten megohm resistors, on ten volts. Equal resistors, equal drops. We expect five volts. Touch the probes, and the meter&#39;s ten megohms land in parallel with the bottom resistor. Together they make five megohms. The bottom now holds one third, and the screen reads three point three volts. Nothing is broken. The meter measured the circuit it created.</p><p>Keep the same meter, and change the divider. With ten kilohms on each side, the reading is low by only zero point zero five percent. With one megohm, almost five percent is lost. With ten megohms, a third. So the meter must be much larger than the resistance it looks into. Ten times larger leaves about ten percent of error, and a hundred times about one percent. Episode two point five explains why.</p><p>The ammeter has the opposite problem. It sits in the path, so it must be almost nothing: a small resistor called a shunt. On one common meter, the milliamp input and its fuse add about one point eight ohms. Three volts across thirty ohms should give a hundred milliamps. With the meter in the loop, it gives ninety-four. The reading is honest. It is the circuit that changed.</p><p>And now, the classic mistake. The probes are still in the current socket, and someone touches a battery to check its voltage. The ammeter is now in parallel. Almost no resistance, straight across the battery: a short circuit. A nine volt battery pushes nearly three amps through it, and the fuse inside blows. That is its job.</p><p>Deep inside, a multimeter measures one thing only: a small voltage. For volts, a divider brings the voltage down. For amps, the shunt turns the current into a voltage. For ohms, a known current makes one. Everything else is Ohm&#39;s law and the divider. The converter that turns that small voltage into digits opens in episode fourteen point two.</p><p>The same question rules an EEG recording. The electrode and the skin on one side, the amplifier&#39;s input on the other. Chapter seventeen of this series takes it up.</p><p>Remember. Parallel for volts, series for amps, power off for ohms. Every measurement is a circuit connected to another, so the meter&#39;s own resistance is part of what you read.</p><p>Next, the oscilloscope: a voltmeter that draws time.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-3.2">
+    <article class="card ep" id="ep-3.2">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_3.2_The-oscilloscope_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 3.2</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 3.2</span><span>3:15</span></span>
         <h3>The oscilloscope</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-3.3">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 3.3</span><span>SOON</span></span>
-        <h3>What measuring disturbs</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-3.4">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 3.4</span><span>SOON</span></span>
-        <h3>Whole circuit: inside a multimeter</h3>
+<p class="summary">An oscilloscope draws voltage against time, read in divisions, where a multimeter on DC shows only a sine wave&#39;s average: zero. The trigger starts every sweep at the same level and direction, freezing the picture. A ten times probe divides by ten at every speed once its screw is set on a 1 kHz square wave. The trap: its ground clip is earthed.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Back at the repair café, the multimeter has a limit. It gives one number.</p><p>Touch it to a voltage that swings up and down a thousand times a second. On its DC range, it shows the average: zero.</p><p>Today, the oscilloscope. A voltmeter that draws time.</p><p>Its screen is a graph. Voltage goes up. Time goes across, from left to right.</p><p>A grid cuts the screen into squares, called divisions. Ten across, eight up.</p><p>Two knobs set the scale: volts per division, and time per division. Here, one volt per division, and a quarter of a millisecond per division.</p><p>Read the peak: two divisions up. Two volts.</p><p>Read one full cycle: four divisions across. One millisecond. So the wave repeats a thousand times a second: one kilohertz.</p><p>The multimeter saw zero. The screen shows the whole wave.</p><p>But the trace is drawn again and again, sweep after sweep. If each sweep starts at a random moment, the waves land in different places. Stack them, and you get a fog.</p><p>The trigger fixes this. You choose a level and a direction: say, rising through half a volt. Now each sweep waits, and starts only when the signal crosses that level, going up.</p><p>Picture sheets of tracing paper, all held on the same peg. Every sweep lands exactly on the one before, and the fog becomes one still picture.</p><p>Now, the probe.</p><p>On a common bench scope, the input is one megohm, in parallel with about fifteen picofarads.</p><p>Most probes are ten times probes. The tip hides a nine megohm resistor. With the one megohm inside the scope, it makes a divider. The scope sees a tenth of the voltage, and the circuit sees ten megohms, like the multimeter in the last episode.</p><p>But the cable and the input also act as a capacitor. So the tip carries a small capacitor too, with a screw to adjust it.</p><p>Every scope has a test output: a square wave, at one kilohertz. Touch it, and turn the screw.</p><p>Too little, and the corners are rounded. Too much, and they overshoot. Just right, and the square comes back square. Now the divider divides by ten at every speed.</p><p>The probe has a second wire: a short ground clip. On a bench scope, that clip is connected to earth, through the power cord.</p><p>Many devices that plug into the wall are tied to earth too. On such a circuit, clip it to ground, and all is well. Clip it to any other point, and the clip and the earth wire close a short circuit through the scope. The current can burn the probe, the scope, or the circuit.</p><p>So, the ground clip goes on ground.</p><p>Last, every scope has a speed limit: its bandwidth. At its rated bandwidth, a sine wave shows only seventy-one percent of its true height.</p><p>So choose a scope about five times faster than your signal. Then the error stays near two percent.</p><p>Remember. The screen is voltage against time, read in divisions. The trigger freezes a repeating wave. The ten times probe divides by ten once its screw is set, and its ground clip goes on ground.</p><p>Next, chapter four opens with the first component: the resistor.</p>          </div>
+        </details>
       </div>
       </div>
     </article>

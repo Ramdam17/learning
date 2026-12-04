@@ -24,7 +24,7 @@
     <div class="brand"><span class="tagpill">ELEC · 12</span><span class="caps">CHAPTER 12</span></div>
     <h1 class="h1-chapter">Noise, grounds and separation</h1>
     <div class="pills">
-<span class="pill soon">VIDEOS COMING SOON</span>    </div>
+<span class="pill y">4 VIDEOS · 15 MIN</span>    </div>
   </div>
   <div class="card soon banner">
     <span class="pill soon">JUPYTER BOOK</span>
@@ -53,85 +53,89 @@
     <a href="../chapter-14/">14 · Between two worlds</a>
     <a href="../chapter-15/">15 · Reading a schematic</a>
     <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
   </nav>
   <div class="list">
-    <article class="card ep soon" id="ep-12.1">
+    <article class="card ep" id="ep-12.1">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_12.1_Noise-and-signal-to-noise_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 12.1</span><span>SOON</span></span>
-        <h3>Noise, the hiss of matter</h3>
+        <span class="cart"><span>PLATE 12.1</span><span>3:49</span></span>
+        <h3>Noise and signal-to-noise</h3>
+<p class="summary">A resistor connected to nothing still hisses. Thermal noise, measured by Johnson and explained by Nyquist in 1928, grows with the square root of resistance, temperature and bandwidth: 1 kΩ at 300 kelvin gives 0.41 µV over 10 kHz. Shot noise and flicker noise join it. Signal-to-noise ratio is given in decibels, and independent noises add as squares, so the biggest source wins.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Welcome to the rehearsal room. Between two notes, you hear a faint hiss from the amplifier. This chapter protects the signal, and the first enemy is the quietest one: noise.</p><p>Take one resistor and connect it to nothing. No battery, no current. Put an amplifier across it, and the voltage still trembles. In our simulation, it looks like this. The charge carriers inside the metal are never still. Heat keeps them jostling, so at any instant a few more sit at one end than at the other. This is thermal noise.</p><p>In 1928, Johnson measured it at Bell Labs, and Nyquist explained it, in the same issue of Physical Review. The law says the noise voltage is the square root of four times Boltzmann&#39;s constant, times the temperature, times the resistance, times the bandwidth. For one kilohm at 300 kelvin, that is 4.07 nanovolts for each root hertz of bandwidth. Over 10 kilohertz, it adds up to 0.41 microvolts. A hundred kilohms is a hundred times the resistance, so ten times the noise: 4.07 microvolts.</p><p>Picture the noise as rain falling evenly on a row of slots, one slot for each hertz. Every slot catches the same amount. Your amplifier is a gutter: it collects the rain over its width. Twice as wide, twice the water, and the water is the noise power. Narrow the band a hundred times, from 10 kilohertz to 100 hertz, and the power falls a hundred times, but the voltage, its square root, falls only ten times. Our one kilohm resistor is down to 41 nanovolts. So the only knobs are resistance, temperature and bandwidth. It is a law of physics, not a defect.</p><p>A second kind comes from the current itself. Charges arrive one at a time, like raindrops on a tin roof. In 1918, Schottky showed that even a steady current hisses, because the drops never arrive evenly. The noise current is the square root of two times the electron&#39;s charge, times the current, times the bandwidth. For 1 milliamp over 10 kilohertz, that is 1.79 nanoamps, under two millionths of the current.</p><p>A third kind is slower. In 1925, Johnson saw vacuum tubes making more noise at low frequencies than the theory predicted, and the lower the frequency, the more. Today it is called flicker noise. The rain is no longer even: it piles up toward the slow end.</p><p>To say how good a signal is, compare it with its noise. The signal-to-noise ratio is 20 times the logarithm of the voltage ratio, in decibels. A factor of 10 is 20 decibels, and a factor of 2 is 6. Say the signal is 1 millivolt. Against our 0.41 microvolts, the ratio is about 2,500, which is 68 decibels. With the band narrowed to 100 hertz, it is 88. In simulation, at 0 decibels the signal is buried, at 20 it shows, and at 40 it is clean.</p><p>And when there are two noises? If they are independent, they do not add like lengths: their squares add. The total is the square root of the sum of the squares. A 100 kilohm resistor makes 4.07 microvolts. Put a 1 kilohm resistor in series, with its 0.41, and the total is 4.09, only half a percent more. The biggest source crushes the others, so hunt it first.</p><p>To sum up: a resistor hisses by law, with the square root of its resistance and of the bandwidth. Independent noises add as squares, and the biggest one wins.</p><p>Next: how interference gets in, and a guitar pickup.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-12.2">
+    <article class="card ep" id="ep-12.2">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_12.2_How-interference-gets-in-and-a-guitar-pickup_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 12.2</span><span>SOON</span></span>
-        <h3>Noise in numbers</h3>
+        <span class="cart"><span>PLATE 12.2</span><span>3:43</span></span>
+        <h3>How interference gets in, and a guitar pickup</h3>
+<p class="summary">Interference needs a source, a path and a victim. Capacitive coupling enters through high impedance: 20 mV of hum on a 10 MΩ input falls to 20 µV on 10 kΩ. Magnetic coupling enters through loop area. Shield, twist, keep loops small. Seth Lover&#39;s humbucker pickup uses two opposite coils, so the hum cancels while the string&#39;s signal adds: 200 mV, with no hum.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Welcome to the rehearsal room. Turn the volume up while nobody plays, and you hear a hum. Today we find out how that hum gets in, and how a guitar pickup keeps it out.</p><p>Every interference story has three parts. A source, like the mains wiring in the walls. A path, the way it travels. And a victim, a circuit that listens. Picture a drummer next door, a thin wall, and a microphone recording.</p><p>The first path is capacitive. Any two conductors facing each other form a capacitor, even when nobody placed one. These stray capacitances are a few picofarads. A mains wire couples to your body, and your body couples to the input of an amplifier. In our simulation, the body swings about 6 volts at its peaks. On an input of 10 megohms, the hum reaches 20 millivolts. Lower the input to 10 kilohms, and it falls a thousand times, to 20 microvolts.</p><p>The second path is inductive. A mains cord carrying current makes a magnetic field that swings fifty times a second. Any loop of wire nearby catches that changing flux, and Faraday&#39;s law turns it into a voltage. The bigger the loop, the bigger the voltage. A cord carrying 10 amps, 20 centimetres from a loop 10 centimetres wide, induces 72 microvolts. Squeeze the loop to 1 centimetre, and it drops to 9.</p><p>Now the remedies. Against the electric field, a metal enclosure. In 1836, Michael Faraday lined a room with metal foil, let sparks strike the outside, and found no charge inside. A grounded shield catches the stray coupling. Against the magnetic field, shrink the loop: twist the two wires together. Each half twist catches the field the other way, and neighbours cancel. And because a shield adds its own capacitance to the wire, a follower can drive the shield with a copy of the signal. Core and shield move together, so no current crosses between them.</p><p>Now the chapter&#39;s real circuit: the electric guitar pickup. A magnet sits under the strings, wrapped in thousands of turns of thin wire. The steel string vibrates in the field, the flux through the coil changes, and the coil makes a voltage. But a coil is also a loop. It catches the hum of the mains cables. In our simulation, one coil gives the string at 100 millivolts, with 40 millivolts of hum on top.</p><p>In 1955, Seth Lover, an engineer at Gibson, filed a patent for a pickup with two coils. It was granted in 1959. The second coil sits on magnets turned the other way, and it is connected the other way round. The hum reaches both coils alike, so it cancels. The string&#39;s signal is flipped twice, by the magnets and by the wiring, so it adds. The simulation gives 200 millivolts of string, and no hum at all. Guitarists call it the humbucker.</p><p>The volume knob is a 500 kilohm potentiometer, a voltage divider. The tone knob adds a capacitor, often 22 nanofarads, to make a low-pass filter. The cable to the amplifier is shielded.</p><p>So remove any one of the three, the source, the path or the victim, and the interference is gone. And the humbucker is a differential measurement, made of copper and magnets. Two sensors see the same hum but opposite signals. Subtract one from the other: what they share disappears, and what differs doubles.</p><p>To sum up: source, path, victim. Electric coupling enters through high impedance, magnetic coupling through loop area. Shield, twist, keep loops small, and measure a difference.</p><p>Next: grounds, and the loops they make.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-12.3">
+    <article class="card ep" id="ep-12.3">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_12.3_Grounds-and-ground-loops_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 12.3</span><span>SOON</span></span>
-        <h3>How interference gets in</h3>
+        <span class="cart"><span>PLATE 12.3</span><span>3:28</span></span>
+        <h3>Grounds and ground loops</h3>
+<p class="summary">Ground is a wire with resistance, so currents sharing a return write themselves into each other. A motor&#39;s 1 A through 67 mΩ lifts a sensor&#39;s reading from 250 to 317 mV; a star ground fixes it. Two earthed devices joined by a shielded cable form a hum loop. Never cut the safety earth: break the loop in the signal path instead.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Welcome back to the rehearsal room. The cables are shielded and twisted, and still the speaker hums. Today the culprit is the ground itself.</p><p>In chapter one, we said that ground is a convention, not a drain. Current that goes to ground does not vanish into the floor. It comes back to its source by some path. Today we follow that path, and it is a wire, with a resistance. One metre of thin copper, a quarter of a square millimetre, has 67 milliohms.</p><p>Here is a motor and a small temperature sensor, fed by the same 12 volt supply. A speed control switches the motor on and off, a hundred times a second. The sensor gives 10 millivolts per degree, so 250 millivolts at 25 degrees. To save copper, both share one return wire back to the supply. When the motor runs, 1 amp flows back through that wire, and 1 amp times 67 milliohms is 67 millivolts. The sensor&#39;s zero rises by that much. In our simulation, the reading jumps from 250 to 317 millivolts each time the motor switches on. The room did not warm up by almost seven degrees. The ground moved.</p><p>Picture a bathtub and a small sink that drain into one narrow pipe. When the tub empties, the pipe fills up, and water rises in the sink. Nobody poured anything into it.</p><p>The fix is to give each one its own pipe down to the main. Each circuit gets its own return wire, and the wires meet at one point only, at the supply. This is called a star ground. The motor&#39;s current now flows in the motor&#39;s own wire. The sensor&#39;s wire carries only the sensor&#39;s 56 microamps, a drop of less than 4 microvolts. In the simulation, the reading stays at 250 millivolts, motor on or off.</p><p>Now a bigger loop. A mixer feeds a powered speaker through a shielded cable. Each one is plugged into the wall with three pins, so each case is tied to the safety earth. That closes a loop: one earth wire, the other earth wire, and the cable&#39;s shield. Small leakage currents flow in the earth wiring, so the two earth pins sit a little apart. In our simulation, they differ by 100 millivolts at fifty hertz. That difference drives a current around the loop, and the current runs through the shield. But the shield is also the signal&#39;s return wire, so the speaker hears its drop as sound. With the music stopped, the hum reaches 47 millivolts at its peaks.</p><p>The tempting fix is to break off the earth pin. Never do that. The earth is what keeps a metal case safe to touch if a fault ever puts the mains on it. Break the loop in the signal path instead. A transformer passes the signal through a magnetic field, with no wire between its two sides. Or use a differential input, which reads the difference between two signal wires. The shield&#39;s drop reaches both wires alike, so it cancels, like the hum in the two coils of a humbucker. Simulated, the hum is gone.</p><p>So the promise of chapter one is kept. Current always comes back, and the path it takes has a resistance. Wherever two currents share that path, each one writes itself into the other.</p><p>To sum up: give each return its own wire, and join them at one point. Never cut the safety earth: break the loop in the signal path.</p><p>Next: isolation, passing a signal with no wire in common.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-12.4">
+    <article class="card ep" id="ep-12.4">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_12.4_Isolation_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 12.4</span><span>SOON</span></span>
-        <h3>Ground is not the same everywhere</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-12.5">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 12.5</span><span>SOON</span></span>
-        <h3>Ground loops</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-12.6">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 12.6</span><span>SOON</span></span>
-        <h3>Shields and twisted pairs</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-12.7">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 12.7</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 12.4</span><span>3:39</span></span>
         <h3>Isolation</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-12.8">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 12.8</span><span>SOON</span></span>
-        <h3>Whole circuit: an electric guitar pickup</h3>
+<p class="summary">An isolator carries a signal between circuits with no conductor between them, by light, a magnetic field or a high-frequency carrier. The ground-loop hum falls from 47 mV to 0.27 µV. Barrier capacitance sets the leakage current, which IEC 60601-1 limits for patient equipment. The trap: a scope clip or copper pour bridges the barrier, and fast edges cross it.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Welcome back to the rehearsal room. Last time a ground loop made the speaker hum, and the cure was to break the loop in the signal path. Today we do that on purpose, with an isolator.</p><p>An isolator carries a signal from one circuit to another with no conductor between them. Each side keeps its own ground, so there is no common return and no loop. Picture two hilltops, either side of a ravine. A rope slung across carries every shake of one hill to the other. Replace the rope with a mirror, and only the flash crosses.</p><p>So an isolator sends the message in another form. An optocoupler uses light: an infrared LED on one side, a phototransistor on the other. The 4N35 from Vishay is one. A transformer uses a magnetic field, as in chapter 6. And recent isolator chips, like the ISO7721 from Texas Instruments, send a high frequency carrier through a thin layer of silicon dioxide. The signal crosses, and the metal does not.</p><p>But a barrier is not a perfect wall. Two conductors facing each other make a capacitor. For the 4N35, the data sheet gives about six tenths of a picofarad between its two sides. A capacitor passes alternating current: I equals 2 pi f C V. Across 230 volts at 50 hertz, that passes 43 nanoamps.</p><p>Now the ground loop of last time, with 100 millivolts at 50 hertz between the two earths. With the shield, the speaker heard 47 millivolts of hum. Across the barrier, in our simulation, it hears 0.27 microvolts. That is 175,000 times less.</p><p>To choose an isolator, start with the voltage it must withstand. The 4N35 is tested at 5,000 volts RMS. But a test voltage is not a working voltage. The ISO7721 is also tested at 5,000 volts, yet it is rated for 1,500 volts RMS in continuous use.</p><p>Next, the capacitance, because it sets the leakage current. For equipment connected to a patient, the standard IEC 60601-1 limits it. For type CF, the strictest, the limit is 10 microamps in normal condition, and 50 with a single fault. At 230 volts and 50 hertz, 10 microamps means no more than 138 picofarads across the barrier.</p><p>Then speed and gain. The 4N35 takes about 10 microseconds to switch, and the ISO7721 handles 100 megabits per second. At 10 milliamps of LED current, the 4N35 guarantees 100 percent transfer, but only 40 percent across its temperature range. Design for the weakest part.</p><p>Now the trap. The barrier works only if nothing bridges it. A scope ground clip, or a copper pour under the package, puts the rope back. Fast edges also cross it. A step of 1 kilovolt in one microsecond pushes 0.6 milliamps through six tenths of a picofarad. Into a 1 kilohm input, that is 0.6 volts of false signal, simulated.</p><p>So one cut does two jobs. It stops the ground loop, and it stops a dangerous current from finding a path through the body.</p><p>To sum up: an isolator passes the signal and not the ground.</p><p>Next: two states, and why circuits count in binary.</p>          </div>
+        </details>
       </div>
       </div>
     </article>

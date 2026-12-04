@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code · Electronics · Animated science series</title>
+<meta name="description" content="Electronics, bonus: Code.">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="page">
+<header class="top">
+  <a class="brand" href="../../"><span class="caps">Animated science series</span></a>
+  <nav class="nav">
+    <a href="../../" class="on">SERIES</a>
+    <a href="../../books/">BOOKS</a>
+  </nav>
+</header>
+<main>
+<nav class="crumb"><a href="../../">SERIES</a> / <a href="../">ELECTRONICS</a> / <b>BONUS</b></nav>
+<section class="hero">
+  <div class="herotext">
+    <div class="brand"><span class="tagpill">ELEC · B</span><span class="caps">BONUS</span></div>
+    <h1 class="h1-chapter">Code</h1>
+    <div class="pills">
+<span class="pill y">3 VIDEOS · 11 MIN</span>    </div>
+  </div>
+  <div class="card soon banner">
+    <span class="pill soon">JUPYTER BOOK</span>
+    <h3 class="muted">Book chapter · coming soon</h3>
+    <p class="small muted">This chapter of the book will appear here.</p>
+  </div>
+</section>
+
+<div class="layout">
+  <nav class="card side" aria-label="Chapters">
+    <span class="caps">CHAPTERS</span>
+    <a href="../chapter-0/">0 · Teaser (3 min)</a>
+    <a href="../chapter-1/">1 · Quantities and units</a>
+    <a href="../chapter-2/">2 · The great laws</a>
+    <a href="../chapter-3/">3 · Measuring</a>
+    <a href="../chapter-4/">4 · Resistors</a>
+    <a href="../chapter-5/">5 · Capacitors</a>
+    <a href="../chapter-6/">6 · Coils and magnetism</a>
+    <a href="../chapter-7/">7 · Alternating current and filters</a>
+    <a href="../chapter-8/">8 · Diodes</a>
+    <a href="../chapter-9/">9 · Transistors</a>
+    <a href="../chapter-10/">10 · The op-amp</a>
+    <a href="../chapter-11/">11 · Powering a circuit</a>
+    <a href="../chapter-12/">12 · Noise, grounds and separation</a>
+    <a href="../chapter-13/">13 · Logic</a>
+    <a href="../chapter-14/">14 · Between two worlds</a>
+    <a href="../chapter-15/">15 · Reading a schematic</a>
+    <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/" class="on" aria-current="page">B · Code</a>
+  </nav>
+  <div class="list">
+    <article class="card ep" id="ep-B">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_B.1_The-laws-in-a-few-lines-of-Python_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>BONUS</span><span>3:22</span></span>
+        <h3>The laws in a few lines of Python</h3>
+<p class="summary">A resistor circuit is a linear algebra problem: Kirchhoff&#39;s current law at every node gives a conductance matrix G, and one NumPy solve returns every node voltage. The loaded divider gives 4 V, and a 10 MΩ voltmeter reads 3.33 V, not five. Voltage sources need the modified nodal approach of Ho, Ruehli and Brennan, from 1975, which SPICE is built on.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Welcome to LAPPY&#39;s office.</p><p>Through this whole series, we solved circuits by hand, one node at a time. Today a laptop does it for us, in a few lines of Python.</p><p>Start from Kirchhoff&#39;s current law. At every node, the currents that leave add up to zero. The current in a resistor is its conductance times the voltage across it. So every node gives one linear equation.</p><p>Put all those equations side by side, and you get a matrix of conductances, times the list of node voltages, equal to a list of injected currents. In code, that is a matrix called G, a list of currents, and one call. NumPy&#39;s solve function returns every voltage at once, and it hands the work to a standard linear algebra library.</p><p>Take the loaded divider from chapter two. Twelve volts, ten kilohms on top, ten on the bottom, and a ten kilohm load. There is one unknown node, so the matrix has one row. Solve returns 4 volts, the same as by hand, and the same as ngspice.</p><p>Now the voltmeter that disturbs the measurement, from chapter three. Two resistors of ten megohms under ten volts, and a ten megohm meter across the lower one. Same lines, new numbers: 3.33 volts, not five.</p><p>The Wheatstone bridge from chapter four has two unknown nodes, so the matrix has two rows, one for each node on the schematic. The gauge is stretched by 0.2 percent, and a ten megohm meter links the two middles. That meter puts a tiny number off the diagonal, where it couples the two equations. Solve gives a difference of 2.4975 millivolts, as in chapter four.</p><p>One thing is missing. A voltage source fixes a voltage, and a fixed voltage has no conductance. In 1975, Ho, Ruehli and Brennan, at IBM, found the answer. Add the source&#39;s current as one more unknown, and add one more equation: the voltage the source must hold. They called it the modified nodal approach, and simulators like SPICE are built on it.</p><p>Here is our divider again, with its twelve volt source inside the system. Solve returns twelve volts, 4 volts, and 0.8 milliamps from the source. The same 4 volts as before.</p><p>Now look at the bridge matrix, with no meter. It is symmetric, and each row sums to zero. This is the Laplacian of the circuit&#39;s graph, the one we met in chapter two, with every edge weighted by its conductance.</p><p>So a circuit of resistors is a linear algebra problem. Picture a net pinned at its edges. Where no current is injected, every knot settles at the weighted average of its neighbours, and one solve finds the height of every knot at once.</p><p>By hand, we managed three nodes. A thousand nodes means a thousand equations, and nobody wants to write those. The same lines build a grid of a thousand nodes from a list of edges, and solve it in a few milliseconds on this laptop.</p><p>So write the current law for every node, build the conductance matrix, and let solve do the rest. Add the source currents, and you have the heart of a circuit simulator. These are the laws you already know, written as a table of numbers.</p><p>Next, filters and noise in Python.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <article class="card ep" id="ep-B.2">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_B.2_Filters-and-noise-in-Python_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>BONUS</span><span>3:54</span></span>
+        <h3>Filters and noise in Python</h3>
+<p class="summary">Python computes a filter&#39;s response with NumPy and the impedance 1/jωC, or with scipy.signal.freqs; for 1.6 kΩ and 100 nF the corner sits at 995 Hz. Swapping a Sallen–Key capacitor to 47 nF moves its corner to 2.1 kHz in a blink. Thermal noise gives 4.07 nV per root hertz for a kilohm at 300 K, and noises add as a root sum of squares.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Back in LAPPY&#39;s office.</p><p>Every curve in this series came from a formula that a simulation had checked. Today the formula and the check both fit in a few lines of Python.</p><p>Start with the filter of chapter seven: 1.6 kilohms and 100 nanofarads. The impedance of a capacitor is a complex number, one over j omega C. NumPy computes it for five hundred frequencies in a single line.</p><p>The output across the capacitor is the divider from chapter seven. Take twenty times the logarithm of its size, and you have the gain in decibels.</p><p>SciPy reaches the same curve from the other side. Give scipy.signal.freqs the numerator and the denominator of the transfer function, and it returns the response. The two arrays agree to rounding error, the corner sits at 995 hertz, and ngspice draws the same curve to a millionth of a decibel.</p><p>Now the Sallen–Key filter from chapter ten: two ten kilohm resistors, and capacitors of 20 and 10 nanofarads. Its denominator has three terms, so the list has three numbers. Ten times past its corner, it has fallen forty decibels, where the single R C fell twenty.</p><p>Here is what paper cannot do. A diving board has a wheel under it. Roll the wheel forward and the board stiffens. Roll it back and the board bends deeper. The diver feels the difference on the very next jump.</p><p>A formula you have checked is that board, with a wheel you can move. Swap the capacitor for 47 nanofarads, and the corner jumps to 2.1 kilohertz. Try 22, and it reaches 4.5. Each run takes a blink, so you can try the parts before you buy any.</p><p>Now noise. The thermal noise of a resistor is the square root of four k T R B, the result of Johnson and Nyquist. The constant k has been exact since 2019: 1.380649 × 10⁻²³ joules per kelvin.</p><p>At 300 kelvin, a kilohm gives 4.07 nanovolts in every root hertz, and 0.41 microvolts across ten kilohertz. By hand, four k T R is 1.66 times ten to the minus seventeen, and its square root is the same 4.07.</p><p>The transimpedance amplifier of chapter eighteen turns a photocurrent into volts through a feedback resistor, so its noise is that resistor&#39;s. Take one nanoamp, a one kilohertz band, and feedback resistors of 100 kilohms, one megohm and ten megohms. The signal-to-noise ratio comes out at 78, 246 and 777.</p><p>Two noises add as a root sum of squares. A hundred kilohms and one kilohm give 4.07 and 0.41 microvolts. Adding them plainly would say 4.48. A simulated sum of random noise measures 4.09, as the root sum of squares predicts.</p><p>Last, a converter. Round a full-scale sine wave to N bits, subtract the original, and compare the powers. At 8, 10 and 12 bits, the simulation gives 49.8, 61.9 and 74.0 decibels. The rule, 6.02 N + 1.76 dB, gives 49.9, 62.0 and 74.0.</p><p>So write the formula, check it against a simulation, then bend it. Change a value, watch the curve, and choose the component in seconds. These are the calculations of the series, in lines you can change.</p><p>Next, driving ngspice from Python.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <article class="card ep" id="ep-B.3">
+      <div class="ep-grid">
+      <div class="media">
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_B.3_Driving-ngspice-from-Python_KAWAII.mp4"></video>
+</figure>
+
+      </div>
+      <div class="epbody">
+        <span class="cart"><span>BONUS</span><span>3:23</span></span>
+        <h3>Driving ngspice from Python</h3>
+<p class="summary">SPICE, born at Berkeley in 1973, simulates a circuit written as a netlist: Python writes it, calls ngspice in batch mode and reads the numbers back. For a 120 µF flash capacitor at 330 V, the result stays within 30 µV of the exact curve. The limit: a simulator is only as good as its models; two transistor models give 5.1 V or 0.2 V.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Every curve in this series was computed by a program, and a few lines of Python were driving it. Today we open the hood.</p><p>The program is called SPICE, which stands for Simulation Program with Integrated Circuit Emphasis. It was born at Berkeley, in California, in nineteen seventy-three. Its authors were Laurence Nagel and Donald Pederson, and their report is number M382 of the Electronics Research Laboratory. Ngspice is its free descendant: an update of the last Berkeley version, with two extensions, one that simulates the devices themselves and one for digital parts.</p><p>A circuit is described as a list of parts, and the nodes they join. That list is called a netlist. Here is the camera flash of chapter five: a capacitor of one hundred twenty microfarads, charged to three hundred thirty volts, and a tube of five ohms across it. Each line gives a name, two nodes, and a value. The node called a is the top of the capacitor, and zero is the ground. The last line, dot tran, asks for three milliseconds of the circuit&#39;s life.</p><p>Python writes this text to a file. Then it calls ngspice in batch mode, which reads the file, runs it, and writes the numbers to another file. Python reads them back into an array, and keeps them in a data file. The oscilloscope screen you see is drawn from that file. Ngspice can also live inside Python, as a shared library, and the same netlist gives the same numbers, to within half a microvolt.</p><p>Can we trust them? For this circuit we know the exact curve: three hundred thirty volts, times e to the minus t over R C. The simulation never leaves it by more than thirty microvolts. After one millisecond, the flash has sixty-two volts left.</p><p>Now change only the netlist. For chapter six, a coil of two tenths of a henry on a twelve volt supply, with a switch that opens in one microsecond. When it opens, the coil throws a spike of four hundred twenty-seven volts after twenty-four microseconds. For chapter nine, a transistor stage fed with a wave pushed too hard: its output is cut flat between minus three point three and three point eight volts. These are the curves you saw before, and the new numbers match the old ones to within a millivolt.</p><p>But a simulator is only as good as the models it is given. Picture a cook who follows a recipe card to the letter. The cook never makes a mistake, yet the cake is only as good as the card. Take the transistor with one resistor feeding its base. A card for a gain of one hundred puts the collector at five point one volts. A card for a gain of three hundred, which the datasheet also allows, puts it at two tenths of a volt, stuck on the floor. Same program, same circuit, two cards, two different answers, each one computed perfectly. Those cards usually come from datasheets, which is why every curve here carries the word simulated.</p><p>Ready-made Python interfaces exist, such as PySpice and spicelib. Calling ngspice directly shows what really happens.</p><p>So: a netlist goes in, numbers come out, and the models are yours to trust. That is the last lesson of this series. Thank you for following it all the way.</p>          </div>
+        </details>
+      </div>
+      </div>
+    </article>
+    <div class="prevnext">
+<a class="btn" href="../chapter-19/">← 19 · OTHER SENSORS</a>    </div>
+  </div>
+</div>
+</main>
+<footer class="foot">
+  <span>Animated science series</span>
+  <span class="muted">Videos hosted in Canada</span>
+</footer>
+</div>
+</body>
+</html>

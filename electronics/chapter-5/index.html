@@ -24,7 +24,7 @@
     <div class="brand"><span class="tagpill">ELEC · 5</span><span class="caps">CHAPTER 5</span></div>
     <h1 class="h1-chapter">Capacitors</h1>
     <div class="pills">
-<span class="pill soon">VIDEOS COMING SOON</span>    </div>
+<span class="pill y">4 VIDEOS · 15 MIN</span>    </div>
   </div>
   <div class="card soon banner">
     <span class="pill soon">JUPYTER BOOK</span>
@@ -53,75 +53,89 @@
     <a href="../chapter-14/">14 · Between two worlds</a>
     <a href="../chapter-15/">15 · Reading a schematic</a>
     <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
   </nav>
   <div class="list">
-    <article class="card ep soon" id="ep-5.1">
+    <article class="card ep" id="ep-5.1">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_5.1_The-capacitor_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 5.1</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 5.1</span><span>3:47</span></span>
         <h3>The capacitor</h3>
+<p class="summary">A capacitor stores charge, lets changes through and blocks a steady voltage. No charge crosses the insulator between its plates, yet current flows while the voltage changes, like water bulging a rubber sheet in a pipe. Charge is Q = CV, so 100 µF at 10 V holds one millicoulomb. The trap: it keeps its energy after unplugging, so measure before you touch.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In the photo studio, the flash waits for its moment. Its energy sits in one small part. Today, that part. The capacitor.</p><p>It gets the same card as the resistor. Five boxes. What it does, the phenomenon, the law, how to choose it, and its trap.</p><p>Box one. What does a capacitor do? Three things. It stores charge. It lets changes through. And it blocks a steady voltage.</p><p>Here, a steady five volts with a small wiggle on top goes in. What comes out is the wiggle alone, centered on zero. The steady part stayed behind.</p><p>Box two. The phenomenon. Let us zoom in, three times.</p><p>On a schematic, a capacitor is two short parallel lines. Zoom in, and it is a small object, a ceramic chip or a metal can. Inside, two metal plates, or two long foils rolled up, with an insulator between them. Zoom in again, and connect a battery. Electrons pile up on one plate. The battery pulls just as many off the other plate. Between the two, an electric field. And no charge crosses the insulator.</p><p>So how can a current flow through it? Picture a pipe, closed by a rubber sheet. No water crosses the sheet. But push water in on one side, and the sheet bulges. The same amount of water leaves on the other side. From outside, it looks as if water went through. When the sheet stops stretching, all flow stops. And the stretched sheet pushes back. That push is the stored energy.</p><p>Box three. The law.</p><p>The charge on the plates is the capacitance times the voltage. Q equals C times V. The unit of capacitance is the farad: one coulomb for each volt. A farad is huge. Most capacitors are counted in microfarads, nanofarads or picofarads. One hundred microfarads at ten volts holds one millicoulomb.</p><p>Now raise that voltage steadily, by ten volts every second. A current of one milliamp flows. Hold the voltage still, and the current drops to zero. Bring it back down, and the current flows the other way.</p><p>The current is the capacitance times how fast the voltage changes. That is the rubber sheet again. Current flows only while the voltage moves.</p><p>The energy stored is one half, times C, times V squared. Here, five millijoules.</p><p>Box four. How do you choose one? A value, a voltage rating, and a family.</p><p>Values cover almost the whole ruler. A fraction of a picofarad in a ceramic chip. Thousands of microfarads in an electrolytic can. Three thousand farads in one supercapacitor cell.</p><p>The voltage rating matters because the insulator has a limit. Push the field too high, and it breaks down and conducts. Some families also have a plus and a minus, and must go in the right way round. The families come later in this chapter.</p><p>Box five. The trap. It keeps its energy after the power is gone.</p><p>Many power supplies that plug into a two hundred thirty volt socket charge a big capacitor to the peak of the mains, about three hundred twenty-five volts. Unplug one. Nothing forces that charge to leave. The capacitor can stay charged for minutes, sometimes much longer. Many designs add a resistor across it to drain it, slowly. Do not count on it. Measure before you touch.</p><p>The card is full. A capacitor is two plates with an insulator between them. Charge is capacitance times voltage. Current flows only while the voltage changes. Choose a value, a voltage rating, and a family. And measure before you touch.</p><p>Next, how fast a capacitor fills and empties, and a camera flash.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-5.2">
+    <article class="card ep" id="ep-5.2">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_5.2_The-time-constant-and-a-camera-flash_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 5.2</span><span>SOON</span></span>
-        <h3>Charging and discharging: the time constant</h3>
+        <span class="cart"><span>PLATE 5.2</span><span>3:26</span></span>
+        <h3>The time constant, and a camera flash</h3>
+<p class="summary">A capacitor charging through a resistor fills fast, then ever slower. The time constant tau, resistance times capacitance, sets the clock: 10 kΩ and 100 µF give one second, 63 percent after one tau and over 99 after five. A disposable camera flash slowly charges about 120 µF to about 330 V, then dumps about 6.5 joules in about a millisecond.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>A photo studio. A flash fires, and it is ready again a few seconds later. Inside it, a capacitor. Today, how fast a capacitor fills and empties.</p><p>Start simple. A ten volt source, a switch, a resistor of ten kilohms, and a capacitor of one hundred microfarads. The capacitor is empty. Close the switch.</p><p>At first, the capacitor holds no voltage. The whole ten volts sits across the resistor, so the current is as large as it will ever be. The capacitor fills fast.</p><p>But every charge that arrives raises the capacitor&#39;s voltage. Less voltage is left across the resistor, so less current flows, and the filling slows down. The fuller it gets, the slower it fills.</p><p>Let us watch it on an oscilloscope. Time runs to the right, voltage goes up. This curve is simulated.</p><p>The curve has a natural unit of time. Multiply the resistance by the capacitance. We call it tau, the time constant. Ten kilohms times one hundred microfarads gives exactly one second.</p><p>After one tau, the capacitor has reached sixty-three percent of the ten volts. Look at what is left: thirty-seven percent.</p><p>After a second tau, it covers sixty-three percent of what was left. It is now at eighty-six percent. After a third, ninety-five. Every tau, the same step: about two thirds of the remaining distance.</p><p>So it never quite arrives. After five tau, it is above ninety-nine percent, and we call it full.</p><p>Emptying follows the same law, upside down. Through a resistor, the voltage falls by sixty-three percent of what remains, at every tau.</p><p>One number sets the time scale. Change the resistor or the capacitor, and the curve keeps its shape. Only the clock changes.</p><p>Now the flash of a disposable camera.</p><p>It runs on one small battery of one and a half volts. A step-up circuit raises that to about three hundred thirty volts, and slowly charges a capacitor of around one hundred twenty microfarads. That takes several seconds. A small lamp lights when it is ready.</p><p>How much energy is stored? One half, times the capacitance, times the voltage squared. About six and a half joules.</p><p>Press the button. The gas in the flash tube becomes a conductor of a few ohms. A few ohms times one hundred twenty microfarads: a tau well under a millisecond.</p><p>The same curve again, more than a thousand times faster. In about a millisecond, nearly all the energy has gone through the tube. That is thousands of watts, for an instant.</p><p>A small battery could never deliver that. The capacitor can. It collects energy slowly, then gives it back all at once.</p><p>And here is the danger. Switch the camera off, and the capacitor may stay charged. Hundreds of volts, waiting. Never open a flash unit.</p><p>This same curve will come back. Filters, in chapter seven, are built on it. And the membrane of a neuron is a resistor and a capacitor too.</p><p>So, to remember. Resistance times capacitance gives tau. After one tau, sixty-three percent. After five, it is done. Slow to charge through a large resistance, fast to empty through a small one.</p><p>Next, the capacitor families, and why the voltage rating printed on them matters.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-5.3">
+    <article class="card ep" id="ep-5.3">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_5.3_Families-and-voltage-rating_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 5.3</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 5.3</span><span>3:49</span></span>
         <h3>Families and voltage rating</h3>
+<p class="summary">The value printed on a capacitor is not always the value in the circuit. C0G ceramic is stable, while X7R packs more capacitance but loses it under DC voltage: forty percent at 3 V for one 1 µF, 6.3 V chip. Electrolytics are polarized and dry out, their life doubling roughly every ten degrees cooler. The rating is a limit, not a target.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Back in the photo studio. The flash holds a capacitor, and its body prints a number. Is that the number the circuit gets? Not always. Today, the families of capacitor, and the voltage rating.</p><p>Ceramic first, the small flat chips on every board. Their code tells the story. C0G is the stable one: its capacitance moves by at most thirty parts per million per degree, so a hundred degrees changes it by about three tenths of a percent. X7R is the common one. The X says minus fifty-five degrees, the seven says plus one hundred twenty-five, and the R says plus or minus fifteen percent over that range. That is fifty times looser, but it packs far more capacitance into a small chip.</p><p>X7R has a second catch. Put a DC voltage across it, and its capacitance falls. C0G does not do this; its maker states no change with voltage. Take a one microfarad X7R chip, in a tiny zero-four-zero-two case, rated six point three volts. Murata&#39;s tool shows that at three volts, it has lost forty percent. This curve passes through that point. Between the points, the shape is illustrative.</p><p>Why care? Build a low-pass filter with one point six kilohms and that chip, on a three volt rail. The printed value puts the corner at about one hundred hertz. In the circuit, the capacitor is sixty percent of that, so the corner moves up to about one hundred sixty-six hertz. At one hundred hertz, the filter now passes eighty-six percent of the signal, instead of seventy-one. This is simulated, with illustrative values.</p><p>It gets worse near the rating. In one comparison of ten microfarad, six point three volt X7R chips in the 0805 case, three makers lost between thirty-five and sixty-five percent at the rated voltage. For the worst one, more than half. So the printed value is not the value in the circuit. The bias curve in the datasheet is.</p><p>Film capacitors are made of plastic film. Their capacitance changes only a few percent with temperature, almost not at all with voltage, and they have no polarity. The price is size: per volume, about a hundredth of the capacitance of an aluminum electrolytic, says one maker&#39;s note.</p><p>The electrolytic is the opposite. Big capacitance in a small can, but it is polarized: plus goes to plus. And inside, a liquid slowly dries out, faster when hot. Manufacturers use a rule of thumb: every ten degrees cooler doubles the life. L equals L zero, times two to the power of T zero minus T, over ten. Start from an illustrative two thousand hours at one hundred five degrees. At ninety-five, four thousand. At eighty-five, eight thousand. At fifty-five degrees, sixty-four thousand hours, over seven years. Those same notes say never to count on more than fifteen years. The rule is a model; the datasheet has the last word.</p><p>Now the rating. It is a limit, not a target. For a ceramic, running near it costs capacitance. For an electrolytic, running below it buys life: in one maker&#39;s training example, a four hundred volt part run at three hundred forty volts goes from seven thousand to about nine thousand five hundred hours.</p><p>So choose by what you need. A value that must hold: C0G, or film. Plain decoupling: X7R, after reading its bias curve. A lot of capacitance: an electrolytic, with its polarity, its heat and its voltage in mind.</p><p>Remember: the number printed on a capacitor is where you start, not what you get.</p><p>Next, decoupling and smoothing.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-5.4">
+    <article class="card ep" id="ep-5.4">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_5.4_Decoupling-and-smoothing_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 5.4</span><span>SOON</span></span>
-        <h3>The capacitor as a reservoir: decoupling and smoothing</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-5.5">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 5.5</span><span>SOON</span></span>
-        <h3>Coupling: letting the change through</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-5.6">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 5.6</span><span>SOON</span></span>
-        <h3>Parasitic capacitance</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-5.7">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 5.7</span><span>SOON</span></span>
-        <h3>Whole circuit: a disposable camera flash</h3>
+        <span class="cart"><span>PLATE 5.4</span><span>3:30</span></span>
+        <h3>Decoupling and smoothing</h3>
+<p class="summary">A digital chip draws current in short bursts that long supply wires cannot follow, so its 3.3 V dips by about three quarters of a volt. A 100 nF decoupling capacitor at the power pin shrinks the dip to about 55 mV; 10 µF a few centimetres away lets it climb to about 400 mV. After a rectifier, a large capacitor smooths the bumps.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Back in the photo studio, the flash taught us a trick. A battery is slow, so a capacitor stores the energy and hands it over all at once. Every circuit board plays the same trick, next to every chip, millions of times a second. Today: decoupling, and smoothing.</p><p>A digital chip does not draw a steady current. At each tick of its clock, thousands of tiny switches flip together, and the chip gulps current in a short burst. Here, one tenth of an amp for about eighteen billionths of a second, ten million times a second. These values are illustrative.</p><p>The supply sits at the end of long wires. And a long wire cannot change its current all at once. Chapter six will show why. So when the burst comes, the wire is late, and the chip&#39;s own voltage pays. On the screen, three point three volts dips by about three quarters of a volt, then rings. A chip whose supply sags like that can misread its own signals.</p><p>Picture a busy shop. The bank is across town, and its van takes time to get going. Customers arrive in bursts, all wanting change at once. So the cashier keeps a till right at the counter. The till pays each burst on the spot, and the van tops it up, slowly, in between.</p><p>The capacitor is that till. A small one, about one hundred nanofarads, soldered right next to the chip&#39;s power pin, between the pin and ground. It is called a decoupling capacitor, because it separates the chip&#39;s bursts from the rest of the supply. Same bursts, with the capacitor in place. The dip shrinks to about fifty-five millivolts.</p><p>Now move the till across the room. Put the capacitor a few centimetres away, and make it a hundred times bigger: ten microfarads. The dip climbs back to about four hundred millivolts. Those few centimetres of wire are slow too. For decoupling, where the capacitor sits matters as much as its value.</p><p>So where does one hundred nanofarads come from? Chip makers&#39; application notes suggest about ten to one hundred nanofarads at each power pin, as close as possible, plus a bigger capacitor of ten to one hundred microfarads nearby. It is a habit that works, not a law of physics. The chip&#39;s own datasheet has the last word.</p><p>The same till works at a much bigger scale. Chapter eight turns an alternating voltage into one that never goes negative. But it comes in bumps: on a fifty hertz supply, one hundred per second. Without a capacitor, the load sees every bump, all the way down to zero. Add a large capacitor. It fills at each peak and pays the load in between. With one thousand microfarads and half an amp, the output sags by about three volts between peaks. With four thousand seven hundred microfarads, by less than one volt. What is left is called the ripple.</p><p>A quick estimate: the current, divided by the bumps per second times the capacitance. Half an amp, over one hundred times four thousand seven hundred microfarads, gives about one volt. The simulation says zero point nine. The estimate is a little pessimistic, which is the safe side.</p><p>So, remember. A capacitor next to the load is a local reserve. Small and close, it covers the fast bursts of a chip. Large, after a rectifier, it bridges the gaps between the bumps. What it cannot cover is the ripple. The flash in this studio does the same thing, once, and hard.</p><p>Next, chapter six: current makes magnetism, and change makes current.</p>          </div>
+        </details>
       </div>
       </div>
     </article>

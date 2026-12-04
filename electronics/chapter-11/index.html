@@ -24,7 +24,7 @@
     <div class="brand"><span class="tagpill">ELEC · 11</span><span class="caps">CHAPTER 11</span></div>
     <h1 class="h1-chapter">Powering a circuit</h1>
     <div class="pills">
-<span class="pill soon">VIDEOS COMING SOON</span>    </div>
+<span class="pill y">3 VIDEOS · 11 MIN</span>    </div>
   </div>
   <div class="card soon banner">
     <span class="pill soon">JUPYTER BOOK</span>
@@ -53,65 +53,69 @@
     <a href="../chapter-14/">14 · Between two worlds</a>
     <a href="../chapter-15/">15 · Reading a schematic</a>
     <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
   </nav>
   <div class="list">
-    <article class="card ep soon" id="ep-11.1">
+    <article class="card ep" id="ep-11.1">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_11.1_Batteries_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 11.1</span><span>SOON</span></span>
-        <h3>Batteries and cells</h3>
+        <span class="cart"><span>PLATE 11.1</span><span>3:36</span></span>
+        <h3>Batteries</h3>
+<p class="summary">A battery is a chemical lift: the chemistry sets the voltage, 1.5 V for alkaline, the size sets the hours, and an internal resistance sets how hard it can push. A cell with 0.2 Ω gives 1.5 V at rest and 1.3 V at one ampere. The trap: cold and age raise that resistance, while a meter still reads full. Judge a battery under load.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In this attic, a flashlight sits in a box of old cables.</p><p>The batteries inside test fine on a meter, and the bulb stays dark.</p><p>A battery is the lift from chapter one. A chemical reaction raises charges, and the chemistry decides how high.</p><p>In 1800, Alessandro Volta described a pile of metal discs, with cloth soaked in brine between them. His letter is dated the twentieth of March, and it was read to the Royal Society that June.</p><p>Inside a cell, one electrode gives up electrons in a reaction, and the other takes them back. Ions carry the charge across the cell, so the electrons have to go around through the circuit.</p><p>How high the reaction lifts a charge depends only on the materials. So the voltage belongs to the chemistry.</p><p>Alkaline is 1.5 volts. NiMH is 1.2. Lead-acid is 2 volts per cell. Lithium-ion is 3.6 volts nominal, and 4.2 when full.</p><p>A bigger cell does not push harder. It lasts longer. And some chemistries run backwards, so a rechargeable cell can be refilled by pushing current the other way.</p><p>But a real cell is not a perfect lift. Picture a jar of honey with a narrow neck.</p><p>The honey is the push that the chemistry stores. Pour slowly, and the nozzle feels the whole push. Pour fast, and the thick neck eats part of it.</p><p>That lost part is the internal resistance. A cell is an ideal source in series with a small resistor, like the equivalent circuits of chapter two. The voltage at the terminals is the open voltage, minus the current times that resistance.</p><p>A fresh AA alkaline cell lists 150 to 300 milliohms. Here, simulated, is a cell with 0.2 ohm. With no current, it gives 1.5 volts. Draw one ampere, and 1.3 remain.</p><p>To choose a battery, read three things. The voltage comes from the chemistry. The capacity says how long it lasts. The internal resistance says how hard it can push.</p><p>A lithium-ion cell adds a protection circuit. It cuts the current if a cell charges past about 4.3 volts, or is drained too far.</p><p>Now the trap. Cold honey is thicker. Cold raises the internal resistance, and so does age.</p><p>Battery University reports that a cell giving full capacity at 27 degrees Celsius gives about half at minus 18. Say a cold AA cell has 0.6 ohm. One ampere then leaves only 0.9 volts.</p><p>A meter takes almost no current, so it still reads the full voltage.</p><p>Take a phone cell resting at 3.85 volts, with 0.1 ohm warm and 0.4 ohm cold. Both are illustrative. A burst of 3 amperes pulls the warm cell down to 3.55 volts. The cold cell falls to 2.65, below the 3 volts where the phone gives up.</p><p>The phone shuts down with charge still inside. Warm the cell, and it works again.</p><p>So a full reading proves nothing. Judge a battery under load.</p><p>Back in the attic, perhaps the flashlight&#39;s batteries were never empty. Their neck was just too narrow.</p><p>A battery is a chemical lift with a resistance built in. The chemistry sets the volts, the size sets the hours, and the resistance sets how hard it can push.</p><p>Next, how to turn the mains into a steady voltage.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-11.2">
+    <article class="card ep" id="ep-11.2">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_11.2_From-the-mains-to-a-steady-voltage-and-an-old-brick_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 11.2</span><span>SOON</span></span>
-        <h3>From the mains to a steady voltage</h3>
+        <span class="cart"><span>PLATE 11.2</span><span>3:36</span></span>
+        <h3>From the mains to a steady voltage, and an old brick</h3>
+<p class="summary">A regulated supply chains a transformer, a diode bridge, a reservoir capacitor and a linear regulator. The regulator shaves the input down like a wood planer and burns the difference: from 12 to 5 V at half an amp, 3.5 W of heat. An unregulated 12 V brick reads 18.5 V with nothing plugged in: its label gives the voltage under load.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Up in the attic, in a box of cables, sits an old grey brick. Its label says 12 volts. Today we follow the chain from the wall socket to a steady voltage, and then we read that brick.</p><p>The chain has four blocks, and each one is built from earlier chapters.</p><p>First, the transformer, the coupled coils of the doorbell. It turns the 230 volts of the mains into a safe 12 volts, still alternating. That is 17 volts at the peak, back and forth fifty times a second.</p><p>Next, the bridge of four diodes, the one-way streets of the bike lamp. It flips the negative halves up. Now the voltage points one way only, but it still falls to zero a hundred times a second.</p><p>Then the reservoir capacitor. It fills at each peak and feeds the load in between. What is left is a ripple. A rule of thumb gives its size: the current, divided by twice the mains frequency times the capacitance. One amp and 4,700 microfarads on 50 hertz give about 2.1 volts. The simulation shows 1.5 volts, because the rule assumes the capacitor drains for the whole half cycle. Take it as an upper bound.</p><p>The last block removes the ripple. A linear regulator holds one set voltage, here 5 volts. Inside, there are three parts. A reference, a voltage that never moves. An amplifier with negative feedback, which compares a share of the output with that reference. And a transistor between the input and the output, which the amplifier opens just enough.</p><p>Picture a wood planer set to 5 volts. Whatever board comes in, high or bumpy, the blade shaves it down to the setting. The board that comes out is flat.</p><p>The shavings are heat. The transistor carries the whole load current, and it drops the whole difference. From 12 volts to 5 volts at half an amp, that is 7 volts times 0.5 amps: 3.5 watts, burned in the regulator. The load gets 2.5 watts. Less than half of the power does the job.</p><p>And a planer cannot add wood. The transistor and its amplifier need room above the output. The datasheet of a classic 7805 regulator gives a dropout of 2 volts at one amp, so its input must stay above 7 volts. Give the same chain a smaller transformer, and the valleys of the ripple fall below that line. The output follows them down, a gouge at every valley.</p><p>Now, back to the attic and the old brick. Open it, and you find only three blocks: a transformer, a bridge and a capacitor. There is no regulator. Our simulated brick, rated 12 volts at half an amp, reads 18.5 volts with nothing plugged in. Under its rated half amp, it reads 12. The windings of its transformer have resistance, so the voltage sags as the current grows. SparkFun measured the same on a real 6 volt adapter: about 10 volts with nothing connected.</p><p>So the label gives the voltage under load, not at rest. A regulated supply fits five chapters into one grey box: coils, diodes, capacitors, transistors, and the feedback of the op-amp. And a linear regulator can only take voltage away. Everything it takes becomes heat.</p><p>To sum up: transform, rectify, smooth, regulate. A bigger capacitor shrinks the ripple, and the regulator flattens what is left, paying in heat.</p><p>Next: a regulator that chops the voltage instead of burning it.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-11.3">
+    <article class="card ep" id="ep-11.3">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_11.3_Switching-regulators-and-protections_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 11.3</span><span>SOON</span></span>
-        <h3>The linear regulator</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-11.4">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 11.4</span><span>SOON</span></span>
-        <h3>The switching regulator</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-11.5">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 11.5</span><span>SOON</span></span>
-        <h3>Protections</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-11.6">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 11.6</span><span>SOON</span></span>
-        <h3>Whole circuit: an old wall adapter brick</h3>
+        <span class="cart"><span>PLATE 11.3</span><span>3:40</span></span>
+        <h3>Switching regulators and protections</h3>
+<p class="summary">A switching regulator chops its input with a transistor, and a coil and a capacitor keep the average: output equals duty cycle times input, so 5 V from 12 needs a duty near 42 percent. Typical efficiencies run from 85 to 95 percent. A boost converter adds voltage instead. The trap is noise at the switching frequency. Fuses and current limits protect the circuit.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Back in the attic, the old brick is still warm. A linear regulator turns 7 of every 12 volts into heat: 3.5 watts at half an amp. Can that difference be saved, instead of burned?</p><p>Picture a lamp behind a pane of tinted glass. The glass dims the light by absorbing it, and the glass gets hot. That is the linear regulator.</p><p>Now swap the glass for a shutter that flips open and shut, thousands of times a second. A shutter that is open or shut absorbs nothing. Behind it, a heavy glow plate keeps its heat between flashes and shines steadily. Its brightness is the share of time the shutter stays open. That share is the duty cycle. The picture breaks in one place: what the plate stores is energy, and the circuit trades volts for amps.</p><p>In the circuit, the shutter is a transistor, switching 200,000 times a second. The glow plate is a coil and a capacitor.</p><p>While the switch is closed, the current in the coil ramps up, and the coil stores energy in its magnetic field. When the switch opens, the coil refuses to stop. It pushes the current on through a diode: the kick of chapter 6, put to work. The capacitor smooths what is left.</p><p>In the simulation, the coil current is a sawtooth around half an amp, and the output sits at a steady 5 volts.</p><p>The law is short: output equals duty cycle times input. 5 volts from 12 needs a duty near 42 percent. A controller watches the output and trims the duty, like the amplifier of chapter 11.2. With real losses, the simulation needs 44 percent.</p><p>Counting only the resistance of the parts, 95 percent of the power reaches the load. Real converters also lose energy at every switching edge, and typical figures run from 85 to 95 percent. At 90 percent, our load wastes less than a third of a watt, instead of 3.5.</p><p>Rearrange the parts, and the coil can add voltage. In a boost converter, the switch closes to charge the coil, then the coil dumps into the output on top of the input. Output equals input divided by one minus the duty. 3 volts to 12 needs a duty of 75 percent. A camera flash goes further: a 1.5 volt cell charges its capacitor to over 300 volts.</p><p>To choose the parts, start with the frequency. A higher frequency allows a smaller coil and capacitor, but costs more at every edge. The ripple current shrinks as the coil grows. And the coil must not saturate at the peak current, as chapter 6 warned.</p><p>The trap is noise. The edges are sharp, so the output carries a ripple at the switching frequency, and the wiring radiates it. That is why a switching regulator is often followed by a small linear one, which chapter 12 will meet again.</p><p>Now, the protections. A fuse is a thin wire made to melt when the current is too high. Choose its current rating, its voltage rating, and fast or slow blow. A resettable fuse is a polymer loaded with carbon. When it heats, it swells, its resistance climbs, and the current falls. It recovers when it cools. A diode in series blocks a reversed battery, at the price of about 0.7 volts. And a current limit holds the current under a ceiling, the way feedback holds the voltage.</p><p>Back in the attic, the brick wastes the difference as heat. A switching regulator chops the input, and a coil and a capacitor keep the average.</p><p>Next: noise, and how to measure it against the signal.</p>          </div>
+        </details>
       </div>
       </div>
     </article>

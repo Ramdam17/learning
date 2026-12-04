@@ -24,7 +24,7 @@
     <div class="brand"><span class="tagpill">ELEC · 9</span><span class="caps">CHAPTER 9</span></div>
     <h1 class="h1-chapter">Transistors</h1>
     <div class="pills">
-<span class="pill soon">VIDEOS COMING SOON</span>    </div>
+<span class="pill y">3 VIDEOS · 11 MIN</span>    </div>
   </div>
   <div class="card soon banner">
     <span class="pill soon">JUPYTER BOOK</span>
@@ -53,75 +53,69 @@
     <a href="../chapter-14/">14 · Between two worlds</a>
     <a href="../chapter-15/">15 · Reading a schematic</a>
     <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
   </nav>
   <div class="list">
-    <article class="card ep soon" id="ep-9.1">
+    <article class="card ep" id="ep-9.1">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_9.1_The-transistor-and-its-two-families_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 9.1</span><span>SOON</span></span>
-        <h3>A valve controlled by a valve</h3>
+        <span class="cart"><span>PLATE 9.1</span><span>3:44</span></span>
+        <h3>The transistor and its two families</h3>
+<p class="summary">A transistor is a valve under command: a small signal on one leg sets a large current between the other two. A bipolar transistor takes a base current and passes beta times more; a MOSFET takes a gate voltage and almost no current. The traps: beta varies, between 100 and 300 on one datasheet, and an unconnected MOSFET gate floats, turning on at random.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In the toy workshop, a little car waits on the bench, its motor still. Its remote sends a signal far too weak to turn that motor. Today: the part that lets a small signal command a large current.</p><p>That part is the transistor. John Bardeen and Walter Brattain made the first one work in December 1947, at Bell Labs. A few weeks later, William Shockley drew the junction transistor, and the three shared the 1956 Nobel Prize in Physics. It has three legs: a small signal on one leg sets how much current flows between the other two.</p><p>Picture a shop&#39;s roller shutter, lifted by a thin cord. The pull on the cord is small; the doorway it opens is wide. And the crowd that walks through does not come from your hand: it comes from the street.</p><p>The first family is the bipolar transistor: a sandwich of N, P and N, as in chapter 8. The middle layer, the base, is very thin. Electrons pushed in from the emitter rush across it, and almost all of them reach the collector. A few stop in the base, and that small base current is the pull on the cord.</p><p>So the collector current is beta times the base current. In this illustrative transistor, beta is 150: a tenth of a milliamp in the base lets 15 milliamps through. On the screen, the two currents make a straight line.</p><p>The second family is the MOSFET, first made to work by Mohamed Atalla and Dawon Kahng in 1959. Its gate is a metal plate, separated from the silicon by a thin layer of insulating oxide. A voltage on the gate draws electrons under the oxide, and they open a channel. Here the cord becomes a lever you hold in place: a push, but almost no flow. Below about 2 volts, almost nothing passes; at 4 volts, about 100 milliamps. MOSFETs are the ones we pack by the billion: a phone chip from 2023, the A17 Pro, holds about 19 billion.</p><p>So is a transistor a switch, or an amplifier? Neither: it is a valve under command. Shut it, or open it wide, and it works as a switch: that is the next episode. Hold it half open, and a small wave on the cord becomes a large wave in the doorway: that is the amplifier.</p><p>To choose one, read the datasheet. The 2N3904, a small bipolar, stands 40 volts and carries 200 milliamps. The 2N7000, a small MOSFET, stands 60 volts and carries 200 milliamps, and its threshold lies anywhere between 0.8 and 3 volts. Check the voltage, the current, and what your signal can drive: a current, or a voltage.</p><p>Now the traps. First, beta is not a fixed number. The same datasheet promises between 100 and 300 at 10 milliamps, so parts from one bag can differ by three times. With 50 microamps in the base, they let through 5, 10 and 15 milliamps. A good circuit never relies on beta being exact. Second, a MOSFET gate left unconnected floats. Stray charge settles on it, and the transistor turns on, or half on, at random. A resistor from gate to ground holds the lever shut when nobody drives it.</p><p>Back in the toy workshop. A transistor is a valve: a small signal on one leg sets a large current between the other two. The bipolar takes a current, beta times smaller; the MOSFET takes a voltage, and almost no current. And its traps: beta varies, and a gate must never float.</p><p>Next: the transistor as a switch, to start the little car&#39;s motor.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-9.2">
+    <article class="card ep" id="ep-9.2">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_9.2_The-transistor-as-a-switch_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 9.2</span><span>SOON</span></span>
-        <h3>The bipolar transistor</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-9.3">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 9.3</span><span>SOON</span></span>
-        <h3>The MOSFET</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-9.4">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 9.4</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 9.2</span><span>3:51</span></span>
         <h3>The transistor as a switch</h3>
+<p class="summary">A chip pin gives a few milliamps while a toy car&#39;s motor wants 2.1 A to start, so the pin commands a transistor and the battery feeds the load. Off or fully on, a transistor wastes almost nothing; half open, it heats 37 times more. The trap: transistors break from what was forgotten around them. Without a flyback diode, the drain leaps to 268 V.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In the toy workshop, the little car now has a chip, and its motor waits on one pin. That pin can give a few milliamps. The motor wants two amps to start. Today, the transistor becomes the switch between them.</p><p>A typical chip, the ATmega328P, allows 40 milliamps per pin at most. A relay coil wants 71 milliamps. The car&#39;s motor, from rest, wants 2.1 amps. So the pin only commands a transistor; the battery feeds the load.</p><p>For the motor, a MOSFET: its gate wants a voltage, not a current. The pin reaches the gate through 100 ohms, which tames the rush of charge. And 10 kilohms to ground hold the gate shut while the chip starts up.</p><p>The 2N7000 carries only 200 milliamps, and its gate may need 3 volts just to begin. Our chip runs on the car&#39;s two cells, so its pin gives 3 volts. A logic-level part, like the AO3400A, is fully on with 2.5 volts: under 48 milliohms.</p><p>The pin goes high. At rest, the motor is just its winding, about one and a half ohms: 2 amps rush in. Spinning, it makes its own opposing voltage, and the current settles at 0.6 amps.</p><p>The heat in the transistor is the voltage across it times the current through it: the area of a rectangle. Off, 3 volts sit across it, but no current flows. A tall thin line, no area. Fully on, 0.6 amps flow, but only 21 millivolts remain. A flat line, 12 milliwatts. Half open, 1.5 volts and 0.3 amps. A fat square: nearly half a watt, 37 times more. Sweep the gate slowly: the heat rises in a hump, near zero at both ends. So a switch lives at the two ends, and crosses the middle fast. Logic, switching power supplies and pulse-width control rest on this idea.</p><p>The relay is the electromagnet of chapter 6: its coil pulls a big contact shut. A bipolar 2N3904 will do; its base wants a current, set by a resistor. A common rule gives the base a tenth of the load current. Why a tenth? The datasheet promises at most 0.3 volts across the transistor at 50 milliamps, when the base gets 5. Through 330 ohms, the pin gives 6.5 milliamps, well within limits. The transistor keeps only 0.16 volts.</p><p>The motor and the relay are coils, and a coil holds on to its current. Switch the motor off with nothing across it, and the drain leaps to 268 volts in the simulation, far past the 30 the AO3400A stands. A flyback diode across the motor, as in chapter 6, lets the current circle and fade. The drain stays near 4 volts.</p><p>The trap: a transistor rarely breaks on its own. It breaks because of what was forgotten around it. No diode, and the kick punches through it. No base resistor, and the base pulls more than the pin can give. No pull-down, and the motor twitches while the chip starts.</p><p>Here is the whole driver of the little car. Two cells feed the motor and its diode; below, the MOSFET. On the gate, the pin through 100 ohms, and 10 kilohms to ground. The relay version swaps in the coil, its own diode, the 2N3904 and 330 ohms. The pin goes high, and the little car&#39;s motor finally turns.</p><p>A pin commands; the battery feeds. Off or fully on, a transistor wastes almost nothing. Half open, it heats. And every switch needs its company: an input resistor, a pull-down, a diode.</p><p>Next: the transistor held half open on purpose, as an amplifier.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-9.5">
+    <article class="card ep" id="ep-9.3">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_9.3_The-transistor-as-an-amplifier_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 9.5</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 9.3</span><span>3:45</span></span>
         <h3>The transistor as an amplifier</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-9.6">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 9.6</span><span>SOON</span></span>
-        <h3>Driving a load</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-9.7">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 9.7</span><span>SOON</span></span>
-        <h3>Whole circuit: two blinking LEDs</h3>
+<p class="summary">Held at mid-slope, a transistor turns a small wave into a big, inverted one. Biased by one big resistor, the collector depends on the luck of beta: 5.1 V with beta 100, 0.2 V with beta 300. An emitter resistor fixes the gain near minus RC over RE, whatever beta: negative feedback trading gain for precision. Pushed too hard, the wave is clipped.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In the toy workshop, a walkie-talkie lies open on the bench. Its microphone gives a tiny wave, far too weak for the speaker. Today, the transistor as an amplifier. As a switch, the transistor lived at the two ends: fully off, or fully on. An amplifier lives in the middle, held half open on purpose. Here is a simulated stage: the collector voltage against the base voltage. Below about 0.6 volts on the base, nothing flows, and the collector sits at the 9 volt supply. Then comes a steep slope, and at the bottom a floor, where the transistor is fully on. We place the base at mid-slope, about 1.5 volts. Now a small wave on the base moves the point along the slope. The collector answers with a wave four and a half times bigger, and upside down. Base up, more current, more drop across the collector resistor: collector down. But how do we hold the base at mid-slope? The simplest way is one big resistor, a million ohms, from the supply into the base. It sets the base current, and the collector current is beta times that. The 2N3904 datasheet gives beta anywhere from 100 to 300, for parts of the very same type. With a beta of 100, the simulated collector sits at 5.1 volts, right at mid-slope. With a beta of 300, it falls to 0.2 volts, pinned to the floor. Same circuit, same values: only the luck of the draw changed. The cure is a resistor under the emitter, 1 kilohm. A divider of 47 and 10 kilohms, as in chapter 4, holds the base near 1.5 volts. The emitter follows the base, about 0.65 volts lower. That voltage across 1 kilohm sets the current, about 0.85 milliamps, whatever beta. Simulated, the collector sits at 5.05 volts with one transistor, and 4.82 with the other. Now picture a drawing arm, pinned at one point. Its short end follows the wave on the emitter, and its long end draws the wave on the collector. Short arm, the emitter resistor; long arm, the collector resistor; the two ends swing in opposite directions. So the gain is about minus R C over R E: minus 4.7 here. Beta has left the rule: it sets how hard the base pulls, not the length of the arms. On a simulated screen, a wave of 0.2 volts peak goes in. Out comes 0.86 volts peak, upside down: a gain of minus 4.3, close to the rule. With beta 100 or beta 300, the two outputs lie on top of each other. Now push too hard: 1.2 volts peak in. The rule asks for 5.2 volts peak out. But the collector cannot rise above the 9 volt supply, nor sink through the floor. So the simulated wave is flattened: its tops and its bottoms are cut off. Without the emitter resistor, the simulated gain was about 140. With it, only 4.3. We gave away most of the gain, and bought precision: it now hangs on two resistors, not on the luck of beta. Here is how: when the current grows, the emitter rises, and the base pushes less. The output pushes back on its own cause. That is negative feedback, and chapter 10 turns it into a method. Back in the toy workshop, the walkie-talkie&#39;s little wave has grown up. Held at mid-slope, a transistor turns a small wave into a big, inverted one. An emitter resistor fixes the gain near minus R C over R E, whatever beta. Next: the operational amplifier, a huge gain tamed by feedback.</p>          </div>
+        </details>
       </div>
       </div>
     </article>

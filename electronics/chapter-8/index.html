@@ -24,7 +24,7 @@
     <div class="brand"><span class="tagpill">ELEC · 8</span><span class="caps">CHAPTER 8</span></div>
     <h1 class="h1-chapter">Diodes</h1>
     <div class="pills">
-<span class="pill soon">VIDEOS COMING SOON</span>    </div>
+<span class="pill y">4 VIDEOS · 15 MIN</span>    </div>
   </div>
   <div class="card soon banner">
     <span class="pill soon">JUPYTER BOOK</span>
@@ -53,75 +53,89 @@
     <a href="../chapter-14/">14 · Between two worlds</a>
     <a href="../chapter-15/">15 · Reading a schematic</a>
     <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
   </nav>
   <div class="list">
-    <article class="card ep soon" id="ep-8.1">
+    <article class="card ep" id="ep-8.1">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_8.1_Semiconductors-and-the-diode_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 8.1</span><span>SOON</span></span>
-        <h3>Semiconductors and doping</h3>
+        <span class="cart"><span>PLATE 8.1</span><span>3:44</span></span>
+        <h3>Semiconductors and the diode</h3>
+<p class="summary">A diode lets current through one way only. Doping silicon with phosphorus or boron gives free electrons or holes, and a P-N junction makes a step that one polarity lowers. Shockley&#39;s 1949 law gives ten times the current every 60 mV. The trap: the 0.7 V drop is a model, falling about 2 mV per degree, so never hold a diode at a fixed voltage.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In the bike workshop, a small generator spins inside the front hub, and it lights the lamp. Between them sits a part that lets current go one way only. Today, the first semiconductor: the diode.</p><p>What does a diode do? It lets current through in one direction only. Its symbol is an arrow running into a bar: current follows the arrow. On the real part, a painted band marks the bar. Turn the battery around, and the lamp goes dark.</p><p>Now the phenomenon, inside the silicon. In pure silicon, each atom holds its four neighbours with four bonds, and every electron is busy. Heat frees a few, about one for every five trillion atoms, so pure silicon barely conducts. Now slip in phosphorus, about one atom for every five million. Phosphorus brings five electrons: four fit the bonds, and the fifth is free to roam. That is N-type silicon, and the number of free carriers jumps about a million times. Boron brings only three, so one bond misses an electron: a hole. A neighbour&#39;s electron hops into the hole, and the hole moves the other way, like a bubble in water. That is P-type silicon, where the carriers are holes. Now put P and N side by side. Near the border, free electrons cross and fill holes, so a thin strip runs empty of carriers. On the potential hill, that strip is a step the carriers must climb. Put plus on the P side, and the step shrinks: carriers spill over, and current flows. Put plus on the N side, and the step grows: almost nothing passes. One junction, one direction.</p><p>Then the law. Shockley wrote it down in 1949: the current grows exponentially with the voltage. Picture a high jump. The carriers are a crowd of jumpers: many jump low, few jump high. The step is the bar: lower it by about 60 millivolts, and ten times as many clear it. On a log scale of current, the diode is a straight staircase: ten times the current every 60 millivolts, at room temperature. On an ordinary scale, the voltage shoots up, then almost stops. From a tenth of a milliamp to a hundred milliamps, a thousand times more current, the voltage moves by only 0.18 volts. So we often treat a silicon diode as a valve that opens near 0.6 or 0.7 volts.</p><p>How do you choose one? Ask four questions: what reverse voltage, what current, how much drop, and how fast? The 1N4007 blocks 1000 volts and carries one amp, for power supplies. The little 1N4148 handles small signals, and switches off in about 4 nanoseconds, under its datasheet&#39;s test. A Schottky like the 1N5817 drops only about 0.45 volts at one amp, but it blocks only 20 volts.</p><p>And the trap. The 0.7 volts is a model, not a constant: it depends on the current, and it falls by about 2 millivolts per degree. Fifty degrees warmer, the same current flows at about 0.1 volts less. So never hold a diode at a fixed voltage: warmth lets more current through, and more current makes more warmth. Give it something that sets its current, like the resistor in front of the LED in chapter four.</p><p>Back in the bike workshop. Doping gives free electrons or holes, and a P-N junction makes a step that one polarity lowers. Ten times the current every 60 millivolts, so the voltage barely moves, and the 0.7 volts is a model. Next: when an electron falls into a hole, it can give off light, and that is the LED.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-8.2">
+    <article class="card ep" id="ep-8.2">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 8.2</span><span>SOON</span></span>
-        <h3>The diode</h3>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_8.2_The-LED_KAWAII.mp4"></video>
+</figure>
+
       </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-8.3">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 8.3</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 8.2</span><span>3:58</span></span>
         <h3>The LED</h3>
+<p class="summary">An LED is a diode where an electron falls into a hole and gives off a photon. The height of the fall sets the colour and the forward voltage: about 2 V for red, 3.3 V for blue. Because the voltage barely moves, a resistor must set the current. The trap: two LEDs sharing one resistor split it unevenly, about 16 mA and 4 mA.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In the bike workshop, the front lamp has no filament any more.</p><p>It is an LED, fed by the dynamo in the hub.</p><p>Last time, a junction let current through one way; today, it gives off light.</p><p>An LED is a diode that glows when current flows forward.</p><p>Its symbol is the diode, with two small arrows of light leaving it.</p><p>The longer leg is plus, and a flat edge on the rim marks minus.</p><p>Turned around, it stays dark, like any diode.</p><p>Why light?</p><p>Zoom into the junction.</p><p>An electron from the N side crosses over and meets a hole on the P side.</p><p>It falls into the hole, and the energy of that fall leaves as a tiny packet of light, a photon.</p><p>How far it falls depends on the crystal, not on the current.</p><p>In silicon, the fall almost always ends as heat, so silicon diodes stay dark.</p><p>LEDs use other crystals, built from gallium and its neighbours, where the fall gives light.</p><p>In 1962, Nick Holonyak, at General Electric, made one glow a visible red.</p><p>The height of the fall sets the colour.</p><p>The energy, in electronvolts, is about 1240 divided by the wavelength in nanometres.</p><p>Red light, near 630 nanometres, is about 2 electronvolts.</p><p>Blue, near 470, is about 2.6.</p><p>A bigger fall needs a bigger push, so the forward voltage climbs with the colour.</p><p>At 20 milliamps, a red LED needs about 2 volts, and a blue one about 3.3.</p><p>Bright blue LEDs arrived in the early 1990s, and earned Akasaki, Amano and Nakamura the 2014 Nobel Prize in Physics.</p><p>A white LED is a blue one under a yellow coating: blue and yellow together look white.</p><p>Now, look how flat these curves are: the current changes a lot, and the voltage barely moves.</p><p>Take two blue LEDs from the same bag.</p><p>One needs 3.3 volts at 20 milliamps, the other 3.1, an ordinary spread.</p><p>On a fixed 3.3 volts, the first takes 20 milliamps, and the second takes 37, beyond its limit.</p><p>A fifth of a volt changes everything, so an LED is never driven by a voltage.</p><p>Now put a 100 ohm resistor in front of each, from 5 volts.</p><p>They take 17 and 19 milliamps: almost the same.</p><p>The resistor sets the current, and the LED takes whatever voltage it needs.</p><p>Chapter 4 found this rule for the flashlight; now we know where the curve comes from.</p><p>How do you choose one?</p><p>First the colour, which fixes the forward voltage.</p><p>Then the current: tested at 20 milliamps, with a limit near 30.</p><p>And the reverse voltage: often only 5 volts, so turned around, it is a fragile diode.</p><p>Then the resistor: 5 volts minus 3.3, divided by 20 milliamps, gives 85 ohms, rounded up to 100.</p><p>The trap: two LEDs in parallel, sharing one resistor.</p><p>Their curves are never quite the same, so the lower one takes most of the current: about 16 milliamps, and the other barely 4.</p><p>It glows brighter, warms up, needs even less voltage, and takes even more.</p><p>Give each LED its own resistor.</p><p>Back in the bike workshop.</p><p>An LED is a diode where an electron falls into a hole and gives off light.</p><p>The height of the fall sets the colour, and the voltage.</p><p>The voltage barely moves, so a resistor sets the current.</p><p>Chapter 18 runs the same junction backwards: light in, current out.</p><p>Next: a diode used backwards on purpose, the Zener, and the diodes that protect a circuit.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-8.4">
+    <article class="card ep" id="ep-8.3">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_8.3_Zener-and-protection-diodes_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 8.4</span><span>SOON</span></span>
-        <h3>The Zener diode</h3>
+        <span class="cart"><span>PLATE 8.3</span><span>3:54</span></span>
+        <h3>Zener and protection diodes</h3>
+<p class="summary">A Zener diode is a relief valve for voltage: reversed, it breaks down without damage and holds its voltage. Fed from 12 V through 330 Ω, a 5.1 V 1N4733A keeps the output near 4.9 V, but only while current remains to spare. Protection diodes guard against reversed batteries and static. The trap: size them for the day of the fault.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In the bike workshop, the headlamp is fed by a dynamo, and a dynamo does not care what it feeds.</p><p>Pedal harder, and its voltage climbs.</p><p>Today: a diode built to break down on purpose, and its cousins that guard a circuit against accidents.</p><p>Here is its component card. What it does: it holds a voltage.</p><p>Picture the relief valve on the workshop&#39;s air compressor.</p><p>A spring keeps it shut. The pressure climbs, and nothing happens, until the set point.</p><p>Then the valve opens wide, and the pressure stays at the set point.</p><p>The Zener diode is that valve, for voltage.</p><p>The phenomenon: a breakdown that does not destroy the crystal.</p><p>Zoom into the junction. Both sides are heavily doped, so the empty zone between them is very thin.</p><p>Reverse the diode, and the field across that zone grows. Strong enough, it pulls electrons straight out of their bonds. Clarence Zener described this kind of breakdown in insulators, in 1934.</p><p>In a wider zone, the field speeds up the few carriers already there, each one knocks more free, and an avalanche follows.</p><p>Low voltage parts break down mostly by tunnelling, high voltage parts by avalanche, and near five to six volts, by a mix of both.</p><p>The law. A Zener needs a resistor to set its current.</p><p>Take twelve volts, a 330 ohm resistor, and a 5.1 volt Zener, the 1N4733A.</p><p>With no load, the resistor passes about 22 milliamps, all of it through the diode, and the output sits near 4.9 volts. The 5.1 is what the part reads at its test current, 49 milliamps.</p><p>Add a one kilohm load. It takes about 5 milliamps, the Zener takes 5 less, and the output barely moves.</p><p>The resistor fixes the total current. The Zener shares it out.</p><p>But it holds only while there is current to spare. A 220 ohm load leaves the Zener 2 milliamps, and the output sags to 4.6 volts. At 100 ohms, the valve closes, and the output falls to 2.8.</p><p>How to choose. First the voltage, with its tolerance: the 1N4733A is 5.1 volts, plus or minus 5 percent.</p><p>Then the power. Here, about 0.1 watt with no load, and 0.15 watt if the input rises to 15 volts. The part is rated for 1 watt.</p><p>Then the temperature. Tunnelling lowers the voltage as the part warms, avalanche raises it, and near five to six volts the two cancel.</p><p>And the current. The data sheet gives 7 ohms at 49 milliamps, but allows 550 ohms at one milliamp. The knee is soft, so leave current to spare.</p><p>Now the cousins. A protection diode sits idle for years, with one job, on one bad day.</p><p>A battery put in backwards. Simulated, nine volts the wrong way puts minus nine on the load. A diode in series blocks it. The price: a diode drop, all the time, 0.7 volt here.</p><p>A spark of static: chips carry clamp diodes on their pins. Feed twelve volts into a 3.3 volt pin through ten kilohms, and the clamp carries 0.8 milliamp. Through 470 ohms, 17.</p><p>And the trap. A protection diode is sized for the day of the fault. So at every connector, ask: what if it is plugged in backwards?</p><p>Back in the bike workshop. A Zener, behind a resistor, holds a voltage while there is current to spare. Protection diodes wait for the bad day: size them for it.</p><p>Next: rectification, and a bicycle dynamo.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-8.5">
+    <article class="card ep" id="ep-8.4">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_8.4_Rectification-and-a-bicycle-dynamo_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 8.5</span><span>SOON</span></span>
-        <h3>Rectification</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-8.6">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 8.6</span><span>SOON</span></span>
-        <h3>Protection diodes</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-8.7">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 8.7</span><span>SOON</span></span>
-        <h3>Whole circuit: a bicycle dynamo light</h3>
+        <span class="cart"><span>PLATE 8.4</span><span>3:54</span></span>
+        <h3>Rectification, and a bicycle dynamo</h3>
+<p class="summary">One diode keeps half of an alternating wave; a bridge of four folds the other half up, at the price of two diode drops, so the peak falls from 8.5 to 6.7 V. A 2200 µF capacitor fills the valleys. In a bicycle dynamo light, a Zener caps the output at 7.5 V, and a 1 F standlight capacitor stores 12.5 J.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In the bike workshop, the front wheel turns, and the dynamo in its hub lights the lamp.</p><p>But a dynamo gives alternating current, and an LED only lets current through one way.</p><p>Today, every half of the wave learns to push the same way.</p><p>Start with one diode between the source and the lamp.</p><p>The source is an illustrative 6 volts, about 8.5 at its peaks, into a 12 ohm lamp.</p><p>On each positive half, the diode conducts, and the lamp gets the wave, minus one diode drop: 7.6 volts at the peak.</p><p>On each negative half, the diode blocks, and the lamp gets nothing.</p><p>This is half-wave rectification: half the wave is thrown away.</p><p>To keep both halves, set four diodes in a diamond: a bridge.</p><p>Think of four one-way streets around the lamp.</p><p>When the top wire is positive, the current takes one street to the lamp, crosses it, and comes back by the opposite street.</p><p>When the bottom wire is positive, it takes the other two streets, and still crosses the lamp the same way.</p><p>On the screen, the negative half is folded up.</p><p>Karol Pollak patented this bridge in Britain in 1895, and Leo Graetz published it in 1897; it often carries his name.</p><p>There is a price: on every path, the current crosses two diodes, so it pays two drops.</p><p>The peak falls from 8.5 to 6.7 volts: 1.8 volts lost.</p><p>Look closely: it never goes below zero, but it still falls to zero.</p><p>A bridge does not make direct current; it makes a voltage that no longer changes sign.</p><p>The capacitor of chapter 5 does the rest.</p><p>It fills up at each peak, and feeds the lamp in the valleys.</p><p>With 2200 microfarads, the voltage only wobbles by 1.6 volts, around 5.9.</p><p>Now, let&#39;s read the whole bike light.</p><p>In the hub, magnets turn past a fixed coil: the induction of chapter 6.</p><p>A hub dynamo is rated 6 volts and 3 watts, so about half an amp.</p><p>Then come the bridge, the capacitor, and the LED lamp.</p><p>First, a Zener diode across the output.</p><p>A hub dynamo pushes about the same current at any speed, so its voltage can climb.</p><p>In this illustrative model, at twice the speed with the lamp off, it passes 30 volts within a second.</p><p>A Zener conducts backwards above a set voltage, here 7.5, and holds the output there.</p><p>Second, the standlight.</p><p>At a red light, the wheel stops, and so does the dynamo.</p><p>A large capacitor, charged while you ride, takes over.</p><p>Take 1 farad at 5 volts: its energy is one half C V squared, 12.5 joules.</p><p>Through a small LED and a 100 ohm resistor, the current starts at 20 milliamps, and falls to a tenth after about four and a half minutes.</p><p>Real lamps advertise about four minutes: long enough for a red light.</p><p>How do you choose the bridge diodes?</p><p>They must carry the current, and stand the full voltage backwards.</p><p>On 6 volts, two silicon drops are a big share.</p><p>Schottky diodes, from episode 8.1, lose less: here 0.8 volts instead of 1.8.</p><p>Back in the bike workshop.</p><p>One diode keeps half the wave.</p><p>A bridge of four folds the other half up, at the price of two diode drops.</p><p>The capacitor fills the valleys, and the Zener caps the top.</p><p>And at a red light, one half C V squared keeps you seen.</p><p>That closes chapter 8.</p><p>Next, chapter 9: the transistor and its two families.</p>          </div>
+        </details>
       </div>
       </div>
     </article>

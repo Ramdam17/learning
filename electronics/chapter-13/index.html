@@ -24,7 +24,7 @@
     <div class="brand"><span class="tagpill">ELEC · 13</span><span class="caps">CHAPTER 13</span></div>
     <h1 class="h1-chapter">Logic</h1>
     <div class="pills">
-<span class="pill soon">VIDEOS COMING SOON</span>    </div>
+<span class="pill y">4 VIDEOS · 15 MIN</span>    </div>
   </div>
   <div class="card soon banner">
     <span class="pill soon">JUPYTER BOOK</span>
@@ -53,85 +53,89 @@
     <a href="../chapter-14/">14 · Between two worlds</a>
     <a href="../chapter-15/">15 · Reading a schematic</a>
     <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
   </nav>
   <div class="list">
-    <article class="card ep soon" id="ep-13.1">
+    <article class="card ep" id="ep-13.1">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_13.1_Two-states-why-binary_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 13.1</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 13.1</span><span>3:25</span></span>
         <h3>Two states: why binary</h3>
+<p class="summary">Circuits count in binary because a transistor switch has two flat stretches joined by a steep cliff: low means zero, high means one, with a forbidden band between. Noise smaller than the margin never changes a digit, because every gate decides again. Ten levels in five volts would sit about half a volt apart. Leibniz explained binary arithmetic in the Paris Academy&#39;s volume for 1703.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Welcome to the watchmaker&#39;s bench. The little quartz watch on the mat counts its seconds with a chip, and inside that chip, every wire carries one of only two values. Why two? Why not ten, like our fingers?</p><p>Start with the transistor switch from chapter nine. Put a voltage on its input and watch its output. Below about two point one volts, the transistor is off, and the output sits at the full five volts. Above about two point six volts, it is fully on, and the output drops to three hundredths of a volt. In between, there is a short, steep cliff.</p><p>The curve has two flat, comfortable stretches. We make a deal. A low voltage means zero. A high voltage means one. The narrow band in the middle is forbidden: a healthy circuit only crosses it in passing. Its edges sit where the curve gets steeper than one volt out for one volt in. Past that point, the gate magnifies wobbles instead of shrinking them.</p><p>Now add noise. A zero that should arrive at three hundredths of a volt arrives at nearly nine tenths of a volt. The gate does not care. Below two point one volts it still reads zero, and its output is a clean five volts. The room between what one gate sends and what the next gate needs is called the noise margin. Here it is about two point one volts on the low side, and two point four on the high side.</p><p>Picture a chain of beacon towers on hills, passing a message. In the first chain, each keeper copies the brightness of the fire they see. A little haze, a gust, and after a few hills a dim fire looks like a bright one. In the second chain, each keeper only asks one question: is that fire lit? Then they light their own fire, at full strength.</p><p>Here is the same race, simulated. The number thirteen, written one, one, zero, one, travels through four stages. Each stage adds its own random noise, with a spread of three tenths of a volt. In the copying chain, the noise piles up. After four stages its spread has doubled, and the worst spike is almost two volts off. In the chain of gates, every stage decides again, and the output stays clean, within seven thousandths of a volt.</p><p>Why not ten levels, one per digit? Squeeze ten levels into five volts, and they sit about half a volt apart. Each level would keep barely a quarter of a volt of room on either side, and this noise would turn sevens into eights. Two levels leave two volts of room.</p><p>Counting with two digits is not new. In the volume of the Paris Academy of Sciences for the year seventeen oh three, Gottfried Leibniz explained binary arithmetic. Each place is worth twice the one to its right: one, two, four, eight. His own example: one, one, zero, one is eight plus four plus one. Thirteen.</p><p>So here is the secret. Digital is not a different kind of electricity. It is analog, plus a decision, made again at every gate. Each gate throws away the small errors before they can grow. That robustness is why circuits count in binary.</p><p>Back at the watchmaker&#39;s. Two states: low for zero, high for one, with a forbidden zone between them. Noise smaller than the margin never changes a digit, because every gate decides again. Next time, we combine these decisions into gates, and give them an algebra.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-13.2">
+    <article class="card ep" id="ep-13.2">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_13.2_Gates-and-Boolean-algebra_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 13.2</span><span>SOON</span></span>
-        <h3>Logic gates</h3>
+        <span class="cart"><span>PLATE 13.2</span><span>3:53</span></span>
+        <h3>Gates and Boolean algebra</h3>
+<p class="summary">A gate turns input bits into one output bit, and its truth table lists every case: AND, OR, NOT, NAND and XOR. CMOS stacks complementary MOSFETs so one is always off; in simulation, supply current peaks at 4.4 mA at half the supply and is practically zero at rest. NAND alone builds every other gate, and five NANDs make a half adder.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Back at the watchmaker&#39;s bench. The quartz watch on the mat has a chip that turns ones and zeros into new ones and zeros. Each tiny decision maker inside is called a gate. Today: five gates, their algebra, and the transistors that build them.</p><p>The algebra came first. In 1847, and again in 1854, George Boole wrote logic as arithmetic with two values, true and false. In his master&#39;s thesis, signed in 1937, Claude Shannon showed that relay circuits obey the same rules. Picture a door with two locks: it opens only if both are open. Switches in series. Now a room with two doors: you get in if either one is open. Switches in parallel.</p><p>Here are the first two gates. AND gives one only when both inputs are one. OR gives one when at least one input is one. NOT has a single input, and flips it. A truth table lists every combination of inputs, and the output for each. Four rows, and that is the whole gate. NAND is AND followed by NOT: its output is zero only when both inputs are one. XOR, exclusive or, gives one when the inputs differ, and zero when they match.</p><p>How do transistors make a gate? The cleanest way is CMOS. Stack two complementary MOSFETs between the five volt supply and ground. The bottom one, an N type, conducts when the input is high. The top one, a P type, conducts when the input is low. Input low: the top one ties the output to five volts. Input high: the bottom one pulls it to zero. Either way, one of the two is off, so no current flows from the supply to ground.</p><p>In the simulation, the supply current is practically zero at both ends: five picoamps, the simulator&#39;s own tiny leak. Current flows only between 2.1 and 2.9 volts, while both transistors are partly on. It peaks at 4.4 milliamps, at exactly half the supply. Frank Wanlass and Chih-Tang Sah presented this pairing in February 1963, under the title nanowatt logic. A real 74HC00 chip holds four NAND gates, and its datasheet lists two microamps at rest.</p><p>A NAND gate takes four transistors. Two N types in series at the bottom: the output falls to zero only if both inputs are high. Two P types in parallel at the top: either low input lifts the output to five volts. Series and parallel again, just as Shannon said. The simulation gives the four rows: five, five, five, and zero volts.</p><p>Here is the surprise. NAND alone can build every other gate. Tie its two inputs together, and it becomes NOT. Put that NOT after a NAND, and you get AND. Put NOTs on its inputs, and you get OR. Four NANDs make an XOR. Charles Sanders Peirce noticed this around 1880, but never published it.</p><p>And arithmetic? Add two bits. Zero plus zero is zero, and one plus zero is one. One plus one is two, which binary writes as one zero: a sum of zero, and a carry of one. Read the columns: the sum is XOR, the carry is AND. That is a half adder. Built from NANDs only, it takes five of them, and the simulation gets all four rows right. Chain such stages, each taking in a carry, and you add numbers of any length. Arithmetic is just wiring.</p><p>Back at the watchmaker&#39;s. A gate turns input bits into one output bit, and its truth table says it all. CMOS builds each gate from complementary pairs that draw almost nothing at rest. And NAND, copied over and over, builds all of logic, arithmetic included.</p><p>Next time: gates that remember, and the clock that tells them when.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-13.3">
+    <article class="card ep" id="ep-13.3">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_13.3_Memory-and-the-clock-and-a-quartz-watch_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 13.3</span><span>SOON</span></span>
-        <h3>Boolean algebra</h3>
+        <span class="cart"><span>PLATE 13.3</span><span>3:31</span></span>
+        <h3>Memory and the clock, and a quartz watch</h3>
+<p class="summary">Two NAND gates feeding each other form a latch that holds one bit, and a clocked flip-flop changes only on the clock edge. A transistor multivibrator beats, but its period follows its parts. A quartz crystal rings at 32,768 Hz, two to the fifteenth, so fifteen flip-flops halve it down to one pulse per second for the watch&#39;s stepper motor.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Back at the watchmaker&#39;s bench. A gate forgets everything the moment its inputs change, yet the watch on the mat remembers the time and ticks it out. Today: a circuit that remembers, a circuit that beats, and then the whole watch.</p><p>Memory first. Take two NAND gates, and feed each output into an input of the other. Pull the set input low, and the output goes high. Let go, and nothing changes: the loop holds itself. Pull the reset input low, and the loop flips and holds again. This is a latch, one bit that stays. In the simulation, a set pulse and a reset pulse flip it, and between them the output does not move. Eccles and Jordan filed the idea in 1918, with vacuum tubes. It is the positive feedback of chapter ten, pushed all the way: a circuit that feeds itself keeps what it was told.</p><p>Add a clock, and you get a flip-flop. It looks at its input only at the instant the clock rises, and ignores it the rest of the time. So everything changes together, on the edge. Feed its inverted output back to its own input, and it flips on every edge: its output beats at half the clock&#39;s rate.</p><p>Where does the clock come from? Two transistors, each controlling the other through a capacitor. While one conducts, its capacitor charges; then the other takes over, and they swap forever. This is a multivibrator, described by Abraham and Bloch in 1919. The simulation gives a period of 0.68 seconds, close to the formula&#39;s 0.65: two LEDs on it would blink. But its beat follows its parts. Capacitors one percent too large make every second one percent too long, and that is seven hours in a month.</p><p>Quartz does better. Squeeze quartz and it makes a voltage; apply a voltage and it bends. The Curie brothers demonstrated it in 1880. Cut as a tiny tuning fork, a crystal rings at one frequency only: in a watch, 32,768 hertz. In the simulation, with illustrative values, the resonance is less than one hertz wide. A typical quartz watch gains or loses about fifteen seconds in thirty days.</p><p>Now the watch. First block: the crystal, and an amplifier that feeds its ringing back to itself, a loop that keeps ringing at 32,768 hertz. Why that number? It is two to the fifteenth. Second block: fifteen flip-flops in a row, each halving the rate. That is fifteen octaves down, and out comes one pulse per second. Third block: a driver sends that pulse to a tiny stepper motor, invented by Marius Lavet in 1936, which advances one step each second. Fourth block: a gear train counts sixty seconds to the minute and sixty minutes to the hour. A digital watch counts instead with counters that reset at sixty. The Seiko Quartz Astron, the first quartz wristwatch, went on sale on the twenty-fifth of December, 1969, accurate to five seconds a month.</p><p>Back at the watchmaker&#39;s. A loop of gates that feeds itself keeps a bit. A flip-flop changes only on the clock edge, so everything agrees on when. And a crystal, halved fifteen times, gives the second. Even in a lab, ten milliseconds between two clocks put a ten hertz rhythm thirty-six degrees out of phase.</p><p>Next time: logic levels, and what a one really is.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-13.4">
+    <article class="card ep" id="ep-13.4">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_13.4_Logic-levels_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 13.4</span><span>SOON</span></span>
-        <h3>The adder</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-13.5">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 13.5</span><span>SOON</span></span>
-        <h3>Memory: the flip-flop</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-13.6">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 13.6</span><span>SOON</span></span>
-        <h3>The clock and counters</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-13.7">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 13.7</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 13.4</span><span>3:51</span></span>
         <h3>Logic levels</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-13.8">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 13.8</span><span>SOON</span></span>
-        <h3>Whole circuit: a quartz watch</h3>
+<p class="summary">A one is a range: the sender&#39;s promised level must clear the receiver&#39;s threshold. A TTL output guarantees only 2.4 V while a 74HC input wants 3.15 V, so nothing is guaranteed, hence the 74HCT. A floating input acts as an antenna, cured by a 10 kΩ pull-up, and a 5 V output into a 3.3 V chip needs a divider or a 74LVC.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Back at the watchmaker&#39;s. A chip in the watch calls a wire one when it is high. But how high is high? Today: what a one really is, a wire connected to nothing, and what happens when five volts meets three point three.</p><p>Think of the sign at a fairground ride: you must be this tall. The chip that sends makes a promise, and the chip that receives sets a line. Take a classic TTL gate. Its output promises to stay below four tenths of a volt for a zero, and above two point four for a one. Its input reads anything under eight tenths as a zero, and anything over two volts as a one. The gaps are the noise margins from the start of this chapter, now with datasheet numbers: four tenths of a volt on each side, at the worst case.</p><p>A 74HC chip, a CMOS family, draws the lines elsewhere. At four and a half volts its input needs more than three point one five volts for a one, and less than one point three five for a zero. Lightly loaded, its output reaches four point four volts, or falls to a tenth. The margins are one point two five volts on both sides.</p><p>Now connect them. A TTL output guarantees only two point four volts, and the 74HC wants three point one five. The margin is minus three quarters of a volt: nothing is guaranteed. That is why the 74HCT exists. Its input line sits at two volts, TTL&#39;s own, and the margin is four tenths again.</p><p>Next, a push button between an input and ground. Pressed, the input is zero. Released, it is connected to nothing, and nothing is not zero volts. A wire is an antenna. In this simulation, with illustrative values, one tenth of a picofarad to a mains cable drags the input from below zero to above five volts, and the output flips around a hundred times a second. Texas Instruments adds that an input left in the middle lets both transistors conduct, so the chip draws extra current.</p><p>The cure is a pull-up resistor, ten kilohms from the input to the supply. Released, it holds the input high. Pressed, the button grounds it, and the resistor carries half a milliamp. The input itself takes almost nothing: a microamp of leakage, at most, drops ten millivolts. And the same mains pickup now moves it by two tenths of a millivolt.</p><p>A pull-up has a second talent. Let several chips share one wire, each able only to pull it low. The resistor does the high, so nobody fights. That is how an I2C bus works.</p><p>Last, five volts meets three point three. A five volt output into a chip supplied with three point three pushes its input above its supply. A protection diode turns on, and the output pours current into the supply rail: about seven and a half milliamps here, where the datasheet allows twenty at most. Two fixes. A divider of one and two kilohms turns five volts into three point three three, and the weakest guaranteed high, four point four, into two point nine, above the two volts the input needs. Or choose a chip made for it: the 74LVC accepts inputs up to five and a half volts.</p><p>The other way round, a three point three volt LVC output guarantees three point one volts. A 74HC wants three point one five: short by five hundredths. A 74HCT wants two, and has one point one to spare.</p><p>Back at the watchmaker&#39;s. A one is a range: the sender&#39;s promise must clear the receiver&#39;s line. A wire connected to nothing is an antenna, so give it a pull-up. And between two chips, the interface is still analog electronics.</p><p>Next time: sampling.</p>          </div>
+        </details>
       </div>
       </div>
     </article>

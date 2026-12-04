@@ -24,7 +24,7 @@
     <div class="brand"><span class="tagpill">ELEC · 7</span><span class="caps">CHAPTER 7</span></div>
     <h1 class="h1-chapter">Alternating current and filters</h1>
     <div class="pills">
-<span class="pill soon">VIDEOS COMING SOON</span>    </div>
+<span class="pill y">5 VIDEOS · 18 MIN</span>    </div>
   </div>
   <div class="card soon banner">
     <span class="pill soon">JUPYTER BOOK</span>
@@ -53,85 +53,109 @@
     <a href="../chapter-14/">14 · Between two worlds</a>
     <a href="../chapter-15/">15 · Reading a schematic</a>
     <a href="../chapter-16/">16 · Whole circuits, read end to end</a>
+    <a href="../chapter-17/">17 · Sensing a potential on the skin</a>
+    <a href="../chapter-18/">18 · Sensing light</a>
+    <a href="../chapter-19/">19 · Other sensors</a>
+    <a href="../bonus/">B · Code</a>
   </nav>
   <div class="list">
-    <article class="card ep soon" id="ep-7.1">
+    <article class="card ep" id="ep-7.1">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_7.1_The-sine-wave-and-its-RMS-value_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 7.1</span><span>SOON</span></span>
-        <h3>The sine wave</h3>
+        <span class="cart"><span>PLATE 7.1</span><span>3:46</span></span>
+        <h3>The sine wave and its RMS value</h3>
+<p class="summary">A sticker&#39;s shadow on a spinning record draws a sine wave, described by amplitude, frequency, period and phase. A mains label gives the RMS value: the steady voltage that heats the same, the peak over root two, so a 325 V peak gives 230 V. The trap: every part on the mains feels the peak, a swing of about 650 V.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Welcome to the record shop. Every outlet here gives a voltage that never sits still. It swings up, then down, then up again, fifty or sixty times a second. Today: the sine wave, and its RMS value.</p><p>Put a sticker on the edge of a record, and let it spin. Shine a light from the side, and watch the sticker&#39;s shadow on a wall. The shadow rises, slows at the top, falls, slows at the bottom, and rises again. Now let the wall roll past, like paper under a pen. The shadow draws a sine wave. Every alternating voltage in this chapter is that shadow.</p><p>Four words describe it. The amplitude is how high the shadow climbs. Here, 3 volts. The frequency is the number of turns per second, counted in hertz. The period is the time for one turn. At 50 hertz, one turn takes 20 milliseconds. At 60 hertz, about 16.7. Sound is made of the same waves. You hear from about 20 hertz to 20 thousand, and the A that orchestras tune to is 440 hertz.</p><p>Now put a second sticker on the same record. It trails the first by a quarter turn, so its wave arrives 5 milliseconds late. We measure that delay as an angle. A full turn is 360 degrees, so a quarter turn is 90. That angle is the phase. Next episode, currents will run a quarter turn ahead of their voltage, or behind it.</p><p>Now the mains itself. In Europe, the outlet says 230 volts, at 50 hertz. In North America, it says 120 volts, at 60 hertz. Yet on the screen, the European wave climbs to 325 volts, and the North American one to about 170. So what does 230 mean?</p><p>It means heat. Take an illustrative heater, rated 100 watts on 230 volts. On 230 steady volts, it gives a steady 100 watts. On the mains, its power swings from zero to 200 watts. It peaks twice per turn, a hundred times a second, because the negative half heats just as well. Cut the humps above 100 watts, and turn them into the valleys. They fill them exactly. The average is 100 watts: the same heat as 230 steady volts.</p><p>That is the RMS value: the steady voltage that heats the same. RMS stands for root mean square. Square the voltage, take the mean, then take the square root. For a sine wave, it is the peak divided by the square root of two, about 0.707 times the peak. 325 divided by root two gives 230. 170 gives 120.</p><p>A multimeter on the mains reads 230 volts: it shows the RMS value. But a cheap meter does not compute it. It averages the wave and multiplies by 1.11, a factor that is right only for a sine. Take a square wave between plus and minus 10 volts. Its RMS is 10 volts, yet such a meter shows 11.1. A true RMS meter computes the real thing, whatever the shape.</p><p>And here is the trap. The label gives the RMS value, but every part on the mains feels the peak. That is why the capacitor of chapter five charged to 325 volts, not 230. From top to bottom, the swing is about 650 volts.</p><p>So, the sine wave. A turning point, seen from the side. Amplitude, frequency, period, and phase. And the RMS value: the steady voltage that heats the same, the peak over root two. Next: what a capacitor and a coil do to such a wave. Reactance.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-7.2">
+    <article class="card ep" id="ep-7.2">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_7.2_Reactance_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 7.2</span><span>SOON</span></span>
-        <h3>RMS value</h3>
+        <span class="cart"><span>PLATE 7.2</span><span>3:35</span></span>
+        <h3>Reactance</h3>
+<p class="summary">Reactance is how a capacitor or a coil opposes an alternating current. On a 5 V RMS bench, a 1 µF capacitor&#39;s current doubles when the frequency doubles, while a 100 mH coil&#39;s halves; they cross near 500 Hz. Their current runs a quarter period ahead or behind, and they store energy instead of burning it. The trap: reactance means nothing without its frequency.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Back in the record shop, the music is a mix of slow waves and fast waves. The deep notes are the slow ones, and the bright notes are the fast ones. Inside a two-way speaker, a capacitor and a coil sort them by speed. Today: reactance, the way a capacitor or a coil opposes an alternating current, depending on its frequency.</p><p>Here is a bench test, with illustrative parts. One source gives 5 volts RMS, and a slider sets its frequency. It feeds three branches side by side: a 1 kilohm resistor, a 1 microfarad capacitor, and a 100 millihenry coil. Each branch has its own current meter. At 50 hertz, the resistor takes 5 milliamps, the capacitor 1.6, and the coil 159.</p><p>Now push the slider up. The resistor&#39;s meter does not move: a resistance ignores the frequency. The capacitor&#39;s current climbs: double the frequency, and it doubles. The coil&#39;s current falls: double the frequency, and it halves. The two tip like a seesaw, and cross near 500 hertz, at about 16 milliamps. On the screen, the capacitor draws a straight line, and the coil a curve that sinks.</p><p>Divide the voltage by the current, as in Ohm&#39;s law, and you get the reactance, in ohms. For the capacitor, it is 1 divided by 2 pi f C. At 50 hertz, 3.2 kilohms; at 1 kilohertz, 159 ohms. For the coil, it is 2 pi f L. At 50 hertz, 31 ohms; at 1 kilohertz, 628.</p><p>Why opposite ways? A capacitor&#39;s current is how fast its charge changes, and a faster wave changes faster. A coil pushes back against every change of current, and a faster wave makes it push harder.</p><p>There is a second difference: timing. Here is the capacitor at 50 hertz, its voltage in yellow, its current in pink. The current peaks a quarter period early: 5 milliseconds, one division. It is largest when the voltage crosses zero, because that is when the voltage changes fastest. In the coil, it is the other way round: the current peaks a quarter period late.</p><p>Multiply voltage by current, moment by moment, and you get the power. For a quarter period, the capacitor takes energy; for the next quarter, it gives it all back. Its power swings between plus and minus 7.9 milliwatts, and averages zero. An ideal reactance stores energy; it does not turn it into heat.</p><p>Now slide all the way down, to zero hertz: a steady, direct current. The capacitor becomes a gap, an open circuit: once charged, it lets nothing through. The coil becomes a plain wire. Slide far up, and they trade places: the capacitor acts like a wire, and the coil like a gap. Much of this series rests on that one sentence.</p><p>The trap: a reactance in ohms means nothing without its frequency. The same 1 microfarad capacitor is 3.2 kilohms at 50 hertz, and 16 ohms at 10 kilohertz. And a real coil is a long wire, with a resistance of its own: at zero hertz, it is a wire, but not a perfect one.</p><p>Reactance is how a capacitor or a coil opposes an alternating current. The capacitor&#39;s falls as the frequency rises; the coil&#39;s grows. Their current runs a quarter period ahead, or behind, and they store energy instead of burning it. Next: resistance and reactance in one calculation, with complex numbers.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-7.3">
+    <article class="card ep" id="ep-7.3">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 7.3</span><span>SOON</span></span>
-        <h3>Reactance, a resistance that depends on frequency</h3>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-yellow.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_7.3_Impedance-with-complex-numbers_KAWAII.mp4"></video>
+</figure>
+
       </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-7.4">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 7.4</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 7.3</span><span>3:30</span></span>
         <h3>Impedance with complex numbers</h3>
+<p class="summary">Impedance packs size and timing into one complex number: resistance walks east, a coil north, a capacitor south. A 1 kΩ resistor with a 1 µF capacitor at 159 Hz gives 1000 minus j1000: 1.41 kΩ at 45 degrees. Ohm&#39;s law, Kirchhoff&#39;s laws and the divider hold as they are. The trap: arrows add, not sizes, and only for steady sine waves.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Back in the record shop, a wave on the turntable has two things to say: how big it is, and how late it arrives. Last time we measured them one at a time, in ohms and in quarter periods. Today: one number that holds both. It is called impedance, and it is written with complex numbers.</p><p>A complex number is simply a point on a map: how far east, and how far north. Engineers call one block north j. They do not use i, because i already means current. Here is the whole trick. Multiplying by j turns you a quarter turn to the left. Do it twice, and you face backwards, which is why j times j equals minus one. Arthur Kennelly presented this idea to American electrical engineers in 1893.</p><p>Now give each part a walk. A resistor is a walk due east: its resistance, R, in ohms. A coil is a walk north: j omega L, where omega is two pi times the frequency. Its voltage runs a quarter turn ahead of its current. A capacitor is a walk south: one over j omega C, which is minus j over omega C. Its voltage runs a quarter turn behind.</p><p>Parts in series are walks laid end to end, so their impedances add, arrow after arrow. Take a 1 kilohm resistor and a 1 microfarad capacitor, at 159 hertz. The capacitor&#39;s reactance is 1 kilohm, so the walk goes 1 kilohm east, then 1 kilohm south. Z equals 1000 minus j 1000. The straight line from start to finish is the size: 1.41 kilohms. The bearing, 45 degrees south of east, is the phase. Put 5 volts RMS across it, and the current is 3.5 milliamps, running 45 degrees ahead of the voltage. The simulation agrees: 0.79 milliseconds, an eighth of a period.</p><p>Here is what makes it worth the trouble. Ohm&#39;s law holds as it is: V equals I times Z. Kirchhoff&#39;s two laws hold as they are, with the arrows added head to tail. The voltage divider holds as it is. Four lines of Python do it: the capacitor&#39;s impedance, the resistor&#39;s, and the output as one divided by the total. Out come 0.707, at minus 45 degrees. That is a filter, the subject of an episode soon. Nothing new to learn, only new numbers.</p><p>Now add the coil from the bench, 100 millihenries. At 503 hertz, its walk is 316 ohms north, and the capacitor&#39;s is 316 ohms south. They cancel. Only the resistor&#39;s walk is left, so the current peaks at 5 milliamps, in step with the voltage. Move away from 503 hertz, in either direction, and one of the two walks wins.</p><p>The trap: sizes do not add, arrows do. A resistance of 1 kilohm and a reactance of 1 kilohm do not make 2 kilohms. They make 1.41. And the walk only works for a steady sine wave, through parts that behave in a straight line. A diode will not follow it, nor will the instant a switch closes.</p><p>Impedance is a walk on a map: resistance east, coil north, capacitor south. The size is the straight line, the phase is the bearing, and Ohm&#39;s law, Kirchhoff&#39;s laws and the divider hold as they are. Next: filters and decibels.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-7.5">
+    <article class="card ep" id="ep-7.4">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-pink.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_7.4_Filters-and-decibels_KAWAII.mp4"></video>
+</figure>
+
+      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 7.5</span><span>SOON</span></span>
-        <h3>Passive RC filters</h3>
+        <span class="cart"><span>PLATE 7.4</span><span>3:44</span></span>
+        <h3>Filters and decibels, and a loudspeaker crossover</h3>
+<p class="summary">A filter is a voltage divider that depends on frequency: output across the capacitor gives a low-pass, across the resistor a high-pass. At the cutoff, 1 over 2πRC, the output is down 3 dB, then falls 20 dB per decade. A loudspeaker crossover at 2.5 kHz uses about 0.51 mH and 8 µF. The trap: 20 log for voltages, 10 log for powers.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>In the record shop, each speaker holds two drivers: a big woofer for the deep notes, and a small tweeter for the bright ones. Something has to send each note to the right one. That something is a filter. Today we build one, and read it in decibels.</p><p>Start from the voltage divider of chapter two, and swap the bottom resistor for a capacitor. We read the output across the capacitor. At low frequency, the capacitor is almost a gap, so the output follows the input. At high frequency, it is almost a wire, so the output shrinks toward zero. The low notes pass: this is a low-pass filter.</p><p>Now swap the two parts, and read the output across the resistor. The high notes pass, and the low ones are held back: a high-pass filter. At zero hertz it passes nothing, so it blocks a steady offset and keeps the wave riding on it. That is a coupling capacitor.</p><p>Where is the border? At the cutoff frequency, 1 divided by 2 pi R C. With 1.6 kilohms and 100 nanofarads, that is about 1 kilohertz. There, the output is not half the input, but 0.71 of it.</p><p>Engineers say this in decibels. For two voltages, take 20 times the logarithm of their ratio. 0.71 gives minus 3 decibels. Ten times smaller gives minus 20, and a hundred times smaller, minus 40.</p><p>Now plot the output against frequency, on logarithmic axes: this is a Bode plot. Below the cutoff, the line is flat, at zero decibels. Above it, the line falls 20 decibels for each tenfold step in frequency, or 6 for each doubling. At 10 kilohertz, the output is down 20 decibels; at 100 kilohertz, 40. Lay a folding ruler on it: one arm flat, one arm bent down, and the hinge at the cutoff. The real curve rounds the hinge, 3 decibels below it. The high-pass is the mirror image: it climbs 20 decibels per decade, then goes flat. So a filter is a divider that depends on frequency, and on log axes it becomes two straight lines.</p><p>The trap: 20 times the log is for voltages. For powers, it is 10 times the log, because power grows as the voltage squared. Half the voltage is minus 6 decibels, but half the power is minus 3. Mix them up, and every number is off by a factor of two.</p><p>Back to the speaker. In front of the woofer sits a coil: it lets the low notes through and holds back the high ones. In front of the tweeter, a capacitor does the reverse, and spares it the deep bass. This is a two-way crossover, often set near 2 to 3 kilohertz. Treat each driver as a plain 8 ohm resistor: a simplification, since a real driver changes with frequency. For a crossover at 2.5 kilohertz, the coil is R divided by 2 pi f: about 0.51 millihenry. The capacitor is 1 divided by 2 pi f R: about 8 microfarads. The two curves cross at 2.5 kilohertz, each 3 decibels down, and their powers add up to the full level. These first-order filters are gentle; many speakers use steeper ones, with more parts.</p><p>A filter is a divider that depends on frequency. Across the capacitor, a low-pass; across the resistor, a high-pass; the border at 1 over 2 pi R C, where the output is down 3 decibels. On log axes, flat, then minus 20 decibels per decade. 20 log for voltages, 10 log for powers. Next: the mains, and the switch that trips when current goes astray.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
-    <article class="card ep soon" id="ep-7.6">
+    <article class="card ep" id="ep-7.5">
       <div class="ep-grid">
       <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 7.6</span><span>SOON</span></span>
-        <h3>Decibels and the Bode plot</h3>
+<figure class="player">
+  <video controls preload="metadata" playsinline poster="../../assets/poster-blue.svg" src="https://sytycd-videos.s3.bhs.io.cloud.ovh.net/SYTYCD-13-Electronics/ELEC_7.5_The-mains_KAWAII.mp4"></video>
+</figure>
+
       </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-7.7">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
       <div class="epbody">
-        <span class="cart"><span>PLATE 7.7</span><span>SOON</span></span>
+        <span class="cart"><span>PLATE 7.5</span><span>3:23</span></span>
         <h3>The mains</h3>
-      </div>
-      </div>
-    </article>
-    <article class="card ep soon" id="ep-7.8">
-      <div class="ep-grid">
-      <div class="media">
-<div class="poster soon"><svg class="face" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="40.0" cy="44.800000000000004" rx="35.2" ry="28.799999999999997" fill="#E4DED2" stroke="#1D1B1A" stroke-width="3"/><ellipse cx="24.0" cy="28.799999999999997" rx="4.8" ry="2.8000000000000003" fill="#fff" opacity="0.8"/><ellipse cx="27.2" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="28.4" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="52.8" cy="44.0" rx="3.5999999999999996" ry="4.4" fill="#1D1B1A"/><circle cx="54.0" cy="42.4" r="1.12" fill="#fff"/><ellipse cx="17.599999999999998" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><ellipse cx="62.400000000000006" cy="50.4" rx="4.8" ry="2.8000000000000003" fill="#FF48B0" opacity="0.55"/><path d="M36.0 49.6 q2.0 3.2 4.0 0 q2.0 3.2 4.0 0" fill="none" stroke="#1D1B1A" stroke-width="2.4" stroke-linecap="round"/></svg><span class="caps muted">VIDEO COMING SOON</span></div>      </div>
-      <div class="epbody">
-        <span class="cart"><span>PLATE 7.8</span><span>SOON</span></span>
-        <h3>Whole circuit: a loudspeaker crossover</h3>
+<p class="summary">Behind a socket run three wires: the live carries the wave, the neutral brings it back, the earth guards the metal case. What harms is the current through the body: about 30 mA across the chest can make the heart fibrillate. A residual current device cuts when live and neutral currents differ. The trap: touch live and neutral at once, and it sees nothing.</p>
+        <details class="tx">
+          <summary><span>TRANSCRIPT</span><span class="muted">EN</span></summary>
+          <div class="txbody">
+<p>Every speaker in the record shop takes its power from a socket in the wall. Behind it run three wires. Today: what each one does, why the mains can hurt, and the small box that saves lives.</p><p>The live wire carries the wave: 230 volts at 50 hertz in Europe, with peaks near 325 volts, as we saw in this chapter. The neutral is tied to the earth at the supply, so it stays near zero volts. Current goes out on the live, through the appliance, and back on the neutral. The earth wire is tied to the metal case, and normally carries nothing.</p><p>North America does it differently. The supply transformer has a tap in the middle of its winding, and that middle point is the neutral. Each end swings 120 volts against it, in opposite directions, at 60 hertz. Across the two ends, that makes 240 volts, for the oven.</p><p>What hurts is not the voltage on the label, but the current through the body. At mains frequency, about one milliamp is felt. About ten milliamps clamps the muscles, and the hand cannot let go. About thirty milliamps across the chest, for more than a second, can make the heart fibrillate. These are rough numbers: they depend on the path and the time. Touching the live alone is enough: you stand on the earth, the neutral is tied to the earth, and the current comes back through you. A breaker will not help. It is rated in amps, to protect the wires.</p><p>The protection is a residual current device, and its idea is Kirchhoff&#39;s current law, from chapter two. What leaves by the live must come back by the neutral. If some does not come back, it is going somewhere else, maybe through someone. Picture a tug of war through a ring. Live and neutral pass together through one iron ring, and their currents pull in opposite directions. While the pulls are equal, the ribbon does not move: the two magnetic fields cancel, and a coil wound on the ring feels nothing. Now a hand touches the live, and forty milliamps leak through it. Scaled for the appliance&#39;s two amps, live and neutral still look the same. But their difference is no longer zero, and it swings fifty times a second. A changing field makes a voltage in the coil, as chapter six showed. That voltage fires a trip relay, and the contacts spring open in a fraction of a second. In Europe, the usual threshold is thirty milliamps. In North America, a ground fault outlet trips between four and six milliamps.</p><p>Here is the whole box, drawn opened. Two contacts, on the live and on the neutral. The ring, with its sense coil. The trip relay, which holds a latch and lets it go. And a test button, which sends a small current through a resistor around the ring: a fake leak, so the box should trip every time.</p><p>The trap: the box only sees a difference. Touch the live and the neutral at once, insulated from the earth, and the current goes out and comes back through the ring. The box sees nothing. It is a last line of defence, never a reason to touch live wires. Chapter twelve meets the mains again, as a hum.</p><p>Live carries the wave, neutral brings it back, earth guards the case. What harms is the current through the body. A residual current device is Kirchhoff&#39;s law in a box: when what goes out does not come back, it cuts. Next: a new chapter, and the first semiconductor, the diode.</p>          </div>
+        </details>
       </div>
       </div>
     </article>
